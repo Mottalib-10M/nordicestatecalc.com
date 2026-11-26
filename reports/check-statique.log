@@ -7,124 +7,124 @@ check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
 > nordicestatecalc.com@0.1.0 build
 > astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
 
-21:06:42 [types] Generated 25ms
-21:06:42 [build] output: "static"
-21:06:42 [build] mode: "static"
-21:06:42 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
-21:06:42 [build] Collecting build info...
-21:06:42 [build] ✓ Completed in 51ms.
-21:06:42 [build] Building static entrypoints...
-21:06:44 [vite] ✓ built in 1.42s
-21:06:44 [vite] ✓ built in 619ms
-21:06:44 [build] Rearranging server assets...
+21:11:18 [types] Generated 27ms
+21:11:18 [build] output: "static"
+21:11:18 [build] mode: "static"
+21:11:18 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
+21:11:18 [build] Collecting build info...
+21:11:18 [build] ✓ Completed in 43ms.
+21:11:18 [build] Building static entrypoints...
+21:11:19 [vite] ✓ built in 1.51s
+21:11:20 [vite] ✓ built in 723ms
+21:11:20 [build] Rearranging server assets...
 
  generating static routes 
-21:06:44   ├─ /404.html (+12ms) 
-21:06:44   ├─ /embed/inheritance/index.html (+15ms) 
-21:06:44   ├─ /en/widget/index.html (+5ms) 
-21:06:44   ├─ /en/about/index.html (+4ms) 
-21:06:44   ├─ /sv/om-oss/index.html (+3ms) 
-21:06:44   ├─ /nb/om-oss/index.html (+3ms) 
-21:06:44   ├─ /da/om-os/index.html (+3ms) 
-21:06:44   ├─ /fi/tietoa/index.html (+3ms) 
-21:06:44   ├─ /en/method/index.html (+4ms) 
-21:06:44   ├─ /sv/metod/index.html (+3ms) 
-21:06:44   ├─ /nb/metode/index.html (+2ms) 
-21:06:44   ├─ /da/metode/index.html (+2ms) 
-21:06:44   ├─ /fi/laskentatapa/index.html (+2ms) 
-21:06:44   ├─ /en/legal-notice/index.html (+4ms) 
-21:06:44   ├─ /sv/villkor/index.html (+2ms) 
-21:06:44   ├─ /nb/vilkar/index.html (+2ms) 
-21:06:44   ├─ /da/vilkaar/index.html (+2ms) 
-21:06:44   ├─ /fi/kayttoehdot/index.html (+2ms) 
-21:06:44   ├─ /en/privacy/index.html (+2ms) 
-21:06:44   ├─ /sv/integritet/index.html (+2ms) 
-21:06:44   ├─ /nb/personvern/index.html (+2ms) 
-21:06:44   ├─ /da/privatliv/index.html (+2ms) 
-21:06:44   ├─ /fi/tietosuoja/index.html (+2ms) 
-21:06:44   ├─ /en/cookies/index.html (+2ms) 
-21:06:44   ├─ /sv/cookies/index.html (+1ms) 
-21:06:44   ├─ /nb/informasjonskapsler/index.html (+2ms) 
-21:06:44   ├─ /da/cookies/index.html (+1ms) 
-21:06:44   ├─ /fi/evasteet/index.html (+1ms) 
-21:06:44   ├─ /en/index.html (+14ms) 
-21:06:44   ├─ /sv/index.html (+6ms) 
-21:06:44   ├─ /nb/index.html (+4ms) 
-21:06:44   ├─ /da/index.html (+5ms) 
-21:06:44   ├─ /fi/index.html (+4ms) 
-21:06:44   ├─ /da/doedsbo/index.html (+7ms) 
-21:06:44   ├─ /en/denmark/estate-administration/index.html (+5ms) 
-21:06:44   ├─ /fi/perukirja/index.html (+6ms) 
-21:06:44   ├─ /en/finland/estate-inventory/index.html (+7ms) 
-21:06:44   ├─ /nb/arv/index.html (+3ms) 
-21:06:44   ├─ /en/norway/inheritance/index.html (+3ms) 
-21:06:44   ├─ /sv/bouppteckning/index.html (+5ms) 
-21:06:44   ├─ /en/sweden/estate-inventory/index.html (+4ms) 
-21:06:44   ├─ /da/arv/index.html (+3ms) 
-21:06:44   ├─ /en/denmark/inheritance/index.html (+3ms) 
-21:06:44   ├─ /fi/kuolinpesa/index.html (+2ms) 
-21:06:44   ├─ /en/finland/estate-of-a-deceased/index.html (+3ms) 
-21:06:44   ├─ /nb/uskiftet-bo/index.html (+4ms) 
-21:06:44   ├─ /en/norway/undivided-estate/index.html (+4ms) 
-21:06:44   ├─ /sv/dodsbo/index.html (+3ms) 
-21:06:44   ├─ /en/sweden/estate-of-a-deceased/index.html (+3ms) 
-21:06:44   ├─ /da/uskiftet-bo/index.html (+4ms) 
-21:06:44   ├─ /en/denmark/undivided-estate/index.html (+4ms) 
-21:06:44   ├─ /sv/arvskifte/index.html (+3ms) 
-21:06:44   ├─ /en/sweden/estate-distribution/index.html (+3ms) 
-21:06:44   ├─ /da/testamente/index.html (+2ms) 
-21:06:44   ├─ /en/denmark/will-forced-share/index.html (+3ms) 
-21:06:44   ├─ /fi/perinto/index.html (+4ms) 
-21:06:44   ├─ /en/finland/inheritance/index.html (+3ms) 
-21:06:44   ├─ /nb/testament/index.html (+2ms) 
-21:06:44   ├─ /en/norway/will-forced-share/index.html (+3ms) 
-21:06:44   ├─ /sv/testamente/index.html (+2ms) 
-21:06:44   ├─ /en/sweden/will-forced-share/index.html (+2ms) 
-21:06:44   ├─ /da/arveafgift/index.html (+2ms) 
-21:06:44   ├─ /en/denmark/inheritance-tax/index.html (+2ms) 
-21:06:44   ├─ /fi/testamentti/index.html (+2ms) 
-21:06:44   ├─ /en/finland/will-forced-share/index.html (+2ms) 
-21:06:44   ├─ /nb/arveavgift/index.html (+2ms) 
-21:06:44   ├─ /en/norway/inheritance-tax/index.html (+3ms) 
-21:06:44   ├─ /sv/arvsskatt/index.html (+2ms) 
-21:06:44   ├─ /en/sweden/inheritance-tax/index.html (+2ms) 
-21:06:44   ├─ /sv/gavobrev/index.html (+2ms) 
-21:06:44   ├─ /en/sweden/gift-deed/index.html (+2ms) 
-21:06:44   ├─ /da/aegtepagt/index.html (+2ms) 
-21:06:44   ├─ /en/denmark/marital-agreement/index.html (+2ms) 
-21:06:44   ├─ /fi/avioehto/index.html (+2ms) 
-21:06:44   ├─ /en/finland/prenuptial-agreement/index.html (+4ms) 
-21:06:44   ├─ /nb/ektepakt/index.html (+2ms) 
-21:06:45   ├─ /en/norway/marital-agreement/index.html (+3ms) 
-21:06:45   ├─ /sv/skilsmassa/index.html (+4ms) 
-21:06:45   ├─ /en/sweden/divorce/index.html (+4ms) 
-21:06:45   ├─ /da/skilsmisse/index.html (+4ms) 
-21:06:45   ├─ /en/denmark/divorce/index.html (+4ms) 
-21:06:45   ├─ /fi/ositus/index.html (+3ms) 
-21:06:45   ├─ /en/finland/property-division/index.html (+2ms) 
-21:06:45   ├─ /nb/skilsmisse/index.html (+4ms) 
-21:06:45   ├─ /en/norway/divorce/index.html (+5ms) 
-21:06:45   ├─ /sv/bodelning/index.html (+3ms) 
-21:06:45   ├─ /en/sweden/property-division/index.html (+4ms) 
-21:06:45   ├─ /fi/avioero/index.html (+7ms) 
-21:06:45   ├─ /en/finland/divorce/index.html (+7ms) 
-21:06:45   ├─ /sv/aktenskapsforord/index.html (+3ms) 
-21:06:45   ├─ /en/sweden/prenuptial-agreement/index.html (+3ms) 
-21:06:45   ├─ /sv/samboavtal/index.html (+3ms) 
-21:06:45   ├─ /en/sweden/cohabitation-agreement/index.html (+5ms) 
-21:06:45   ├─ /da/fremtidsfuldmagt/index.html (+3ms) 
-21:06:45   ├─ /en/denmark/lasting-power-of-attorney/index.html (+3ms) 
-21:06:45   ├─ /fi/valtakirja-kuolinpesa/index.html (+3ms) 
-21:06:45   ├─ /en/finland/estate-power-of-attorney/index.html (+4ms) 
-21:06:45   ├─ /nb/fremtidsfullmakt/index.html (+3ms) 
-21:06:45   ├─ /en/norway/lasting-power-of-attorney/index.html (+2ms) 
-21:06:45   ├─ /index.html (+5ms) 
-21:06:45 ✓ Completed in 392ms.
+21:11:20   ├─ /404.html (+11ms) 
+21:11:20   ├─ /embed/inheritance/index.html (+15ms) 
+21:11:20   ├─ /en/widget/index.html (+6ms) 
+21:11:20   ├─ /en/about/index.html (+5ms) 
+21:11:20   ├─ /sv/om-oss/index.html (+4ms) 
+21:11:20   ├─ /nb/om-oss/index.html (+5ms) 
+21:11:20   ├─ /da/kontakt-og-om-os/index.html (+4ms) 
+21:11:20   ├─ /fi/tietoa/index.html (+6ms) 
+21:11:20   ├─ /en/method/index.html (+5ms) 
+21:11:20   ├─ /sv/metoder/index.html (+3ms) 
+21:11:20   ├─ /nb/metode/index.html (+3ms) 
+21:11:20   ├─ /da/metode/index.html (+2ms) 
+21:11:20   ├─ /fi/laskentatapa/index.html (+2ms) 
+21:11:20   ├─ /en/legal-notice/index.html (+3ms) 
+21:11:20   ├─ /sv/villkor/index.html (+3ms) 
+21:11:20   ├─ /nb/vilkar/index.html (+3ms) 
+21:11:20   ├─ /da/vilkaar/index.html (+3ms) 
+21:11:20   ├─ /fi/kayttoehdot/index.html (+2ms) 
+21:11:20   ├─ /en/privacy/index.html (+2ms) 
+21:11:20   ├─ /sv/integritetspolicy/index.html (+2ms) 
+21:11:20   ├─ /nb/personvern/index.html (+5ms) 
+21:11:20   ├─ /da/privatliv/index.html (+2ms) 
+21:11:20   ├─ /fi/tietosuoja/index.html (+2ms) 
+21:11:20   ├─ /en/cookies/index.html (+2ms) 
+21:11:20   ├─ /sv/cookies/index.html (+2ms) 
+21:11:20   ├─ /nb/informasjonskapsler/index.html (+2ms) 
+21:11:20   ├─ /da/cookies/index.html (+2ms) 
+21:11:20   ├─ /fi/evasteet/index.html (+1ms) 
+21:11:20   ├─ /en/index.html (+14ms) 
+21:11:20   ├─ /sv/index.html (+6ms) 
+21:11:20   ├─ /nb/index.html (+3ms) 
+21:11:20   ├─ /da/index.html (+5ms) 
+21:11:20   ├─ /fi/index.html (+5ms) 
+21:11:20   ├─ /da/doedsbo/index.html (+8ms) 
+21:11:20   ├─ /en/denmark/estate-administration/index.html (+6ms) 
+21:11:20   ├─ /fi/perukirja/index.html (+7ms) 
+21:11:20   ├─ /en/finland/estate-inventory/index.html (+6ms) 
+21:11:20   ├─ /nb/arv/index.html (+4ms) 
+21:11:20   ├─ /en/norway/inheritance/index.html (+4ms) 
+21:11:20   ├─ /sv/bouppteckning/index.html (+7ms) 
+21:11:20   ├─ /en/sweden/estate-inventory/index.html (+7ms) 
+21:11:20   ├─ /da/arv/index.html (+6ms) 
+21:11:20   ├─ /en/denmark/inheritance/index.html (+5ms) 
+21:11:20   ├─ /fi/kuolinpesa/index.html (+3ms) 
+21:11:20   ├─ /en/finland/estate-of-a-deceased/index.html (+4ms) 
+21:11:20   ├─ /nb/uskiftet-bo/index.html (+6ms) 
+21:11:20   ├─ /en/norway/undivided-estate/index.html (+5ms) 
+21:11:20   ├─ /sv/dodsbo/index.html (+5ms) 
+21:11:20   ├─ /en/sweden/estate-of-a-deceased/index.html (+4ms) 
+21:11:20   ├─ /da/uskiftet-bo/index.html (+7ms) 
+21:11:20   ├─ /en/denmark/undivided-estate/index.html (+5ms) 
+21:11:20   ├─ /sv/arvskifte/index.html (+6ms) 
+21:11:20   ├─ /en/sweden/estate-distribution/index.html (+4ms) 
+21:11:20   ├─ /da/testamente/index.html (+4ms) 
+21:11:20   ├─ /en/denmark/will-forced-share/index.html (+4ms) 
+21:11:20   ├─ /fi/perinto/index.html (+5ms) 
+21:11:20   ├─ /en/finland/inheritance/index.html (+5ms) 
+21:11:20   ├─ /nb/testament/index.html (+4ms) 
+21:11:20   ├─ /en/norway/will-forced-share/index.html (+4ms) 
+21:11:20   ├─ /sv/testamente/index.html (+3ms) 
+21:11:20   ├─ /en/sweden/will-forced-share/index.html (+4ms) 
+21:11:20   ├─ /da/arveafgift/index.html (+4ms) 
+21:11:20   ├─ /en/denmark/inheritance-tax/index.html (+4ms) 
+21:11:20   ├─ /fi/testamentti/index.html (+4ms) 
+21:11:20   ├─ /en/finland/will-forced-share/index.html (+4ms) 
+21:11:20   ├─ /nb/arveavgift/index.html (+4ms) 
+21:11:20   ├─ /en/norway/inheritance-tax/index.html (+4ms) 
+21:11:20   ├─ /sv/arvsskatt/index.html (+4ms) 
+21:11:20   ├─ /en/sweden/inheritance-tax/index.html (+4ms) 
+21:11:20   ├─ /sv/gavobrev/index.html (+4ms) 
+21:11:20   ├─ /en/sweden/gift-deed/index.html (+4ms) 
+21:11:20   ├─ /da/aegtepagt/index.html (+5ms) 
+21:11:20   ├─ /en/denmark/marital-agreement/index.html (+4ms) 
+21:11:20   ├─ /fi/avioehto/index.html (+4ms) 
+21:11:20   ├─ /en/finland/prenuptial-agreement/index.html (+4ms) 
+21:11:20   ├─ /nb/ektepakt/index.html (+4ms) 
+21:11:20   ├─ /en/norway/marital-agreement/index.html (+5ms) 
+21:11:20   ├─ /sv/skilsmassa/index.html (+12ms) 
+21:11:20   ├─ /en/sweden/divorce/index.html (+9ms) 
+21:11:20   ├─ /da/skilsmisse/index.html (+7ms) 
+21:11:20   ├─ /en/denmark/divorce/index.html (+17ms) 
+21:11:21   ├─ /fi/ositus/index.html (+16ms) 
+21:11:21   ├─ /en/finland/property-division/index.html (+5ms) 
+21:11:21   ├─ /nb/skilsmisse/index.html (+12ms) 
+21:11:21   ├─ /en/norway/divorce/index.html (+5ms) 
+21:11:21   ├─ /sv/bodelning/index.html (+4ms) 
+21:11:21   ├─ /en/sweden/property-division/index.html (+3ms) 
+21:11:21   ├─ /fi/avioero/index.html (+5ms) 
+21:11:21   ├─ /en/finland/divorce/index.html (+5ms) 
+21:11:21   ├─ /sv/aktenskapsforord/index.html (+5ms) 
+21:11:21   ├─ /en/sweden/prenuptial-agreement/index.html (+3ms) 
+21:11:21   ├─ /sv/samboavtal/index.html (+3ms) 
+21:11:21   ├─ /en/sweden/cohabitation-agreement/index.html (+3ms) 
+21:11:21   ├─ /da/fremtidsfuldmagt/index.html (+3ms) 
+21:11:21   ├─ /en/denmark/lasting-power-of-attorney/index.html (+3ms) 
+21:11:21   ├─ /fi/valtakirja-kuolinpesa/index.html (+3ms) 
+21:11:21   ├─ /en/finland/estate-power-of-attorney/index.html (+3ms) 
+21:11:21   ├─ /nb/fremtidsfullmakt/index.html (+2ms) 
+21:11:21   ├─ /en/norway/lasting-power-of-attorney/index.html (+3ms) 
+21:11:21   ├─ /index.html (+6ms) 
+21:11:21 ✓ Completed in 530ms.
 
-21:06:45 [build] ✓ Completed in 2.49s.
-21:06:45 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
-21:06:45 [build] 100 page(s) built in 2.59s
-21:06:45 [build] Complete!
+21:11:21 [build] ✓ Completed in 2.82s.
+21:11:21 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+21:11:21 [build] 100 page(s) built in 2.91s
+21:11:21 [build] Complete!
 typo-nbsp: 2 espace(s) rendue(s) insécable(s) dans 19 page(s)
 typo-nbsp: 24 tiret(s) cadratin remplacé(s) par une virgule
 check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
@@ -134,17 +134,49 @@ check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre 
 
  Test Files  6 passed (6)
       Tests  183 passed (183)
-   Start at  21:06:46
-   Duration  943ms (transform 1.91s, setup 0ms, import 2.47s, tests 531ms, environment 1ms)
+   Start at  21:11:22
+   Duration  993ms (transform 1.75s, setup 0ms, import 2.49s, tests 556ms, environment 1ms)
 
 typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
 typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
 typo-nbsp: 0 pourcentage(s) écrit(s) mal placé(s) : « 20 % » là où la langue écrit « 20% », ou après le nombre en turc, qui écrit « %20 » (souvent dans un composant React : corriger la source)
 typo-nbsp: 0 mot(s) français sans accent ou avec un accent faux
 Identité légale complète, aucune mention provisoire.
-!! /da/                                                 T 58 D152 W 1011 pilier   0 source(s) officielle(s) < 3
-!! /fi/                                                 T 60 D157 W  784 pilier   784 mots < 800 (index) · aucun bloc ≥120 mots dans les 30 premiers % (§21)
-!! /nb/                                                 T 60 D157 W  981 pilier   2 source(s) officielle(s) < 3
-!! /sv/metod/                                           T 55 D157 W  535 guide    535 mots < 1200 (guide) · aucun bloc ≥120 mots dans les 30 premiers % (§21)
-. : 81 pages indexables, 4 à corriger
+. : 81 pages indexables, 0 à corriger
+
+. : 80 pages comparées, 0 paire(s) trop proches, 0 question(s) recyclée(s)
+
+. : 99 pages, 0 à corriger, 0 question(s) de FAQ recyclée(s)
+. : 103 pages, 0 cible(s) morte(s), 0 lien(s) a corriger, 0 route(s) vide(s)
+check-sources: 41 source(s), 0 morte(s), 0 injoignable(s), 0 bloquée(s) aux robots
+   (avertissement) /da/arveafgift/ : liste courte réglée d'avance (outil-dk-arveafgift-aar) dans « dk-arveafgift » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /da/arveafgift/ : liste courte réglée d'avance (outil-dk-arveafgift-boern) dans « dk-arveafgift » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /da/doedsbo/ : liste courte réglée d'avance (outil-dk-doedsbo-a) dans « dk-doedsbo » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /da/skilsmisse/ : liste courte réglée d'avance (outil-dk-skilsmisse-a) dans « dk-skilsmisse » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /da/uskiftet-bo/ : liste courte réglée d'avance (outil-dk-uskiftet-a) dans « dk-uskiftet » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/denmark/divorce/ : liste courte réglée d'avance (outil-dk-skilsmisse-a) dans « dk-skilsmisse » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/denmark/estate-administration/ : liste courte réglée d'avance (outil-dk-doedsbo-a) dans « dk-doedsbo » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/denmark/inheritance-tax/ : liste courte réglée d'avance (outil-dk-arveafgift-aar) dans « dk-arveafgift » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/denmark/inheritance-tax/ : liste courte réglée d'avance (outil-dk-arveafgift-boern) dans « dk-arveafgift » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/denmark/undivided-estate/ : liste courte réglée d'avance (outil-dk-uskiftet-a) dans « dk-uskiftet » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/finland/divorce/ : liste courte réglée d'avance (outil-fi-avioero-a) dans « fi-avioero » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/finland/estate-inventory/ : liste courte réglée d'avance (outil-fi-perukirja-a) dans « fi-perukirja » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/finland/estate-power-of-attorney/ : liste courte réglée d'avance (outil-fi-valtakirja-asia) dans « fi-valtakirja » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/finland/estate-power-of-attorney/ : liste courte réglée d'avance (outil-fi-valtakirja-val) dans « fi-valtakirja » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/norway/divorce/ : liste courte réglée d'avance (outil-no-skilsmisse-a) dans « no-skilsmisse » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/norway/inheritance/ : liste courte réglée d'avance (outil-no-arv-par) dans « no-arv » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/norway/undivided-estate/ : liste courte réglée d'avance (outil-no-uskifte-a) dans « no-uskifte » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/sweden/divorce/ : liste courte réglée d'avance (outil-se-skilsmassa-a) dans « se-skilsmassa » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/sweden/estate-inventory/ : liste courte réglée d'avance (outil-se-bouppteckning-a) dans « se-bouppteckning » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+   (avertissement) /en/sweden/estate-of-a-deceased/ : liste courte réglée d'avance (outil-se-dodsbo-par) dans « se-dodsbo » — si le choix est décisif : des boutons, sans valeur d'avance (`choisir`, §17.1)
+. : 71 page(s) de contenu, 0 sans simulateur, 0 défaut(s) d'outil (doublon, citation)
+. : 81 pages, 81 avec hreflang, 0 à corriger
+. : 45 page(s) en langue locale, 0 sans version anglaise
+check-portefeuille : 0 paragraphe(s) copiés, 0 site(s) du portefeuille liés, 59 sites comparés.
+check-cookies : 5 défaut(s) dans nordicestatecalc.com
+  - da/privatliv/index.html : ne dit pas qu'aucun cookie n'est déposé
+  - en/privacy/index.html : ne dit pas qu'aucun cookie n'est déposé
+  - fi/tietosuoja/index.html : ne dit pas qu'aucun cookie n'est déposé
+  - nb/personvern/index.html : ne dit pas qu'aucun cookie n'est déposé
+  - sv/integritetspolicy/index.html : ne dit pas qu'aucun cookie n'est déposé
 EXIT 1

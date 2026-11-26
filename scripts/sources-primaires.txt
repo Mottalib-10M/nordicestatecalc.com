@@ -1,0 +1,14 @@
+# retsinformation.dk, système officiel d'information juridique de l'État danois (Civilstyrelsen) : texte consolidé des lois et bekendtgørelser (arveloven, dødsboskifteloven, boafgiftsloven, gebyrs).
+retsinformation.dk
+# skm.dk, ministère danois des Impôts (Skatteministeriet) : publie les taux et seuils de la boafgiftslov pour chaque année.
+skm.dk
+# lovdata.no, fondation chargée par l'État norvégien de publier Norsk Lovtidend et les lois consolidées (arveloven, ekteskapsloven, vergemålsloven, skatteloven).
+lovdata.no
+# brreg.no, Brønnøysundregistrene, administration norvégienne qui tient l'Ektepaktregisteret et publie son gebyr de tinglysing.
+brreg.no
+# dvv.fi, Digi- ja väestötietovirasto, administration finlandaise qui enregistre les avioehto et confirme les edunvalvontavaltuutus, et publie ses frais.
+dvv.fi
+# tuomioistuimet.fi, site de l'administration des tribunaux finlandais (Tuomioistuinlaitos) : frais du käräjäoikeus pour une demande de divorce.
+tuomioistuimet.fi
+# regeringen.se, gouvernement suédois : communiqué fixant le prisbasbelopp de l'année.
+regeringen.se

@@ -12,10 +12,10 @@ export type Locale = (typeof LOCALES)[number];
 export const DEFAULT_LOCALE: Locale = 'en';
 const R = (id: string, en: string, sv: string, nb: string, da: string, fi: string, noindex = false): RouteDef<Locale> => ({ id, paths: { en: `/en/${en}/`, sv: `/sv/${sv}/`, nb: `/nb/${nb}/`, da: `/da/${da}/`, fi: `/fi/${fi}/` }, ...(noindex ? { noindex } : {}) });
 export const SERVICE: RouteDef<Locale>[] = [
-  R('about', 'about', 'om-oss', 'om-oss', 'om-os', 'tietoa'),
-  R('method', 'method', 'metod', 'metode', 'metode', 'laskentatapa'),
+  R('about', 'about', 'om-oss', 'om-oss', 'kontakt-og-om-os', 'tietoa'),
+  R('method', 'method', 'metoder', 'metode', 'metode', 'laskentatapa'),
   R('terms', 'legal-notice', 'villkor', 'vilkar', 'vilkaar', 'kayttoehdot', true),
-  R('privacy', 'privacy', 'integritet', 'personvern', 'privatliv', 'tietosuoja', true),
+  R('privacy', 'privacy', 'integritetspolicy', 'personvern', 'privatliv', 'tietosuoja', true),
   R('cookies', 'cookies', 'cookies', 'informasjonskapsler', 'cookies', 'evasteet', true),
   { id: 'widget', paths: { en: '/en/widget/' }, noindex: true },
 ];

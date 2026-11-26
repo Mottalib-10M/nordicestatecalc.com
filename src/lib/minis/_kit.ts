@@ -42,6 +42,7 @@ export const lien = (l: string, pays: Pays, local: string, en: string) => (l ===
 /** Outil d'accueil : une question à boutons (≤ 5 situations), la règle qui s'applique et le lien vers la page. */
 export const start = (l: string, title: string, question: string, cas: Array<{ label: string; out: MiniOut }>): MiniSpec => ({
   title, cta: '', exemple: () => exemple(l),
-  inputs: [{ id: 'sit', label: question, def: 1, options: cas.map((c, i) => ({ value: String(i + 1), label: c.label })) }],
-  run: (v) => cas[Math.min(cas.length, Math.max(1, v.sit)) - 1].out,
+  // Choix décisif (§17.1) : aucun cas réglé d'avance, des boutons ; pas de résultat tant que rien n'est choisi.
+  inputs: [{ id: 'sit', label: question, def: 0, choisir: question, options: cas.map((c, i) => ({ value: String(i + 1), label: c.label })) }],
+  run: (v) => (v.sit >= 1 && v.sit <= cas.length ? cas[v.sit - 1].out : { head: ['', ''], rows: [], vide: true }),
 });

@@ -19,7 +19,7 @@ export const AUTHOR_DESC: Record<string, string> = {"sv": "Radif Partners läser
  *  declare ici sans page qui le couvre est une declaration fausse. */
 export const KNOWS_ABOUT: Record<string, string[]> = {"sv": ["Arvsordning och laglott enligt ärvdabalken", "Bouppteckning och dödsboanmälan", "Arvskifte", "Bodelning vid skilsmässa", "Äktenskapsförord", "Samboavtal och sambolagen", "Skilsmässa och betänketid"], "nb": ["Arv etter arveloven", "Pliktdelsarv", "Uskifte", "Ektepakt og særeie", "Fremtidsfullmakt", "Separasjon og skilsmisse"], "da": ["Arv og tvangsarv", "Dødsbo og skifte", "Boafgift", "Ægtepagt og særeje", "Fremtidsfuldmagt", "Skilsmisse"], "fi": ["Perintö ja lakiosa", "Perunkirjoitus", "Kuolinpesä", "Testamentti", "Avioehto ja ositus", "Avioero"], "en": ["Inheritance law in Sweden, Norway, Denmark and Finland", "Forced heirship: laglott, pliktdel, tvangsarv, lakiosa", "Estate inventories and estate administration", "Division of marital property on divorce", "Lasting powers of attorney in the Nordic countries", "Inheritance tax in Denmark and Finland"]};
 export const CONTACT_EMAIL = "contact@nordicestatecalc.com";
-export const THEME_COLOR = '#1D5C63';
+export const THEME_COLOR = '#006AA7';
 export const LOGO_SYMBOL = 'NE';
 export const BING_VERIFY_CODE = '';
 export const GOOGLE_VERIFY_CODE = '';

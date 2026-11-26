@@ -99,15 +99,14 @@ export default function MiniSim({ kind, lang = 'en', href, title, idPrefix = 'm'
               <div className="mt-3 space-y-3">{avances.map(champ)}</div>
             </details>
           )}
-          {memoire && <p data-memoire className="text-xs text-navy-600">{lib.memoire} <button type="button" className={bouton} onClick={oublier}>{lib.oublier}</button></p>}
         </form>
         <div aria-live="polite" className="rounded-lg bg-navy-50 p-4">
           {attente || !out ? (
             <div data-attente className="rounded-lg border border-dashed border-navy-300 bg-white px-4 py-5 text-center text-sm text-navy-600">
               <p className="font-semibold text-navy-900">{attente?.choisir}</p>
               <p className="mt-1">{lib.invite}</p>
-              {attente?.rapides?.length && !enBoutons(attente) ? <p className="mt-3 flex flex-wrap justify-center gap-2">{attente.rapides.map((r) => (
-                <button key={r} type="button" data-rapide className="rounded-full border border-navy-300 bg-white px-3 py-1 text-xs font-medium text-accent-700 hover:border-accent-500" onClick={() => setRapide(attente.id)(Number(r))}>{attente.options?.find((o) => o.value === r)?.label ?? r}</button>))}</p> : null}
+              {attente?.rapides?.length && !enBoutons(attente) ? <p className="mt-3 flex flex-wrap justify-center gap-2">{attente.rapides.slice(0, 6).map((r) => (
+                <button key={r} type="button" data-rapide={r} className="rounded-full border border-navy-300 bg-white px-3 py-1 text-xs font-medium text-accent-700 hover:border-accent-500" onClick={() => setRapide(attente.id)(Number(r))}>{attente.options?.find((o) => o.value === r)?.label ?? r}</button>))}</p> : null}
             </div>
           ) : (<>
             {!out.vide && <MentionExemple lang={lang} touched={touched} champs={visibles} suppose={exemple ?? exempleSuppose(spec.exemple, v)} />}
@@ -130,6 +129,8 @@ export default function MiniSim({ kind, lang = 'en', href, title, idPrefix = 'm'
                 <p className="mt-1 text-navy-600">{out.sources}</p>
               </details>
             )}
+            {/* Mémoire posée avec le résultat qu'elle produit (défauts du 2026-11-26, point 11). */}
+            {memoire && <p data-memoire className="mt-3 text-xs text-navy-600">{lib.memoire} <button type="button" className={bouton} onClick={oublier}>{lib.oublier}</button></p>}
           </>)}
         </div>
       </div>

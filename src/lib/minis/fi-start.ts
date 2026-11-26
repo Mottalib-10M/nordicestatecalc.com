@@ -1,0 +1,16 @@
+import { avioehtoMaksu } from '../engine/fi';
+import P from '../../data/pays-fi.json';
+import { T, money, lien, start } from './_kit';
+import { BUILD_TODAY } from '../today';
+const eur = money('fi');
+export default (l: string) => {
+  const p = (a: string, b: string) => lien(l, 'fi', a, b);
+  const pe = P.perinto, av = P.avioero;
+  return start(l, T(l, 'Mikä koskee sinua?', 'What applies in your situation?'), T(l, 'Mitä on tapahtunut?', 'What has happened?'), [
+    { label: T(l, 'Läheinen on kuollut', 'A relative has died'), out: { head: [T(l, 'Perunkirjoitus', 'Estate inventory'), T(l, `${pe.perunkirjoitusKk} kuukauden kuluessa`, `within ${pe.perunkirjoitusKk} months`)], rows: [[T(l, 'Perukirja Verohallinnolle', 'Inventory deed to the Tax Administration'), T(l, `${pe.verolleKk} kuukauden kuluessa perunkirjoituksesta`, `within ${pe.verolleKk} month of the inventory`)], [T(l, 'Perintöveroa alkaen', 'Inheritance tax from'), eur(P.perintovero.kynnys, l)]], go: [T(l, 'Laske määräpäivät →', 'Work out the dates →'), p('perukirja', 'estate-inventory')] } },
+    { label: T(l, 'Kuka perii?', 'Who inherits?'), out: { head: [T(l, 'Lapset perivät', 'The children inherit'), T(l, 'tasaosuuksin', 'in equal shares')], rows: [[T(l, 'Leski', 'The widow or widower'), T(l, 'saa pitää yhteisen kodin hallinnassaan', 'may keep possession of the shared home')], [T(l, 'Ei lapsia', 'No children'), T(l, 'puoliso perii kaiken', 'the spouse inherits everything')], [T(l, 'Lakiosa', 'Reserved share'), T(l, 'puolet perintöosasta', 'half of the statutory share')]], go: [T(l, 'Laske perintöosuudet →', 'Work out the shares →'), p('perinto', 'inheritance')] } },
+    { label: T(l, 'Olemme eroamassa', 'We are divorcing'), out: { head: [T(l, 'Harkinta-aika', 'Reconsideration period'), T(l, `${av.harkintaKk} kuukautta`, `${av.harkintaKk} months`)], rows: [[T(l, 'Toinen vaihe haettava', 'Second stage to be applied for'), T(l, 'vuoden kuluessa alusta', 'within a year of the start')], [T(l, 'Hakemusmaksu', 'Application fee'), eur(av.hakemusmaksu, l)], [T(l, 'Jatkokäsittely', 'Second stage'), eur(av.jatkokasittely, l)]], go: [T(l, 'Laske päivämäärät →', 'Work out the dates →'), p('avioero', 'divorce')] } },
+    { label: T(l, 'Menemme naimisiin', 'We are getting married'), out: { head: [T(l, 'Avioehdon rekisteröinti', 'Registering a prenup'), eur(avioehtoMaksu(BUILD_TODAY), l)], rows: [[T(l, 'Muoto', 'Form'), T(l, 'kirjallinen, kaksi esteetöntä todistajaa', 'in writing, two disinterested witnesses')], [T(l, 'Voimaan', 'Takes effect'), T(l, 'kun se on rekisteröity', 'once registered')]], go: [T(l, 'Vertaa ositusta →', 'Compare the division →'), p('avioehto', 'prenuptial-agreement')] } },
+    { label: T(l, 'Haluan tehdä testamentin', 'I want to write a will'), out: { head: [T(l, 'Lasten lakiosa', 'Children’s reserved share'), T(l, 'puolet jäämistöstä', 'half of the estate')], rows: [[T(l, 'Muoto', 'Form'), T(l, `kirjallinen, ${pe.todistajat} todistajaa yhtaikaa läsnä`, `in writing, ${pe.todistajat} witnesses present together`)], [T(l, 'Lakiosavaatimus', 'Claim for the reserved share'), T(l, `${pe.lakiosaVaatimusKk} kuukauden kuluessa tiedoksiannosta`, `within ${pe.lakiosaVaatimusKk} months of service`)]], go: [T(l, 'Laske lakiosa →', 'Work out the reserved share →'), p('testamentti', 'will-forced-share')] } },
+  ]);
+};

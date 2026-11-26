@@ -1,0 +1,55 @@
+import { defineGuide, type Helpers } from '../../lib/guide-types';
+const a = (H: Helpers) => H.ex.estate + H.ex.spouseOwn;
+const ilman = (H: Helpers) => H.M.ositus({ omaisuus: a(H), velat: 0, vapaa: 0 }, { omaisuus: H.ex.spouseOwn, velat: 0, vapaa: 0 });
+const med = (H: Helpers) => H.M.ositus({ omaisuus: a(H), velat: 0, vapaa: H.ex.spouseOwn }, { omaisuus: H.ex.spouseOwn, velat: 0, vapaa: 0 });
+const maksu = (H: Helpers) => H.kr(H.M.avioehtoMaksu(H.today));
+export default defineGuide({
+  id: 'fi-avioehto', pays: 'fi', rubrique: 'par', order: 30, mini: 'fi-avioehto',
+  related: ['fi-ositus', 'fi-avioero', 'fi-testamentti'], sources: ['avioliittolaki', 'avioehtoDvv'],
+  local: {
+    slug: 'avioehto', nav: 'Avioehto: vaikutus ja hinta', card: 'Vertaa ositusta avioehdolla ja ilman, ja katso rekisteröinnin maksu.',
+    title: 'Avioehto 2026: mitä se muuttaa osituksessa ja mitä maksaa',
+    description: 'Avioehto 2026: vertaa ositusta avioehdolla ja ilman, katso avioehtosopimuksen muotovaatimukset ja Digi- ja väestötietoviraston rekisteröintimaksu 2026.',
+    h1: 'Avioehto: mitä se muuttaa osituksessa?',
+    intro: 'Anna kummankin omaisuus ja se osa, joka avioehdolla suljetaan avio-oikeuden ulkopuolelle. Laskuri vertaa ositusta avioehdolla ja ilman.',
+    resume: (H) => `Avioehto on sopimus, jolla puolisot tai kihlakumppanit sulkevat pois avio-oikeuden toistensa omaisuuteen kokonaan tai osittain. Ilman avioehtoa kummallakin puolisolla on avio-oikeus toisen omaisuuteen, ja osituksessa puolisoiden omaisuuden säästö jaetaan tasan riippumatta siitä, kumman nimissä omaisuus on. Jos toisella on ${H.kr(a(H))} ja toisella ${H.kr(H.ex.spouseOwn)}, kumpikin saa ilman avioehtoa ${H.kr(ilman(H).a)}. Jos varakkaamman omaisuudesta ${H.kr(H.ex.spouseOwn)} on avioehdolla suljettu avio-oikeuden ulkopuolelle, hänelle jää ${H.kr(med(H).a)} ja toinen saa ${H.kr(med(H).b)}. Avioehtosopimus on tehtävä kirjallisesti. Sen on oltava päivätty, allekirjoitettu ja kahden esteettömän todistajan todistama. Se tulee voimaan, kun Digi- ja väestötietovirasto on rekisteröinyt sen; ennen vihkimistä jätetty avioehto tulee voimaan vihkipäivänä. Rekisteröinti maksaa ${maksu(H)} vuonna 2026. Avioehto voidaan rajata koskemaan vain avioeroa, jolloin se ei vaikuta lainkaan ositukseen puolison kuoltua.`,
+    faqs: (H) => [
+      { q: 'Mitä avioehdon rekisteröinti maksaa?', a: `Digi- ja väestötietovirasto perii avioehtosopimuksen rekisteröinnistä ${maksu(H)} vuonna 2026. Maksusta lähetetään erillinen lasku käsittelyn jälkeen. Itse sopimuksen voi laatia maksutta, jos sen tekee itse; juristin palkkio ei ole säännelty. Virasto ei tarkasta todistajien esteettömyyttä eikä sopimuksen muotoa, eikä rekisteröinti korjaa muotovirhettä.` },
+      { q: 'Milloin avioehto tulee voimaan?', a: 'Kun se on rekisteröity. Pelkkä allekirjoitettu sopimus kotona ei vielä vaikuta ositukseen. Jos avioehto jätetään rekisteröitäväksi ennen vihkipäivää, se tulee voimaan vasta vihkipäivänä. Rekisteröintiä haetaan kirjallisesti, hakemuksen voi tehdä kumpi tahansa puolisoista, ja liitteeksi tarvitaan alkuperäinen avioehtosopimus. Säilytä rekisteröintitodistus sopimuksen yhteydessä.' },
+      { q: 'Voiko avioehdon tehdä vain avioeron varalle?', a: 'Voi. Avioehto voi olla täydellinen, osittainen tai rajattu tilanteeseen. Usein sovitaan, ettei avio-oikeutta ole, jos avioliitto päättyy eroon, mutta että se on voimassa, jos avioliitto päättyy kuolemaan. Silloin leski saa osituksessa puolet, mutta avioerossa kumpikin pitää omansa. Rajaus on kirjoitettava sopimukseen selvästi.' },
+      { q: 'Voiko avioehdon purkaa tai muuttaa?', a: 'Kyllä, mutta vain uudella avioehtosopimuksella, joka tehdään samassa muodossa ja rekisteröidään. Kumpikaan puoliso ei voi yksin perua avioehtoa. Osituksessa avioehdon noudattamisesta voidaan lisäksi poiketa, jos lopputulos olisi kohtuuton: osituksen sovittelusta päättää viime kädessä tuomioistuin, ja kynnys siihen on käytännössä korkea.' },
+    ],
+    body: (H) => `
+<h2>Avio-oikeus on lähtökohta</h2>
+<p>${H.src('avioliittolaki', 'Avioliittolain')} 35 §:n mukaan kummallakin puolisolla on avio-oikeus toisen omaisuuteen. Sen nojalla eloonjäänyt puoliso ja kuolleen puolison perilliset taikka kumpikin puoliso saavat osituksessa puolet puolisoiden omaisuuden säästöstä. Avioehdolla tästä voidaan poiketa.</p>
+${H.table(['Omaisuus', 'Ilman avioehtoa', 'Avioehdolla'], [['Ennen avioliittoa hankittu', 'jaetaan', 'jää omistajalle, jos niin sovitaan'], ['Avioliiton aikana hankittu', 'jaetaan', 'jää omistajalle, jos niin sovitaan'], ['Perintö tai lahja, jossa määräys avio-oikeudesta', 'jää saajalle', 'jää saajalle']], 'Mitä osituksessa jaetaan', ['l', 'l', 'l'])}
+<h2>Muoto ja rekisteröinti</h2>
+<p>Avioliittolain 42 §:n mukaan avioehtosopimus on tehtävä kirjallisesti, ja 44 §:n mukaan se tulee voimaan, kun se on rekisteröity. ${H.src('avioehtoDvv', 'Digi- ja väestötietoviraston')} mukaan pätevän sopimuksen on oltava kirjallinen, päivätty, allekirjoitettu ja kahden esteettömän todistajan todistama.</p>
+<h2>Avioehto ja perintö</h2>
+<p>Avioehto vaikuttaa myös siihen, mitä kuuluu vainajan jäämistöön: jos avio-oikeutta ei ole, leski ei saa osituksessa mitään vainajan omaisuudesta. Leskeä voi silloin suojata ${H.a('fi-testamentti', 'testamentilla')}. Osituksen laskutapa on sivulla ${H.a('fi-ositus', 'ositus')} ja eron aikataulu sivulla ${H.a('fi-avioero', 'avioero')}.</p>
+<h2>Milloin avioehtoa kannattaa harkita</h2>
+<p>Avioehtoa harkitaan usein, kun toisella on yritys, sukutila tai muuta omaisuutta, jonka halutaan pysyvän omistajallaan, tai kun puolisoilla on lapsia aiemmista liitoista. Osittaisella avioehdolla voidaan sulkea pois avio-oikeus vain tiettyyn omaisuuteen, esimerkiksi ennen avioliittoa hankittuun asuntoon. Sopimuksessa voidaan määrätä, että avio-oikeutta ei ole myöskään omaisuuden tuottoon tai sen sijaan tulleeseen omaisuuteen. Mitä tarkemmin omaisuus yksilöidään, sitä vähemmän syntyy riitoja osituksessa. Avioehto ei vaikuta siihen, kuka omistaa mitä avioliiton aikana, eikä siihen, kuka vastaa veloista: kumpikin vastaa yksin omista veloistaan. Se ratkaisee vain, mitä osituksessa jaetaan. Avioehdon voi tehdä ennen vihkimistä tai milloin tahansa avioliiton aikana, kunhan se ehditään rekisteröidä.</p>`,
+  },
+  en: {
+    slug: 'prenuptial-agreement', nav: 'Prenuptial agreement', card: 'Compare a Finnish property division with and without a prenup, and the fee.',
+    title: 'Prenuptial agreement in Finland 2026: effect and the fee',
+    description: 'Prenuptial agreement in Finland for 2026: compare the property division with and without an avioehto, the form the law requires and the registration fee.',
+    h1: 'Prenuptial agreement in Finland (avioehto): what does it change?',
+    intro: 'Enter each spouse’s assets and the part the agreement excludes from the marital right. The calculator compares the division with and without it.',
+    resume: (H) => `An avioehto is the Finnish marital property agreement by which spouses or an engaged couple exclude the marital right in each other’s property, wholly or in part. Without one, each spouse has a marital right in the other’s property, and on a property division the spouses’ net property is split equally, whoever’s name it is in. If one has ${H.kr(a(H))} and the other ${H.kr(H.ex.spouseOwn)}, each receives ${H.kr(ilman(H).a)} with no agreement. If ${H.kr(H.ex.spouseOwn)} of the richer spouse’s property is excluded by the agreement, that spouse keeps ${H.kr(med(H).a)} and the other receives ${H.kr(med(H).b)}. The agreement must be made in writing. It must be dated, signed and attested by two disinterested witnesses. It takes effect once the Digital and Population Data Services Agency has registered it; an agreement submitted before the wedding takes effect on the wedding day. Registration costs ${maksu(H)} in 2026. It can be limited to divorce only, so that it does not affect the division on a spouse’s death.`,
+    faqs: (H) => [
+      { q: 'What does it cost to register a prenup in Finland?', a: `The Digital and Population Data Services Agency charges ${maksu(H)} in 2026 to register a marital property agreement. A separate invoice is sent after processing. Drawing up the agreement costs nothing if you do it yourselves; a lawyer’s fee is not regulated. The Agency does not check the witnesses or the form, and registration does not cure a formal defect.` },
+      { q: 'When does a Finnish prenup take effect?', a: 'Once it has been registered. A signed agreement kept at home does not yet affect a division. If it is submitted for registration before the wedding day, it takes effect only on the wedding day. Registration is requested in writing, either spouse may apply, and the original agreement must be attached.' },
+      { q: 'Can a Finnish prenup apply to divorce only?', a: 'Yes. The agreement can be total, partial or limited to a situation. Couples often agree that there is no marital right if the marriage ends in divorce, but that it applies if the marriage ends by death. The survivor then receives half in the division, while on divorce each keeps their own. The limitation must be written clearly into the agreement.' },
+      { q: 'Can a Finnish prenup be cancelled or changed?', a: 'Yes, but only by a new marital property agreement made in the same form and registered. Neither spouse can withdraw it alone. In a division the agreement may also be departed from if the result would be unreasonable: adjustment of the division is ultimately decided by a court.' },
+    ],
+    body: (H) => `
+<h2>The marital right is the starting point</h2>
+<p>Under the ${H.src('avioliittolaki', 'Marriage Act')} s. 35 each spouse has a marital right in the other’s property. By virtue of it the surviving spouse and the heirs of the deceased spouse, or each spouse, receive half of the spouses’ net property in the division. A prenup can depart from this.</p>
+${H.table(['Property', 'No prenup', 'With a prenup'], [['Acquired before the marriage', 'shared', 'stays with the owner if so agreed'], ['Acquired during the marriage', 'shared', 'stays with the owner if so agreed'], ['Inherited or given free of the marital right', 'stays with the recipient', 'stays with the recipient']], 'What is shared in a division', ['l', 'l', 'l'])}
+<h2>Form and registration</h2>
+<p>Under s. 42 a marital property agreement must be made in writing, and under s. 44 it takes effect once registered. According to the ${H.src('avioehtoDvv', 'Digital and Population Data Services Agency')}, a valid agreement must be in writing, dated, signed and attested by two disinterested witnesses.</p>
+<h2>Prenup and inheritance</h2>
+<p>A prenup also affects what belongs to a deceased spouse’s estate: with no marital right, the survivor receives nothing from the deceased’s property in the division. The survivor can then be protected by a ${H.a('fi-testamentti', 'will')}. See ${H.a('fi-ositus', 'property division')} for the arithmetic and ${H.a('fi-avioero', 'divorce')} for the timetable.</p>`,
+  },
+});

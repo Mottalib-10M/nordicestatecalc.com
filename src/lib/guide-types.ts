@@ -77,7 +77,8 @@ export interface HomeDef {
   mini: string;
   outil?: Record<string, number>;
   sources: string[];
-  texte: Omit<PageText, 'slug' | 'nav' | 'card'>;
+  /** `avant` : bloc visible sous l'outil, avant la liste des pages (accueil anglais : le tableau des quatre pays). */
+  texte: Omit<PageText, 'slug' | 'nav' | 'card'> & { avant?: (h: Helpers) => string };
 }
 export const defineHome = (h: HomeDef): HomeDef => h;
 /** Chiffres clés d'un pays pour la comparaison de l'accueil anglais : chaque moteur exporte `synthese()`. */

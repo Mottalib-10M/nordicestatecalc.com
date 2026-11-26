@@ -7,124 +7,124 @@ check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
 > nordicestatecalc.com@0.1.0 build
 > astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
 
-21:11:18 [types] Generated 27ms
-21:11:18 [build] output: "static"
-21:11:18 [build] mode: "static"
-21:11:18 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
-21:11:18 [build] Collecting build info...
-21:11:18 [build] ✓ Completed in 43ms.
-21:11:18 [build] Building static entrypoints...
-21:11:19 [vite] ✓ built in 1.51s
-21:11:20 [vite] ✓ built in 723ms
-21:11:20 [build] Rearranging server assets...
+21:15:45 [types] Generated 18ms
+21:15:45 [build] output: "static"
+21:15:45 [build] mode: "static"
+21:15:45 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
+21:15:45 [build] Collecting build info...
+21:15:45 [build] ✓ Completed in 33ms.
+21:15:45 [build] Building static entrypoints...
+21:15:47 [vite] ✓ built in 1.51s
+21:15:47 [vite] ✓ built in 817ms
+21:15:47 [build] Rearranging server assets...
 
  generating static routes 
-21:11:20   ├─ /404.html (+11ms) 
-21:11:20   ├─ /embed/inheritance/index.html (+15ms) 
-21:11:20   ├─ /en/widget/index.html (+6ms) 
-21:11:20   ├─ /en/about/index.html (+5ms) 
-21:11:20   ├─ /sv/om-oss/index.html (+4ms) 
-21:11:20   ├─ /nb/om-oss/index.html (+5ms) 
-21:11:20   ├─ /da/kontakt-og-om-os/index.html (+4ms) 
-21:11:20   ├─ /fi/tietoa/index.html (+6ms) 
-21:11:20   ├─ /en/method/index.html (+5ms) 
-21:11:20   ├─ /sv/metoder/index.html (+3ms) 
-21:11:20   ├─ /nb/metode/index.html (+3ms) 
-21:11:20   ├─ /da/metode/index.html (+2ms) 
-21:11:20   ├─ /fi/laskentatapa/index.html (+2ms) 
-21:11:20   ├─ /en/legal-notice/index.html (+3ms) 
-21:11:20   ├─ /sv/villkor/index.html (+3ms) 
-21:11:20   ├─ /nb/vilkar/index.html (+3ms) 
-21:11:20   ├─ /da/vilkaar/index.html (+3ms) 
-21:11:20   ├─ /fi/kayttoehdot/index.html (+2ms) 
-21:11:20   ├─ /en/privacy/index.html (+2ms) 
-21:11:20   ├─ /sv/integritetspolicy/index.html (+2ms) 
-21:11:20   ├─ /nb/personvern/index.html (+5ms) 
-21:11:20   ├─ /da/privatliv/index.html (+2ms) 
-21:11:20   ├─ /fi/tietosuoja/index.html (+2ms) 
-21:11:20   ├─ /en/cookies/index.html (+2ms) 
-21:11:20   ├─ /sv/cookies/index.html (+2ms) 
-21:11:20   ├─ /nb/informasjonskapsler/index.html (+2ms) 
-21:11:20   ├─ /da/cookies/index.html (+2ms) 
-21:11:20   ├─ /fi/evasteet/index.html (+1ms) 
-21:11:20   ├─ /en/index.html (+14ms) 
-21:11:20   ├─ /sv/index.html (+6ms) 
-21:11:20   ├─ /nb/index.html (+3ms) 
-21:11:20   ├─ /da/index.html (+5ms) 
-21:11:20   ├─ /fi/index.html (+5ms) 
-21:11:20   ├─ /da/doedsbo/index.html (+8ms) 
-21:11:20   ├─ /en/denmark/estate-administration/index.html (+6ms) 
-21:11:20   ├─ /fi/perukirja/index.html (+7ms) 
-21:11:20   ├─ /en/finland/estate-inventory/index.html (+6ms) 
-21:11:20   ├─ /nb/arv/index.html (+4ms) 
-21:11:20   ├─ /en/norway/inheritance/index.html (+4ms) 
-21:11:20   ├─ /sv/bouppteckning/index.html (+7ms) 
-21:11:20   ├─ /en/sweden/estate-inventory/index.html (+7ms) 
-21:11:20   ├─ /da/arv/index.html (+6ms) 
-21:11:20   ├─ /en/denmark/inheritance/index.html (+5ms) 
-21:11:20   ├─ /fi/kuolinpesa/index.html (+3ms) 
-21:11:20   ├─ /en/finland/estate-of-a-deceased/index.html (+4ms) 
-21:11:20   ├─ /nb/uskiftet-bo/index.html (+6ms) 
-21:11:20   ├─ /en/norway/undivided-estate/index.html (+5ms) 
-21:11:20   ├─ /sv/dodsbo/index.html (+5ms) 
-21:11:20   ├─ /en/sweden/estate-of-a-deceased/index.html (+4ms) 
-21:11:20   ├─ /da/uskiftet-bo/index.html (+7ms) 
-21:11:20   ├─ /en/denmark/undivided-estate/index.html (+5ms) 
-21:11:20   ├─ /sv/arvskifte/index.html (+6ms) 
-21:11:20   ├─ /en/sweden/estate-distribution/index.html (+4ms) 
-21:11:20   ├─ /da/testamente/index.html (+4ms) 
-21:11:20   ├─ /en/denmark/will-forced-share/index.html (+4ms) 
-21:11:20   ├─ /fi/perinto/index.html (+5ms) 
-21:11:20   ├─ /en/finland/inheritance/index.html (+5ms) 
-21:11:20   ├─ /nb/testament/index.html (+4ms) 
-21:11:20   ├─ /en/norway/will-forced-share/index.html (+4ms) 
-21:11:20   ├─ /sv/testamente/index.html (+3ms) 
-21:11:20   ├─ /en/sweden/will-forced-share/index.html (+4ms) 
-21:11:20   ├─ /da/arveafgift/index.html (+4ms) 
-21:11:20   ├─ /en/denmark/inheritance-tax/index.html (+4ms) 
-21:11:20   ├─ /fi/testamentti/index.html (+4ms) 
-21:11:20   ├─ /en/finland/will-forced-share/index.html (+4ms) 
-21:11:20   ├─ /nb/arveavgift/index.html (+4ms) 
-21:11:20   ├─ /en/norway/inheritance-tax/index.html (+4ms) 
-21:11:20   ├─ /sv/arvsskatt/index.html (+4ms) 
-21:11:20   ├─ /en/sweden/inheritance-tax/index.html (+4ms) 
-21:11:20   ├─ /sv/gavobrev/index.html (+4ms) 
-21:11:20   ├─ /en/sweden/gift-deed/index.html (+4ms) 
-21:11:20   ├─ /da/aegtepagt/index.html (+5ms) 
-21:11:20   ├─ /en/denmark/marital-agreement/index.html (+4ms) 
-21:11:20   ├─ /fi/avioehto/index.html (+4ms) 
-21:11:20   ├─ /en/finland/prenuptial-agreement/index.html (+4ms) 
-21:11:20   ├─ /nb/ektepakt/index.html (+4ms) 
-21:11:20   ├─ /en/norway/marital-agreement/index.html (+5ms) 
-21:11:20   ├─ /sv/skilsmassa/index.html (+12ms) 
-21:11:20   ├─ /en/sweden/divorce/index.html (+9ms) 
-21:11:20   ├─ /da/skilsmisse/index.html (+7ms) 
-21:11:20   ├─ /en/denmark/divorce/index.html (+17ms) 
-21:11:21   ├─ /fi/ositus/index.html (+16ms) 
-21:11:21   ├─ /en/finland/property-division/index.html (+5ms) 
-21:11:21   ├─ /nb/skilsmisse/index.html (+12ms) 
-21:11:21   ├─ /en/norway/divorce/index.html (+5ms) 
-21:11:21   ├─ /sv/bodelning/index.html (+4ms) 
-21:11:21   ├─ /en/sweden/property-division/index.html (+3ms) 
-21:11:21   ├─ /fi/avioero/index.html (+5ms) 
-21:11:21   ├─ /en/finland/divorce/index.html (+5ms) 
-21:11:21   ├─ /sv/aktenskapsforord/index.html (+5ms) 
-21:11:21   ├─ /en/sweden/prenuptial-agreement/index.html (+3ms) 
-21:11:21   ├─ /sv/samboavtal/index.html (+3ms) 
-21:11:21   ├─ /en/sweden/cohabitation-agreement/index.html (+3ms) 
-21:11:21   ├─ /da/fremtidsfuldmagt/index.html (+3ms) 
-21:11:21   ├─ /en/denmark/lasting-power-of-attorney/index.html (+3ms) 
-21:11:21   ├─ /fi/valtakirja-kuolinpesa/index.html (+3ms) 
-21:11:21   ├─ /en/finland/estate-power-of-attorney/index.html (+3ms) 
-21:11:21   ├─ /nb/fremtidsfullmakt/index.html (+2ms) 
-21:11:21   ├─ /en/norway/lasting-power-of-attorney/index.html (+3ms) 
-21:11:21   ├─ /index.html (+6ms) 
-21:11:21 ✓ Completed in 530ms.
+21:15:47   ├─ /404.html (+16ms) 
+21:15:47   ├─ /embed/inheritance/index.html (+21ms) 
+21:15:48   ├─ /en/widget/index.html (+10ms) 
+21:15:48   ├─ /en/about/index.html (+8ms) 
+21:15:48   ├─ /sv/om-oss/index.html (+5ms) 
+21:15:48   ├─ /nb/om-oss/index.html (+5ms) 
+21:15:48   ├─ /da/kontakt-og-om-os/index.html (+5ms) 
+21:15:48   ├─ /fi/tietoa/index.html (+4ms) 
+21:15:48   ├─ /en/method/index.html (+5ms) 
+21:15:48   ├─ /sv/metoder/index.html (+4ms) 
+21:15:48   ├─ /nb/metode/index.html (+3ms) 
+21:15:48   ├─ /da/metode/index.html (+3ms) 
+21:15:48   ├─ /fi/laskentatapa/index.html (+3ms) 
+21:15:48   ├─ /en/legal-notice/index.html (+2ms) 
+21:15:48   ├─ /sv/villkor/index.html (+3ms) 
+21:15:48   ├─ /nb/vilkar/index.html (+2ms) 
+21:15:48   ├─ /da/vilkaar/index.html (+3ms) 
+21:15:48   ├─ /fi/kayttoehdot/index.html (+3ms) 
+21:15:48   ├─ /en/privacy/index.html (+2ms) 
+21:15:48   ├─ /sv/integritetspolicy/index.html (+2ms) 
+21:15:48   ├─ /nb/personvern/index.html (+2ms) 
+21:15:48   ├─ /da/privatliv/index.html (+2ms) 
+21:15:48   ├─ /fi/tietosuoja/index.html (+2ms) 
+21:15:48   ├─ /en/cookies/index.html (+2ms) 
+21:15:48   ├─ /sv/cookies/index.html (+4ms) 
+21:15:48   ├─ /nb/informasjonskapsler/index.html (+2ms) 
+21:15:48   ├─ /da/cookies/index.html (+2ms) 
+21:15:48   ├─ /fi/evasteet/index.html (+2ms) 
+21:15:48   ├─ /en/index.html (+17ms) 
+21:15:48   ├─ /sv/index.html (+12ms) 
+21:15:48   ├─ /nb/index.html (+6ms) 
+21:15:48   ├─ /da/index.html (+15ms) 
+21:15:48   ├─ /fi/index.html (+6ms) 
+21:15:48   ├─ /da/doedsbo/index.html (+17ms) 
+21:15:48   ├─ /en/denmark/estate-administration/index.html (+17ms) 
+21:15:48   ├─ /fi/perukirja/index.html (+9ms) 
+21:15:48   ├─ /en/finland/estate-inventory/index.html (+8ms) 
+21:15:48   ├─ /nb/arv/index.html (+4ms) 
+21:15:48   ├─ /en/norway/inheritance/index.html (+5ms) 
+21:15:48   ├─ /sv/bouppteckning/index.html (+7ms) 
+21:15:48   ├─ /en/sweden/estate-inventory/index.html (+7ms) 
+21:15:48   ├─ /da/arv/index.html (+8ms) 
+21:15:48   ├─ /en/denmark/inheritance/index.html (+9ms) 
+21:15:48   ├─ /fi/kuolinpesa/index.html (+11ms) 
+21:15:48   ├─ /en/finland/estate-of-a-deceased/index.html (+9ms) 
+21:15:48   ├─ /nb/uskiftet-bo/index.html (+9ms) 
+21:15:48   ├─ /en/norway/undivided-estate/index.html (+8ms) 
+21:15:48   ├─ /sv/dodsbo/index.html (+9ms) 
+21:15:48   ├─ /en/sweden/estate-of-a-deceased/index.html (+4ms) 
+21:15:48   ├─ /da/uskiftet-bo/index.html (+7ms) 
+21:15:48   ├─ /en/denmark/undivided-estate/index.html (+6ms) 
+21:15:48   ├─ /sv/arvskifte/index.html (+4ms) 
+21:15:48   ├─ /en/sweden/estate-distribution/index.html (+4ms) 
+21:15:48   ├─ /da/testamente/index.html (+4ms) 
+21:15:48   ├─ /en/denmark/will-forced-share/index.html (+4ms) 
+21:15:48   ├─ /fi/perinto/index.html (+5ms) 
+21:15:48   ├─ /en/finland/inheritance/index.html (+3ms) 
+21:15:48   ├─ /nb/testament/index.html (+3ms) 
+21:15:48   ├─ /en/norway/will-forced-share/index.html (+3ms) 
+21:15:48   ├─ /sv/testamente/index.html (+3ms) 
+21:15:48   ├─ /en/sweden/will-forced-share/index.html (+3ms) 
+21:15:48   ├─ /da/arveafgift/index.html (+4ms) 
+21:15:48   ├─ /en/denmark/inheritance-tax/index.html (+4ms) 
+21:15:48   ├─ /fi/testamentti/index.html (+12ms) 
+21:15:48   ├─ /en/finland/will-forced-share/index.html (+6ms) 
+21:15:48   ├─ /nb/arveavgift/index.html (+3ms) 
+21:15:48   ├─ /en/norway/inheritance-tax/index.html (+4ms) 
+21:15:48   ├─ /sv/arvsskatt/index.html (+5ms) 
+21:15:48   ├─ /en/sweden/inheritance-tax/index.html (+4ms) 
+21:15:48   ├─ /sv/gavobrev/index.html (+3ms) 
+21:15:48   ├─ /en/sweden/gift-deed/index.html (+4ms) 
+21:15:48   ├─ /da/aegtepagt/index.html (+3ms) 
+21:15:48   ├─ /en/denmark/marital-agreement/index.html (+5ms) 
+21:15:48   ├─ /fi/avioehto/index.html (+4ms) 
+21:15:48   ├─ /en/finland/prenuptial-agreement/index.html (+4ms) 
+21:15:48   ├─ /nb/ektepakt/index.html (+4ms) 
+21:15:48   ├─ /en/norway/marital-agreement/index.html (+4ms) 
+21:15:48   ├─ /sv/skilsmassa/index.html (+5ms) 
+21:15:48   ├─ /en/sweden/divorce/index.html (+5ms) 
+21:15:48   ├─ /da/skilsmisse/index.html (+5ms) 
+21:15:48   ├─ /en/denmark/divorce/index.html (+5ms) 
+21:15:48   ├─ /fi/ositus/index.html (+4ms) 
+21:15:48   ├─ /en/finland/property-division/index.html (+6ms) 
+21:15:48   ├─ /nb/skilsmisse/index.html (+5ms) 
+21:15:48   ├─ /en/norway/divorce/index.html (+6ms) 
+21:15:48   ├─ /sv/bodelning/index.html (+5ms) 
+21:15:48   ├─ /en/sweden/property-division/index.html (+4ms) 
+21:15:48   ├─ /fi/avioero/index.html (+6ms) 
+21:15:48   ├─ /en/finland/divorce/index.html (+7ms) 
+21:15:48   ├─ /sv/aktenskapsforord/index.html (+4ms) 
+21:15:48   ├─ /en/sweden/prenuptial-agreement/index.html (+4ms) 
+21:15:48   ├─ /sv/samboavtal/index.html (+4ms) 
+21:15:48   ├─ /en/sweden/cohabitation-agreement/index.html (+3ms) 
+21:15:48   ├─ /da/fremtidsfuldmagt/index.html (+3ms) 
+21:15:48   ├─ /en/denmark/lasting-power-of-attorney/index.html (+4ms) 
+21:15:48   ├─ /fi/valtakirja-kuolinpesa/index.html (+4ms) 
+21:15:48   ├─ /en/finland/estate-power-of-attorney/index.html (+4ms) 
+21:15:48   ├─ /nb/fremtidsfullmakt/index.html (+3ms) 
+21:15:48   ├─ /en/norway/lasting-power-of-attorney/index.html (+3ms) 
+21:15:48   ├─ /index.html (+6ms) 
+21:15:48 ✓ Completed in 614ms.
 
-21:11:21 [build] ✓ Completed in 2.82s.
-21:11:21 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
-21:11:21 [build] 100 page(s) built in 2.91s
-21:11:21 [build] Complete!
+21:15:48 [build] ✓ Completed in 2.99s.
+21:15:48 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+21:15:48 [build] 100 page(s) built in 3.07s
+21:15:48 [build] Complete!
 typo-nbsp: 2 espace(s) rendue(s) insécable(s) dans 19 page(s)
 typo-nbsp: 24 tiret(s) cadratin remplacé(s) par une virgule
 check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
@@ -134,8 +134,8 @@ check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre 
 
  Test Files  6 passed (6)
       Tests  183 passed (183)
-   Start at  21:11:22
-   Duration  993ms (transform 1.75s, setup 0ms, import 2.49s, tests 556ms, environment 1ms)
+   Start at  21:15:49
+   Duration  1.64s (transform 2.87s, setup 0ms, import 4.05s, tests 959ms, environment 1ms)
 
 typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
 typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
@@ -173,10 +173,100 @@ check-sources: 41 source(s), 0 morte(s), 0 injoignable(s), 0 bloquée(s) aux rob
 . : 81 pages, 81 avec hreflang, 0 à corriger
 . : 45 page(s) en langue locale, 0 sans version anglaise
 check-portefeuille : 0 paragraphe(s) copiés, 0 site(s) du portefeuille liés, 59 sites comparés.
-check-cookies : 5 défaut(s) dans nordicestatecalc.com
-  - da/privatliv/index.html : ne dit pas qu'aucun cookie n'est déposé
-  - en/privacy/index.html : ne dit pas qu'aucun cookie n'est déposé
-  - fi/tietosuoja/index.html : ne dit pas qu'aucun cookie n'est déposé
-  - nb/personvern/index.html : ne dit pas qu'aucun cookie n'est déposé
-  - sv/integritetspolicy/index.html : ne dit pas qu'aucun cookie n'est déposé
+check-cookies : 0 défaut (101 pages, Clarity sur 0, GA4 sur 0, langues da, en, fi, nb, sv)
+check-droits : 99 page(s) lues dans dist ; licences citées : aucune ; workflow planifié : non
+  (a) liens soumis à autorisation (citer l’organisme sans lien : titre, adresse en texte, date) : 0
+  (b) relais juridique présenté comme officiel (lien vers le texte officiel, ou « relais non officiel ») : 0
+  (c) copie web.archive.org présentée comme officielle (écrire « copie archivée du JJ/MM/AAAA ») : 0
+  (d) attribution de licence absente du pied de page : 0
+  (e) promesse de mise à jour sans workflow planifié (écrire « lu le JJ/MM/AAAA, mise à jour manuelle ») : 0
+check-droits : 0 défaut
+check-copie : sans objet (pas de data/textes-sources/*.txt)
+  trame        ok         site le plus proche : gruendungsrechner.de (build local) (54 % de blocs en commun)
+  chiffres     ok         date de mise à jour visible · 6 source(s) officielle(s) liée(s)
+  credibilite  ok         À propos lié · méthode liée
+  reseau       ok         liens vers : aucun site du portefeuille
+  publicite    ok         0 emplacement(s) publicitaire(s) sur l’accueil
+check-regles : 331 accueils comparés, 0 règle(s) KO ou à revoir
+check-motcle : 59/73 page(s) où le terme-clé du titre manque {'H2': 56, '1er paragraphe': 35, 'H1': 5}
+  /da/aegtepagt/                                « Ægtepagt » absent de : H2
+      1er § : Indtast formuen for hver af jer, og hvor meget der skal være særeje. Beregneren sammenlign
+  /da/arveafgift/                               « Arveafgift » absent de : 1er paragraphe, H2
+      1er § : Indtast den arv, der går til børn og andre nære slægtninge, og dødsåret. Beregneren viser 
+  /da/doedsbo/                                  « Dødsbo » absent de : 1er paragraphe, H2
+      1er § : Indtast boets værdi og hvem der er efterladte. Beregneren viser den skifteform, boet kan f
+  /da/fremtidsfuldmagt/                         « Fremtidsfuldmagt » absent de : 1er paragraphe, H2
+      1er § : Svar på tre spørgsmål om, hvor langt du er. Beregneren viser, hvad der mangler, og de offe
+  /da/                                          « Arv, dødsbo, boafgift og skilsmisse » absent de : H1, 1er paragraphe, H2
+      1er § : Vælg, hvad der er sket. Du får reglen, der gælder, fristen eller beløbet, og linket til de
+  /da/kontakt-og-om-os/                         « Om Nordic Estate Calc » absent de : H2
+      1er § : Nordic Estate Calc forklarer, hvad loven siger efter et dødsfald eller et brud, og regner 
+  /da/testamente/                               « Testamente » absent de : H2
+      1er § : Indtast det, du efterlader dig, om du er gift, og antal børn. Beregneren viser tvangsarven
+  /en/denmark/estate-administration/            « Estate administration in Denmark » absent de : H2
+      1er § : Enter the value of the estate and who survives. The tool shows the form of administration 
+  /en/denmark/inheritance-tax/                  « Inheritance tax in Denmark » absent de : 1er paragraphe, H2
+      1er § : Enter the inheritance going to children and other close relatives and the year of death. T
+  /en/denmark/inheritance/                      « Inheritance in Denmark » absent de : H2
+      1er § : Enter the deceased’s share of the property and who survives. The calculator applies the Da
+  /en/denmark/lasting-power-of-attorney/        « Lasting power of attorney in Denmark » absent de : 1er paragraphe, H2
+      1er § : Answer three questions about how far you have got. The tool shows what is still missing an
+  /en/denmark/marital-agreement/                « Marital agreement in Denmark » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s assets and how much is to be separate property. The calculator compare
+  /en/denmark/will-forced-share/                « Wills in Denmark » absent de : 1er paragraphe, H2
+      1er § : Enter what you leave, whether you are married and the number of children. The calculator s
+  /en/finland/divorce/                          « Divorce in Finland » absent de : 1er paragraphe, H2
+      1er § : Enter the day the application is filed and whether you have lived apart for two years. The
+  /en/finland/estate-inventory/                 « Estate inventory in Finland » absent de : 1er paragraphe, H2
+      1er § : Enter the date of death. The calculator shows the last day for the inventory meeting and t
+  /en/finland/estate-of-a-deceased/             « Estate of a deceased in Finland » absent de : H1, H2
+      1er § : Say whether the deceased left a spouse, children or a beneficiary under a will. The tool l
+  /en/finland/estate-power-of-attorney/         « Power of attorney for an estate in Finland » absent de : 1er paragraphe, H2
+      1er § : Give the number of parties, who is to be authorised and for what. The tool shows how many 
+  /en/finland/prenuptial-agreement/             « Prenuptial agreement in Finland » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s assets and the part the agreement excludes from the marital right. The
+  /en/finland/property-division/                « Property division in Finland » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s property and debts. The calculator deducts the debts, splits the net i
+  /en/finland/will-forced-share/                « Wills in Finland » absent de : 1er paragraphe, H2
+      1er § : Enter the value of your estate and the number of children. The calculator shows each child
+  /en/                                          « Nordic inheritance, wills and divorce calculators » absent de : H2
+      1er § : Choose the country whose law applies, then enter the estate and the family. The calculator
+  /en/norway/inheritance-tax/                   « Inheritance tax in Norway » absent de : H2
+      1er § : Enter the sale price and the deceased’s cost base. The calculator shows your cost base and
+  /en/norway/inheritance/                       « Inheritance in Norway » absent de : H2
+      1er § : Enter the deceased’s net estate and who survives. The calculator applies the Norwegian Inh
+  /en/norway/lasting-power-of-attorney/         « Lasting power of attorney in Norway » absent de : 1er paragraphe, H2
+      1er § : Answer four questions about how the document was made. The check shows whether the form re
+  /en/norway/marital-agreement/                 « Marital agreement in Norway » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s assets and how much is to be separate property. The calculator compare
+  /en/norway/undivided-estate/                  « Undivided estate in Norway » absent de : H2
+      1er § : Enter the date of death and whether the deceased had children from another relationship. T
+  /en/norway/will-forced-share/                 « Wills in Norway » absent de : 1er paragraphe, H2
+      1er § : Enter your net estate and the number of children. The calculator shows each child’s reserv
+  /en/sweden/cohabitation-agreement/            « Cohabitation agreement in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter the value of the home and household goods bought for joint use and the loans on them
+  /en/sweden/divorce/                           « Divorce in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter the day the application is filed, whether you both agree and whether a child under 1
+  /en/sweden/estate-inventory/                  « Estate inventory in Sweden » absent de : H2
+      1er § : Enter the date of death and what the estate owns. The calculator shows the last day for th
+  /en/sweden/estate-of-a-deceased/              « Estate of a deceased in Sweden » absent de : H1, H2
+      1er § : Say whether the deceased was married or cohabiting, the number of children and whether the
+  /en/sweden/gift-deed/                         « Deed of gift in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter the tax-assessed value and what the recipient pays or takes over in loans. The calcu
+  /en/sweden/prenuptial-agreement/              « Prenuptial agreement in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s assets and how much is to be separate property. The calculator compare
+  /en/sweden/property-division/                 « Property division in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter each spouse’s marital property and debts. The calculator deducts the debts, splits t
+  /en/sweden/will-forced-share/                 « Wills in Sweden » absent de : 1er paragraphe, H2
+      1er § : Enter your estate and the number of children. The calculator shows each child’s reserved s
+  /fi/avioero/                                  « Avioero » absent de : H2
+      1er § : Anna päivä, jona avioerohakemus jätetään, ja kerro, oletteko asuneet erillään kaksi vuotta
+  /fi/                                          « Perintö, perukirja, ositus ja avioero » absent de : H1, 1er paragraphe, H2
+      1er § : Valitse, mitä on tapahtunut. Saat tilanteeseesi sopivan säännön, määräajan tai summan ja l
+  /fi/kuolinpesa/                               « Kuolinpesä » absent de : H2
+      1er § : Kerro, jäikö vainajalta puoliso, lapsia tai testamentin saaja. Laskuri luettelee kuolinpes
+  /fi/ositus/                                   « Ositus » absent de : 1er paragraphe
+      1er § : Anna kummankin puolison omaisuus ja velat. Laskuri vähentää velat, jakaa säästön puoliksi 
+  /fi/perukirja/                                « Perukirja » absent de : H2
+      1er § : Anna kuolinpäivä. Laskuri näyttää perunkirjoituksen viimeisen päivän ja päivän, jolloin pe
 EXIT 1

@@ -23,7 +23,7 @@ const faqs = x.faqs(H).map((f) => ({ ...f, q: f.q.replace(/<[^>]+>/g, ''), a: f.
 const srcDe = (k: string) => { const [p, c] = k.includes(':') ? (k.split(':') as [Pays, string]) : [home.pays, k]; const s = PP[p].sources[c]; if (!s) throw new Error(`source inconnue ${k}`); return s; };
 const sources = home.sources.map((k) => ({ name: srcDe(k).label[lang] ?? srcDe(k).label.en, url: srcDe(k).url }));
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(faqs, lang)];
-const cats: Array<{ label: string; links: Array<{ href: string; label: string }>; id?: string }> = lang === 'en' ? parPays(true) : [...navCategories(lang), ...navDirect(lang).map((l) => ({ label: l.label, sub: '', links: [l] }))];
+const cats: Array<{ label: string; sub?: string; links: Array<{ href: string; label: string }>; id?: string }> = lang === 'en' ? parPays(true) : [...navCategories(lang), ...navDirect(lang).map((l) => ({ label: l.label, sub: '', links: [l] }))];
 const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[^>]+>/g, '');
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} sources={sources}>
@@ -36,13 +36,16 @@ const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[
   </div>
   <Clamp text={resume} lang={lang} id="clamp-home" sentences={2} class="mt-6" />
   <p class="mt-3 text-sm text-navy-700">{ui.publishedBy} <a href={route('about', lang)} class="underline">{AUTHOR_NAME}</a>{ui.independent} · <a href={route('method', lang)} class="underline">{label('method', lang)}</a></p>
-  <section class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-chrome>
+  {x.avant && <section class="prose prose-slate mt-8 max-w-none"><Fragment set:html={x.avant(H)} /></section>}
+  {/* Les pages du pays (ou des quatre pays en anglais) : un article par rubrique, titre et liens ; ancres par pays. */}
+  <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-chrome>
     {cats.map((c) => (
-      <div id={c.id} class="scroll-mt-24 rounded-lg border-t-4 border-[#FECC02] bg-navy-50 p-4">
-        <p class="font-semibold text-navy-900">{c.label}</p>
+      <article id={c.id} class="scroll-mt-24 rounded-lg border-t-4 border-[#FECC02] bg-navy-50 p-4">
+        <h2 class="text-base font-semibold text-navy-900">{c.label}</h2>
+        {c.sub && <p class="mt-1 text-sm text-navy-700">{c.sub}</p>}
         <ul class="mt-2 space-y-1 text-sm">{c.links.map((k) => <li><a href={k.href} class="text-accent-700 underline">{k.label}</a></li>)}</ul>
-      </div>
+      </article>
     ))}
-  </section>
+  </div>
   <Fragment slot="fond"><Fragment set:html={x.body(H)} /></Fragment>
 </PageLayout>

@@ -28,7 +28,7 @@ export default defineHome({
       { q: 'How often are the Nordic figures updated?', a: 'Whenever an official amount changes. The Swedish price base amount and the Danish thresholds change on the first of January, the Norwegian basic amount on the first of May, and fees when a new order is issued. Each amount is stored with the date from which it applies and the page it was read on. A figure for next year appears only once it has been adopted and published.' },
       { q: 'Can I rely on these results for a real estate or divorce?', a: 'The calculators apply the default rules of the statute to the figures you enter. A will, a marital agreement, earlier gifts or a court’s adjustment can change the outcome, and each page says where that matters. Use the result to prepare a meeting, check a proposal or understand a deadline; the decision belongs to the court or authority.' },
     ],
-    body: () => `
+    avant: () => `
 <h2>The four countries side by side</h2>
 ${X('se').table(['', 'Sweden', 'Norway', 'Denmark', 'Finland'], [
   ['Spouse, with joint children', 'everything, children wait', 'one quarter', 'half', 'nothing, keeps the home'],
@@ -37,7 +37,8 @@ ${X('se').table(['', 'Sweden', 'Norway', 'Denmark', 'Finland'], [
   ['Unmarried partner', 'no inheritance', '4 G with a joint child', 'no inheritance', 'no inheritance'],
   ['Inheritance tax for a child', 'none', 'none', `15% above ${dkBund()} per estate`, `from ${fiKyn()} per share`],
   ['Will: witnesses', 'two, present together', 'two', 'notary, or two together', 'two, present together'],
-], 'Default rules in 2026, each in the country’s own currency', ['l', 'l', 'l', 'l', 'l'])}
+], 'Default rules in 2026, each in the country’s own currency', ['l', 'l', 'l', 'l', 'l'])}`,
+    body: () => `
 <h2>Sweden</h2>
 <p>The ${X('se').src('arvdabalken', 'Swedish Inheritance Code')} lets the spouse inherit before the joint children, and the ${X('se').src('aktenskapsbalken', 'Marriage Code')} splits marital property equally on divorce or death. An estate inventory must be held within three months. Start with ${X('se').a('se-arvskifte', 'who inherits what')}, ${X('se').a('se-bouppteckning', 'the estate inventory')} or ${X('se').a('se-skilsmassa', 'divorce')}.</p>
 <h2>Norway</h2>

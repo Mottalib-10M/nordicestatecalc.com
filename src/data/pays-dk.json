@@ -181,6 +181,17 @@
     "en": "Danish Act no. 618 of 8 June 2016 on continuing powers of attorney (retsinformation.dk)"
    },
    "statut": "lu"
+  },
+  "fremtidsfuldmagtBek": {
+   "url": "https://www.retsinformation.dk/eli/lta/2017/1018",
+   "label": {
+    "da": "Bekendtgørelse nr. 1018 af 23. august 2017 om fremtidsfuldmagter, § 23, ændret ved bekendtgørelse nr. 1547 af 9. december 2024 (retsinformation.dk)",
+    "en": "Order no. 1018 of 23 August 2017 on lasting powers of attorney, s. 23, as amended by Order no. 1547 of 9 December 2024 (retsinformation.dk)"
+   },
+   "statut": "lu"
   }
+ },
+ "fremtidsfuldmagt": {
+  "ikraftsaettelseGebyr": 1475
  }
 }

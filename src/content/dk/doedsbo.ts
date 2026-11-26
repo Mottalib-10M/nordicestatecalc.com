@@ -1,0 +1,53 @@
+import { defineGuide, type Helpers } from '../../lib/guide-types';
+const D = (H: Helpers) => H.P.doedsbo;
+const fr = (H: Helpers) => H.M.doedsboFrister(H.today);
+export default defineGuide({
+  id: 'dk-doedsbo', pays: 'dk', rubrique: 'deces', order: 10, mini: 'dk-doedsbo',
+  related: ['dk-arv', 'dk-uskiftet-bo', 'dk-arveafgift'], sources: ['doedsboskifteloven', 'doedsboBeloeb', 'retsafgiftsloven', 'arveloven'],
+  local: {
+    slug: 'doedsbo', nav: 'Dødsbo: skifteform og pris', card: 'Hvilken skifteform boet kan få, retsafgiften og fristerne.',
+    title: 'Dødsbo 2026: skifteform, retsafgift og frister for boet',
+    description: 'Dødsbo 2026: se om boet kan sluttes ved boudlæg, ægtefælleudlæg, uskiftet bo eller privat skifte, hvad retsafgiften bliver, og hvornår boopgørelsen skal ind.',
+    h1: 'Dødsbo: hvilken skifteform, og hvad koster den?',
+    intro: 'Indtast boets værdi og hvem der er efterladte. Beregneren viser den skifteform, boet kan få, retsafgiften og fristen for boopgørelsen.',
+    resume: (H) => `Et dødsbo er det, en afdød efterlader sig, og det er skifteretten, der sammen med de pårørende bestemmer, hvordan boet skal behandles. Der er fire almindelige veje. Er boets aktiver, efter udgifter til begravelsen og gæld med pant, højst ${H.kr(H.M.boudlaegGraense(H.today))} i 2026, udlægges boet uden skiftebehandling til den nærmeste: boudlæg. Bliver der intet til andre arvinger, fordi den længstlevende ægtefælle kan udtage op til ${H.kr(H.M.suppleringsarv(H.today))}, kan boet udlægges til ægtefællen: ægtefælleudlæg. En ægtefælle med fælles børn kan vælge uskiftet bo. Ellers skiftes boet privat af arvingerne, når de er enige og boet kan betale sin gæld, eller af en bobestyrer. Ved privat skifte og bobestyrerbo betales en retsafgift på ${H.kr(D(H).skifteafgift)}, og yderligere ${H.kr(D(H).skifteafgiftTillaeg)}, hvis arvebeholdningen overstiger ${H.kr(D(H).skifteafgiftGraense)}. Boopgørelsen skal indsendes senest ${H.num(D(H).boopgoerelseManeder)} måneder efter dødsdagen: for et dødsfald i dag senest ${H.date(fr(H).boopgoerelse)}.`,
+    faqs: (H) => [
+      { q: 'Hvad koster det at skifte et dødsbo?', a: `Af boer, der udleveres til privat skifte eller behandles ved bobestyrer, betales ${H.kr(D(H).skifteafgift)} i retsafgift. Overstiger arvebeholdningen ifølge boopgørelsen ${H.kr(D(H).skifteafgiftGraense)}, betales yderligere ${H.kr(D(H).skifteafgiftTillaeg)}; det gælder ikke forenklet privat skifte. Honorar til advokat eller bobestyrer og boafgiften til staten kommer oveni.` },
+      { q: 'Hvornår kan et bo sluttes ved boudlæg?', a: `Når boets aktiver efter fradrag af rimelige udgifter til begravelsen, til at sikre og vurdere aktiverne, af retsafgifter og af gæld, der er sikret ved pant, ikke overstiger ${H.kr(H.M.boudlaegGraense(H.today))} for dødsfald i 2026. Boet udlægges da uden egentlig skiftebehandling, og modtageren hæfter ikke for afdødes gæld.` },
+      { q: 'Hvad er fristen for boopgørelsen?', a: `Ved privat skifte udarbejder arvingerne en boopgørelse over aktiver, passiver, indtægter og udgifter. Den seneste skæringsdag er etårsdagen for dødsfaldet, og opgørelsen skal indsendes til skifteretten senest ${H.num(D(H).boopgoerelseManeder)} måneder efter dødsdagen, underskrevet af samtlige arvinger. Skifteretten sender en kopi videre til skatteforvaltningen.` },
+      { q: 'Hvad kræver et privat skifte?', a: 'At alle arvinger anmoder om det, at boets aktiver må antages at kunne dække gælden, og at mindst én arving kan optræde uden værge. Deler arvingerne boet uden først at betale eller sikre gælden, hæfter de selv for den. Er betingelserne ikke opfyldt, er boet insolvent, eller anmoder en arving om det, udleverer skifteretten boet til behandling ved en bobestyrer.' },
+    ],
+    body: (H) => `
+<h2>De fire skifteformer</h2>
+${H.table(['Skifteform', 'Hvornår', 'Skifteafgift'], [['Boudlæg', 'aktiverne er under beløbsgrænsen', 'ingen'], ['Ægtefælleudlæg', 'intet til andre arvinger end ægtefællen', 'ingen'], ['Uskiftet bo', 'ægtefælle med fælles børn', 'ingen'], ['Privat skifte eller bobestyrer', 'alle andre boer', 'efter lov om retsafgifter']], 'Skifteformer efter dødsboskifteloven', ['l', 'l', 'l'])}
+<p>Efter ${H.src('doedsboskifteloven', 'dødsboskifteloven')} § 18 udlægges boet uden skiftebehandling, når aktiverne ikke overstiger beløbsgrænsen, som for 2026 står i ${H.src('doedsboBeloeb', 'reguleringsbekendtgørelsen')}. § 22 tillader udlæg til den længstlevende ægtefælle, når der intet bliver at udlodde til andre arvinger, og ægtefællen påtager sig ansvaret for afdødes gæld.</p>
+<h2>Privat skifte</h2>
+<p>§ 25 kræver, at alle arvinger anmoder om det, og at boet må antages at være solvent. Efter § 31 er den seneste skæringsdag etårsdagen for dødsfaldet, og efter § 32 skal boopgørelsen indsendes senest 15 måneder efter dødsdagen. Retsafgiften står i ${H.src('retsafgiftsloven', 'lov om retsafgifter')}.</p>
+<h2>Arv og afgift</h2>
+<p>Skifteformen ændrer ikke, hvem der arver: det følger af ${H.src('arveloven', 'arveloven')}, se ${H.a('dk-arv', 'arv')}. Den længstlevende kan overveje ${H.a('dk-uskiftet-bo', 'uskiftet bo')}. Af arv til børn betales ${H.a('dk-arveafgift', 'boafgift')}, som beregnes på grundlag af boopgørelsen.</p>
+<h2>De første skridt</h2>
+<p>Skifteretten får besked om dødsfaldet og kontakter den nærmeste pårørende. Hav styr på, hvad afdøde ejede og skyldte, om der er testamente eller ægtepagt, og hvem arvingerne er, før I taler med skifteretten. Rør ikke afdødes konti, før skifteformen er afgjort: det er skifteretsattesten, der viser banken, hvem der må råde over boet.</p>`,
+  },
+  en: {
+    slug: 'estate-administration', nav: 'Estate: form and cost', card: 'Which form of administration a Danish estate can have, the court fee and deadlines.',
+    title: 'Estate administration in Denmark 2026: forms, fee, dates',
+    description: 'A dødsbo in Denmark in 2026: whether the estate can be closed by simple release, to the spouse, undivided or by private administration, the court fee and dates.',
+    h1: 'A Danish estate (dødsbo): which form of administration, and what does it cost?',
+    intro: 'Enter the value of the estate and who survives. The tool shows the form of administration the estate can have, the court fee and the deadline for the estate account.',
+    resume: (H) => `A dødsbo is the estate a person leaves in Denmark, and the probate court (skifteretten) decides with the family how it is to be handled. There are four common routes. If the assets, after funeral costs and secured debts, are at most ${H.kr(H.M.boudlaegGraense(H.today))} in 2026, the estate is released without administration to the nearest relative (boudlæg). If nothing is left for other heirs because the surviving spouse may take up to ${H.kr(H.M.suppleringsarv(H.today))}, the estate can be released to the spouse (ægtefælleudlæg). A spouse with joint children can choose an undivided estate. Otherwise the estate is administered privately by the heirs, where they agree and the estate can pay its debts, or by an administrator. For private administration and administrator estates the court fee is ${H.kr(D(H).skifteafgift)}, plus ${H.kr(D(H).skifteafgiftTillaeg)} if the net estate exceeds ${H.kr(D(H).skifteafgiftGraense)}. The estate account must be filed within ${H.num(D(H).boopgoerelseManeder)} months of the death: for a death today, by ${H.date(fr(H).boopgoerelse)}.`,
+    faqs: (H) => [
+      { q: 'What does it cost to administer an estate in Denmark?', a: `Estates released for private administration or handled by an administrator pay a court fee of ${H.kr(D(H).skifteafgift)}. If the net estate according to the estate account exceeds ${H.kr(D(H).skifteafgiftGraense)}, a further ${H.kr(D(H).skifteafgiftTillaeg)} is charged; that does not apply to simplified private administration. Fees for a lawyer or administrator and the estate duty to the state come on top.` },
+      { q: 'When can a Danish estate be closed by a simple release?', a: `When the assets, after reasonable costs of the funeral, of securing and valuing the assets, court fees and debts secured by a charge, do not exceed ${H.kr(H.M.boudlaegGraense(H.today))} for deaths in 2026. The estate is then released with no actual administration, and the recipient is not liable for the deceased’s debts.` },
+      { q: 'What is the deadline for the Danish estate account?', a: `In a private administration the heirs draw up an account of assets, liabilities, income and expenses. The latest closing date is the first anniversary of the death, and the account must reach the probate court within ${H.num(D(H).boopgoerelseManeder)} months of the death, signed by every heir. The court sends a copy on to the tax authority.` },
+      { q: 'What does private administration require in Denmark?', a: 'That all the heirs ask for it, that the assets can be assumed to cover the debts, and that at least one heir can act without a guardian. If the heirs share out the estate without first paying or securing the debts, they become liable for them. If the conditions are not met, the estate is insolvent or an heir asks for it, the probate court hands the estate to an administrator.' },
+    ],
+    body: (H) => `
+<h2>The four forms</h2>
+${H.table(['Form', 'When', 'Administration fee'], [['Simple release (boudlæg)', 'assets below the threshold', 'none'], ['Release to the spouse', 'nothing for heirs other than the spouse', 'none'], ['Undivided estate', 'spouse with joint children', 'none'], ['Private administration or administrator', 'all other estates', 'under the Court Fees Act']], 'Forms under the Administration of Estates Act', ['l', 'l', 'l'])}
+<p>Under the ${H.src('doedsboskifteloven', 'Administration of Estates Act')} s. 18 the estate is released without administration where the assets do not exceed the threshold, set for 2026 in the ${H.src('doedsboBeloeb', 'adjustment order')}. S. 22 allows release to the surviving spouse where nothing is left to distribute to other heirs and the spouse takes on the deceased’s debts.</p>
+<h2>Private administration</h2>
+<p>S. 25 requires all heirs to ask for it and the estate to be presumed solvent. Under s. 31 the latest closing date is the first anniversary of the death, and under s. 32 the account must be filed within 15 months of the death. The fee is set in the ${H.src('retsafgiftsloven', 'Court Fees Act')}.</p>
+<h2>Inheritance and duty</h2>
+<p>The form does not change who inherits: that follows from the ${H.src('arveloven', 'Inheritance Act')}, see ${H.a('dk-arv', 'who inherits what')}. The survivor may consider an ${H.a('dk-uskiftet-bo', 'undivided estate')}. Children pay ${H.a('dk-arveafgift', 'estate duty')}, calculated from the estate account.</p>`,
+  },
+});

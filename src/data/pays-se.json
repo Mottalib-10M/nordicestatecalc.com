@@ -1,0 +1,19 @@
+{
+  "_lisezmoi": "Sverige : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source (clé de « sources ») et a été lue à « retrieved_at » ; « statut » : lu / extrait. 2027 : seulement ce qui est publié.",
+  "retrieved_at": "2026-11-26",
+  "prisbasbelopp": [ { "from": "2026-01-01", "v": 59200 }, { "from": "2027-01-01", "v": 59600 } ],
+  "arv": { "makeMinimumPbb": 4, "laglottAndel": 0.5, "jamkningManader": 6, "klanderManader": 6, "testamentsvittnen": 2 },
+  "bouppteckning": { "forrattningManader": 3, "inlamningManader": 1, "forrattningsman": 2 },
+  "skilsmassa": { "betanketidManader": 6, "fullfoljdManader": 12, "atskildaAr": 2, "barnAlder": 16 },
+  "sambo": { "minimumPbb": 2, "bodelningAr": 1 },
+  "forord": { "registreringsavgift": 275 },
+  "sources": {
+    "arvdabalken": { "url": "https://data.riksdagen.se/dokument/sfs-1958-637.text", "label": { "sv": "Ärvdabalk (1958:637), 2, 3, 7, 10, 14, 18, 20 och 23 kap. (riksdagen.se)", "en": "Swedish Inheritance Code (1958:637), chapters 2, 3, 7, 10, 14, 18, 20 and 23 (riksdagen.se)" }, "statut": "lu" },
+    "aktenskapsbalken": { "url": "https://data.riksdagen.se/dokument/sfs-1987-230.text", "label": { "sv": "Äktenskapsbalk (1987:230), 5, 7, 11 och 12 kap. (riksdagen.se)", "en": "Swedish Marriage Code (1987:230), chapters 5, 7, 11 and 12 (riksdagen.se)" }, "statut": "lu" },
+    "sambolagen": { "url": "https://data.riksdagen.se/dokument/sfs-2003-376.text", "label": { "sv": "Sambolag (2003:376), 3, 8, 9 och 18 §§ (riksdagen.se)", "en": "Swedish Cohabitees Act (2003:376), ss. 3, 8, 9 and 18 (riksdagen.se)" }, "statut": "lu" },
+    "framtidsfullmakt": { "url": "https://data.riksdagen.se/dokument/sfs-2017-310.text", "label": { "sv": "Lag (2017:310) om framtidsfullmakter, 4 § (riksdagen.se)", "en": "Swedish Continuing Powers of Attorney Act (2017:310), s. 4 (riksdagen.se)" }, "statut": "lu" },
+    "forordAvgift": { "url": "https://skatteverket.se/privat/etjansterochblanketter/svarpavanligafragor/aktenskapsregistret/allmant/hurmycketkostardetattregistreraenhandlingiaktenskapsregistretochhurbetalarjagansokningsavgiften.5.71004e4c133e23bf6db800056632.html", "label": { "sv": "Skatteverket – vad kostar det att registrera en handling i äktenskapsregistret?", "en": "Swedish Tax Agency – fee to register a document in the marriage register" }, "statut": "extrait" },
+    "forordSkv": { "url": "https://www.skatteverket.se/privat/aktenskapsregistret/aktenskapsforord.4.8639d413207905e9480002503.html", "label": { "sv": "Skatteverket – äktenskapsförord", "en": "Swedish Tax Agency – marital property agreements" }, "statut": "extrait" },
+    "prisbasbelopp": { "url": "https://www.regeringen.se/", "label": { "sv": "Regeringen – prisbasbelopp 2026 och 2027", "en": "Swedish Government – price base amount 2026 and 2027" }, "statut": "extrait" }
+  }
+}

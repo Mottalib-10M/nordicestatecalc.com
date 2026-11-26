@@ -1,0 +1,35 @@
+import { arv, pbb } from '../engine/se';
+import { T, EX, money, unite, exemple } from './_kit';
+import { BUILD_TODAY } from '../today';
+import type { MiniSpec } from '../mini-types';
+const kr = money('se');
+const JN = (l: string) => [{ value: '1', label: T(l, 'Ja', 'Yes') }, { value: '0', label: T(l, 'Nej', 'No') }];
+const N = (l: string) => [0, 1, 2, 3, 4].map((n) => ({ value: String(n), label: n ? String(n) : T(l, 'Inga', 'None') }));
+export default (l: string): MiniSpec => ({
+  title: T(l, 'Vem ärver vad?', 'Who inherits what?'),
+  cta: '',
+  exemple: () => exemple(l),
+  inputs: [
+    { id: 'kvar', label: T(l, 'Den dödes del efter bodelning och skulder', 'The deceased’s share after property division and debts'), def: EX.se.estate, unit: unite('se'), max: 1000000000, remember: 'nec-se-kvar' },
+    { id: 'gift', label: T(l, 'Var den döde gift?', 'Was the deceased married?'), def: EX.se.spouse, options: JN(l) },
+    { id: 'gem', label: T(l, 'Barn med den efterlevande maken', 'Children with the surviving spouse'), def: EX.se.children, options: N(l), showIf: (v) => v.gift === 1 },
+    { id: 'barn', label: T(l, 'Barn', 'Children'), def: EX.se.children, options: N(l), showIf: (v) => v.gift !== 1 },
+    { id: 'sar', label: T(l, 'Barn från ett tidigare förhållande (särkullbarn)', 'Children from another relationship'), def: 0, options: N(l), showIf: (v) => v.gift === 1 },
+    { id: 'egen', label: T(l, 'Makens egen del efter bodelning och enskild egendom', 'The spouse’s own share after division, plus separate property'), def: EX.se.spouseOwn, unit: unite('se'), max: 1000000000, avance: true, showIf: (v) => v.gift === 1 },
+  ],
+  run: (v) => {
+    const gift = v.gift === 1;
+    const r = arv({ kvarlatenskap: v.kvar, gift, gemensammaBarn: gift ? v.gem : v.barn, sarkullbarn: gift ? v.sar : 0, egenDel: v.egen, jour: BUILD_TODAY });
+    const rows: Array<[string, string]> = [];
+    if (gift && v.sar) rows.push([T(l, `Varje särkullbarn får nu`, `Each child from another relationship gets now`), kr(r.sarkullPerBarn, l)]);
+    if (gift && v.gem) rows.push([T(l, 'Varje gemensamt barn: efterarv när maken dör, värde i dag', 'Each joint child: deferred inheritance when the spouse dies, today’s value'), kr(r.efterarvPerBarn, l)]);
+    if (gift) rows.push([T(l, 'Makens garanti (4 prisbasbelopp)', 'Spouse’s minimum (4 price base amounts)'), kr(r.garanti, l)]);
+    const head: [string, string] = gift ? [T(l, 'Maken ärver', 'The spouse inherits'), kr(r.make, l)] : v.barn ? [T(l, 'Varje barn ärver', 'Each child inherits'), kr(r.perBarn, l)] : [T(l, 'Går till föräldrar eller syskon', 'Goes to parents or siblings'), kr(v.kvar, l)];
+    return {
+      head, rows,
+      note: gift ? T(l, 'Maken ärver med fri förfoganderätt: hen får använda allt men inte testamentera bort de gemensamma barnens efterarv.', 'The spouse inherits with free right of disposal: they may use everything but cannot leave the joint children’s deferred share to someone else by will.') : undefined,
+      alert: !gift && !v.barn ? T(l, 'Utan barn och make: föräldrarna hälften var, annars syskonen (ÄB 2:2).', 'No children, no spouse: half to each parent, otherwise siblings (Code ch. 2 s. 2).') : undefined,
+      sources: T(l, `Ärvdabalken 2 kap. 1–2 §§, 3 kap. 1–2 §§; prisbasbelopp ${kr(pbb(BUILD_TODAY), l)}.`, `Inheritance Code ch. 2 ss. 1–2, ch. 3 ss. 1–2; price base amount ${kr(pbb(BUILD_TODAY), l)}.`),
+    };
+  },
+});

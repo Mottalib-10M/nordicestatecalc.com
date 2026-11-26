@@ -1,0 +1,13 @@
+{
+  "_lisezmoi": "Norge : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source et a été lue à « retrieved_at ». G change le 1er mai.",
+  "retrieved_at": "2026-11-26",
+  "G": [ { "from": "2025-05-01", "v": 130160 }, { "from": "2026-05-01", "v": 136549 } ],
+  "arv": { "ektefelleAndelBarn": 0.25, "ektefelleMinG": 4, "ektefelleAndelForeldre": 0.5, "ektefelleMinGForeldre": 6, "samboerG": 4, "pliktdelAndel": 0.6666666666666666, "pliktdelTakG": 15, "testamentsvitner": 2, "uskifteMeldingDager": 60 },
+  "skilsmisse": { "separasjonAr": 1, "bruddAr": 2, "meklingBarnAlder": 16 },
+  "sources": {
+    "arveloven": { "url": "https://lovdata.no/dokument/NL/lov/2019-06-14-21", "label": { "nb": "Arveloven (LOV-2019-06-14-21), §§ 8, 9, 12-15, 19, 42 og 50 (lovdata.no)", "en": "Norwegian Inheritance Act 2019, ss. 8, 9, 12-15, 19, 42 and 50 (lovdata.no)" }, "statut": "lu" },
+    "ekteskapsloven": { "url": "https://lovdata.no/dokument/NL/lov/1991-07-04-47", "label": { "nb": "Ekteskapsloven (LOV-1991-07-04-47), §§ 20-22, 26, 54, 55 og 58 (lovdata.no)", "en": "Norwegian Marriage Act 1991, ss. 20-22, 26, 54, 55 and 58 (lovdata.no)" }, "statut": "lu" },
+    "vergemalsloven": { "url": "https://lovdata.no/dokument/NL/lov/2010-03-26-9", "label": { "nb": "Vergemålsloven (LOV-2010-03-26-9), §§ 78-84 (lovdata.no)", "en": "Norwegian Guardianship Act 2010, ss. 78-84 (lovdata.no)" }, "statut": "lu" },
+    "grunnbelop": { "url": "https://www.nav.no/grunnbelopet", "label": { "nb": "NAV – grunnbeløpet i folketrygden", "en": "NAV – the National Insurance basic amount (G)" }, "statut": "lu" }
+  }
+}

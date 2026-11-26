@@ -1,0 +1,24 @@
+{
+  "_lisezmoi": "Site multi-pays : ce fichier porte le personnage d'exemple commun et la date de lecture ; les règles et montants de chaque pays sont dans data/pays-<se|no|dk|fi>.json (une monnaie par pays). Jamais un chiffre en dur dans le code (RECETTE §4).",
+  "year": 2026,
+  "retrieved_at": "2026-11-26",
+  "valid_from": "2026-01-01",
+  "valid_to": "2027-12-31",
+  "sources": {},
+  "exemple": {
+    "_regle": "UN personnage d'exemple pour tout le site (MASTERFACTORY §9.3) : un parent marié meurt, deux enfants communs, patrimoine net après partage entre époux. Site multi-pays (contournement local) : le même personnage, chiffré dans la monnaie de chaque pays. Montants illustratifs, pas des moyennes officielles.",
+    "description": {
+      "en": "Example: a married parent dies leaving a spouse, two children and an estate",
+      "sv": "Exempel: en gift förälder dör och efterlämnar make, två barn och ett dödsbo",
+      "nb": "Eksempel: en gift forelder dør og etterlater ektefelle, to barn og et dødsbo",
+      "da": "Eksempel: en gift forælder dør og efterlader ægtefælle, to børn og et dødsbo",
+      "fi": "Esimerkki: naimisissa oleva vanhempi kuolee, jälkeen jäävät puoliso, kaksi lasta ja kuolinpesä"
+    },
+    "valeurs": {
+      "se": { "estate": 2000000, "children": 2, "spouse": 1, "spouseOwn": 1000000 },
+      "no": { "estate": 2000000, "children": 2, "spouse": 1, "spouseOwn": 1000000 },
+      "dk": { "estate": 2000000, "children": 2, "spouse": 1, "spouseOwn": 1000000 },
+      "fi": { "estate": 200000, "children": 2, "spouse": 1, "spouseOwn": 100000 }
+    }
+  }
+}

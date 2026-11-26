@@ -1,5 +1,8 @@
 # Plan de pages et paramètres — Succession, procuration, divorce SE NO DK FI (site n° 28) — 2026-11-26
 
+> **Mise à jour du 2026-11-26 (fin de construction)** : les 33 pages sont construites. Tous les paramètres marqués « À LIRE » ou « EXTRAIT » ci-dessous ont été lus sur la source officielle ou retirés de l'affichage : l'état exact, les écarts avec ce plan et la liste de ce qui n'est pas affiché sont dans `RAPPORT-CONSTRUCTION.md` ; les valeurs et les URL sont dans `src/data/pays-*.json`.
+
+
 Liste fermée (§2.0.2, §3, §9.3). Un seul site, langues `sv`, `nb`, `da`, `fi` + `en` (modèle rentindexer.com : une page de contenu
 existe dans **la langue de son pays + l'anglais** seulement ; x-default = anglais). Une page = une question et un outil qu'aucune autre
 page de la même langue ne porte ; les requêtes de même question sont fusionnées sur une page (colonne « Requêtes »). Chiffres : jamais

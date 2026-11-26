@@ -1,0 +1,52 @@
+
+> nordicestatecalc.com@0.1.0 check:statique
+> python3 scripts/check-code.py . && npm run build && npx vitest run && node scripts/typo-nbsp.mjs dist --check && node scripts/check-legal.mjs && python3 scripts/check-seo.py . && python3 scripts/check-unique.py . && python3 scripts/check-trame.py . && python3 scripts/check-liens.py . && node scripts/check-sources.mjs . && python3 scripts/check-simulateurs.py . && python3 scripts/check-hreflang.py . && python3 scripts/check-anglais.py . && python3 scripts/check-portefeuille.py . && python3 scripts/check-cookies.py . && node scripts/check-droits.mjs . && node scripts/check-copie.mjs . && python3 scripts/check-regles.py . && python3 scripts/check-motcle.py .
+
+check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
+
+> nordicestatecalc.com@0.1.0 build
+> astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
+
+20:11:35 [types] Generated 20ms
+20:11:35 [build] output: "static"
+20:11:35 [build] mode: "static"
+20:11:35 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
+20:11:35 [build] Collecting build info...
+20:11:35 [build] ✓ Completed in 36ms.
+20:11:35 [build] Building static entrypoints...
+20:11:36 [vite] ✓ built in 1.08s
+20:11:37 [vite] ✓ built in 556ms
+20:11:37 [build] Rearranging server assets...
+
+ generating static routes 
+20:11:37   ├─ /404.html (+10ms) 
+20:11:37   ├─ /sv/arvskifte/index.html (+23ms) 
+20:11:37   ├─ /en/sweden/estate-distribution/index.html (+9ms) 
+20:11:37   ├─ /index.html (+6ms) 
+20:11:37 ✓ Completed in 86ms.
+
+20:11:37 [build] ✓ Completed in 1.76s.
+20:11:37 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+20:11:37 [build] 4 page(s) built in 1.82s
+20:11:37 [build] Complete!
+typo-nbsp: 0 espace(s) rendue(s) insécable(s) dans 2 page(s)
+typo-nbsp: 2 tiret(s) cadratin remplacé(s) par une virgule
+check-snippets : 2 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
+
+ RUN  v4.1.12 /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com
+
+
+ Test Files  6 passed (6)
+      Tests  107 passed (107)
+   Start at  20:11:38
+   Duration  621ms (transform 1.14s, setup 0ms, import 1.56s, tests 361ms, environment 0ms)
+
+typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
+typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
+typo-nbsp: 0 pourcentage(s) écrit(s) mal placé(s) : « 20 % » là où la langue écrit « 20% », ou après le nombre en turc, qui écrit « %20 » (souvent dans un composant React : corriger la source)
+typo-nbsp: 0 mot(s) français sans accent ou avec un accent faux
+Identité légale complète, aucune mention provisoire.
+!! site                                                 pas de page widget (§13)
+!! site                                                 pas de page d'iframe /embed/ (§13)
+. : 2 pages indexables, 0 à corriger, 2 défaut(s) de site
+rc=1

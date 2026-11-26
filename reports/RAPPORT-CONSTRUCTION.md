@@ -64,7 +64,7 @@ officiels lus : `reports/sources-brut/<pays>/`. Rien n'a été vu dans un naviga
 ### Langue, outils, charte, navigation
 - nb, da, fi relus phrase à phrase (sv aussi) : chapeaux « mot-clé : … » réécrits, « kr.. », rections finnoises, renvois de loi
   calqués, registre. Pages de service et libellés communs relus (trois retouches).
-- Choix décisifs en boutons sans valeur d'avance (`ouiNon`) : 30 questions dans 16 outils. Restent réglés d'avance, et donc
+- Choix décisifs en boutons sans valeur d'avance (`ouiNon`) : 28 questions dans 15 outils. Restent réglés d'avance, et donc
   signalés en avertissement par check-simulateurs : « marié » et le nombre d'enfants (personnage d'exemple annoncé), l'année du
   décès ou de la demande (aujourd'hui), « décès depuis le 1.1.2026 » (fi-perinto).
 - Charte §10.5 refaite pour ne plus ressembler à nordicdebtcalc.com : **rouge nordique #BA0C2F** (en-tête, bandeau), **marine

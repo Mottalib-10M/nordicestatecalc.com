@@ -1,0 +1,35 @@
+import { defineHome, type Helpers } from '../../lib/guide-types';
+const pbb = (H: Helpers, n: number) => H.kr(n * H.M.pbb(H.today));
+const f = (H: Helpers) => H.M.bouppteckningFrister(H.today);
+const ex = (H: Helpers) => H.M.arv({ kvarlatenskap: H.ex.estate, gift: true, gemensammaBarn: H.ex.children, sarkullbarn: 0, jour: H.today });
+export default defineHome({
+  pays: 'se', mini: 'se-start',
+  sources: ['arvdabalken', 'aktenskapsbalken', 'sambolagen', 'prisbasbelopp', 'domstolsavgifter', 'forordAvgift'],
+  texte: {
+    title: 'Arv, bouppteckning och skilsmässa 2026: räkna enligt lagen',
+    description: 'Arv, bouppteckning, testamente, bodelning och skilsmässa 2026: räkna ut vem som ärver vad, laglotten, fristerna och avgifterna enligt ärvdabalken och ÄktB.',
+    h1: 'Arv och skilsmässa: vad gäller för dig?',
+    intro: 'Välj vad som har hänt. Du får regeln som gäller, fristen eller beloppet, och länken till räknaren som räknar på just din situation.',
+    resume: (H) => `Den här webbplatsen räknar på de regler som styr vad som händer med pengar och egendom när någon dör eller ett par går isär. Efter ett dödsfall ska bouppteckningen förrättas inom ${H.num(H.P.bouppteckning.forrattningManader)} månader: för ett dödsfall i dag senast ${H.date(f(H).forrattning)}. Därefter görs bodelning, skulderna betalas och arvet skiftas. Var den döde gift ärver maken före de gemensamma barnen, som får efterarv; i exemplet med ${H.kr(H.ex.estate)} och ${H.num(H.ex.children)} barn ärver maken ${H.kr(ex(H).make)}. Särkullbarn får sin del direkt, men maken har alltid rätt till fyra prisbasbelopp, i dag ${pbb(H, H.P.arv.makeMinimumPbb)}. Ett testamente kan ändra fördelningen, men barnens laglott är hälften av arvslotten. Sambor ärver inte varandra; den efterlevande kan få ut två prisbasbelopp, ${pbb(H, H.P.sambo.minimumPbb)}, ur samboegendomen. Vid skilsmässa delas giftorättsgodset lika, om inget äktenskapsförord säger annat, och betänketiden är ${H.num(H.P.skilsmassa.betanketidManader)} månader när den krävs. Arvsskatten är avskaffad.`,
+    faqs: (H) => [
+      { q: 'Vad ska göras först när en anhörig har dött?', a: `Bouppteckningen. Den ska förrättas inom ${H.num(H.P.bouppteckning.forrattningManader)} månader från dödsfallet och lämnas till Skatteverket inom ${H.num(H.P.bouppteckning.inlamningManader)} månad därefter. Till dess förvaltar dödsbodelägarna boet tillsammans. Betala inga räkningar ur dödsboet innan ni vet att tillgångarna räcker, och kontakta kommunen om boet bara täcker begravningen.` },
+      { q: 'Ärver barnen eller maken?', a: 'Var den döde gift ärver maken hela kvarlåtenskapen med fri förfoganderätt, och de gemensamma barnen får sitt arv när även maken har dött. Barn som inte är makens, särkullbarn, har rätt att få ut sin arvslott direkt. Var den döde ogift ärver barnen allt i lika delar. Sambor ärver ingenting utan testamente.' },
+      { q: 'Vad kostar det hos myndigheterna?', a: `Ansökan om äktenskapsskillnad kostar ${H.kr(H.P.skilsmassa.ansokningsavgift)} hos tingsrätten, och samma avgift gäller en ansökan om boutredningsman, bodelningsförrättare eller skiftesman. Att registrera ett äktenskapsförord hos Skatteverket kostar ${H.kr(H.P.forord.registreringsavgift)}. Arvsskatt finns inte. Vid gåva av fastighet kan stämpelskatt tas ut om mottagaren tar över lån.` },
+      { q: 'Vilka belopp ändras varje år?', a: `Prisbasbeloppet. Det styr makens garanti på fyra prisbasbelopp och den efterlevande sambons rätt till två, och det fastställs av regeringen för varje kalenderår. För 2026 är det ${H.kr(H.M.pbb('2026-06-01'))} och för 2027 ${H.kr(H.M.pbb('2027-06-01'))}. Räknarna använder det belopp som gäller i dag. Frister och andelar står i lagen och ändras inte årligen.` },
+      { q: 'Kan jag lita på räknarnas resultat?', a: 'Räknarna tillämpar lagens huvudregler på de uppgifter du skriver in, och varje sida anger paragrafen och länkar till lagtexten. Ett testamente, ett äktenskapsförord, tidigare gåvor eller en jämkning kan ändra utfallet, och det säger räknaren där det spelar roll. I en tvist är det tingsrätten som avgör.' },
+    ],
+    body: (H) => `
+<h2>Efter ett dödsfall</h2>
+<p>${H.src('arvdabalken', 'Ärvdabalken')} styr hela vägen från dödsfall till arvskifte. Först bestäms vilka som är ${H.a('se-dodsbo', 'dödsbodelägare')}, sedan görs ${H.a('se-bouppteckning', 'bouppteckningen')}, och till sist delas kvarlåtenskapen vid ${H.a('se-arvskifte', 'arvskiftet')}. Den som dör utan arvingar lämnar arvet till Allmänna arvsfonden.</p>
+${H.table(['Steg', 'Frist', 'Var'], [['Bouppteckning förrättas', `${H.num(H.P.bouppteckning.forrattningManader)} månader`, 'dödsbodelägarna'], ['Bouppteckning lämnas in', `${H.num(H.P.bouppteckning.inlamningManader)} månad därefter`, 'Skatteverket'], ['Jämkning av testamente', `${H.num(H.P.arv.jamkningManader)} månader från delgivning`, 'testamentstagaren'], ['Sambos begäran om bodelning', 'senast vid bouppteckningen', 'dödsboet']], 'Frister efter ett dödsfall', ['l', 'l', 'l'])}
+<h2>Arv, testamente och gåva</h2>
+<p>Barnens ${H.a('se-testamente', 'laglott')} är hälften av arvslotten, och resten får testamenteras fritt. Sverige har ingen ${H.a('se-arvsskatt', 'arvsskatt')}, men den som säljer ett ärvt hus beskattas för vinsten räknad från den dödes inköpspris. Ett ${H.a('se-gavobrev', 'gåvobrev')} på en fastighet ger stämpelskatt först när mottagaren tar över lån motsvarande en stor del av värdet.</p>
+<h2>Par: gifta och sambor</h2>
+<p>${H.src('aktenskapsbalken', 'Äktenskapsbalken')} delar giftorättsgodset lika vid ${H.a('se-bodelning', 'bodelning')}, om inte ett ${H.a('se-aktenskapsforord', 'äktenskapsförord')} har gjort egendom enskild. En ${H.a('se-skilsmassa', 'skilsmässa')} kräver betänketid när bara en vill skiljas eller barn under ${H.num(H.P.skilsmassa.barnAlder)} år bor hemma. För sambor gäller ${H.src('sambolagen', 'sambolagen')}: bara gemensam bostad och bohag delas, och ett ${H.a('se-samboavtal', 'samboavtal')} kan avtala bort delningen.</p>
+<h2>Belopp och avgifter 2026 och 2027</h2>
+${H.table(['Belopp', '2026', '2027'], [['Prisbasbelopp', H.kr(H.M.pbb('2026-06-01')), H.kr(H.M.pbb('2027-06-01'))], ['Makens garanti (4 prisbasbelopp)', H.kr(4 * H.M.pbb('2026-06-01')), H.kr(4 * H.M.pbb('2027-06-01'))], ['Efterlevande sambo (2 prisbasbelopp)', H.kr(2 * H.M.pbb('2026-06-01')), H.kr(2 * H.M.pbb('2027-06-01'))]], 'Belopp som följer prisbasbeloppet', ['l', 'r', 'r'])}
+<p>Prisbasbeloppet fastställs av ${H.src('prisbasbelopp', 'regeringen')}. Tingsrättens avgifter står i ${H.src('domstolsavgifter', 'avgiftsförordningen')} och avgiften för äktenskapsregistret hos ${H.src('forordAvgift', 'Skatteverket')}.</p>
+<h2>Så använder du räknarna</h2>
+<p>Varje räknare börjar med samma exempel, en gift förälder som dör och lämnar make, två barn och ett dödsbo, så att du ser regeln innan du skriver in egna uppgifter. Allt räknas i din webbläsare; inget skickas eller sparas hos oss. Varje sida visar vilken paragraf som används och länkar till lagtexten på riksdagen.se, så att du själv kan kontrollera regeln.</p>`,
+  },
+});

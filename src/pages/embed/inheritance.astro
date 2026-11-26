@@ -1,0 +1,20 @@
+---
+/** Page pour iframe (§13) : le comparateur des quatre pays sans navigation. noindex, hors sitemap (astro.config). */
+import '../../styles/global.css';
+import MiniSim from '../../components/calc/MiniSim';
+import { SITE_URL } from '../../data/site-config';
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nordic inheritance calculator – Nordic Estate Calc</title>
+    <meta name="robots" content="noindex" />
+    <link rel="canonical" href={`${SITE_URL}/en/`} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="bg-white p-2 text-navy-900">
+    <MiniSim client:load kind="nordic-compare" lang="en" idPrefix="embed" />
+    <p class="mt-2 text-center text-xs text-navy-600"><a href={`${SITE_URL}/en/`} target="_blank" rel="noopener" class="underline">Nordic Estate Calc · inheritance law of Sweden, Norway, Denmark and Finland, from the statutes</a></p>
+  </body>
+</html>

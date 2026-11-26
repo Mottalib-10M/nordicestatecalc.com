@@ -4,7 +4,7 @@
  */
 import { route, type Locale } from './routes';
 import { PAGES, pageById, texte } from '../lib/guides';
-import { PAYS, paysDeLangue } from '../lib/pays';
+import { PAYS, PAYS_LISTE, paysDeLangue, type Pays } from '../lib/pays';
 import type { Rubrique } from '../lib/guide-types';
 export interface NavLink { href: string; label: string } export interface NavCategory { label: string; links: NavLink[] }
 const CORE: Record<Locale, Record<string, string>> = {
@@ -30,13 +30,19 @@ export const label = (id: string, lang: Locale) => {
 };
 const link = (id: string, lang: Locale): NavLink => ({ href: route(id, lang), label: label(id, lang) });
 const pagesDe = (lang: Locale, r: Rubrique) => PAGES.filter((p) => p.rubrique === r && (lang === 'en' || p.pays === paysDeLangue(lang)));
-export const navCategories = (lang: Locale): Array<NavCategory & { sub: string }> =>
-  ORDRE.map((r) => ({ label: RUBRIQUES[r][lang][0], sub: RUBRIQUES[r][lang][1], links: pagesDe(lang, r).map((p) => link(p.id, lang)) })).filter((c) => c.links.length > 1);
+const SUB_PAYS: Record<Pays, string> = { se: 'Estate inventory, wills, divorce, cohabitants', no: 'Inheritance, undivided estate, divorce', dk: 'Estates, estate duty, wills, divorce', fi: 'Inheritance, estate inventory, divorce' };
+/** Anglais : une rubrique par pays (le lecteur cherche d'abord le pays dont la loi s'applique), libellés sans préfixe. */
+// Menu anglais : 7 liens au plus par pays (§17.9) ; ces pages restent listées sur l'accueil anglais et dans le pied de page.
+const HORS_MENU_EN = ['se-dodsbo', 'se-arvsskatt', 'se-gavobrev', 'dk-uskiftet-bo', 'fi-valtakirja-kuolinpesa'];
+export const parPays = (tout = false): Array<NavCategory & { sub: string; id: string }> =>
+  PAYS_LISTE.map((p) => ({ id: PAYS[p].segmentEn, label: PAYS[p].nomEn, sub: SUB_PAYS[p], links: PAGES.filter((g) => g.pays === p && (tout || !HORS_MENU_EN.includes(g.id))).map((g) => ({ href: route(g.id, 'en'), label: g.en.nav })) })).filter((c) => c.links.length);
+export const navCategories = (lang: Locale): Array<NavCategory & { sub: string; id?: string }> =>
+  lang === 'en' ? parPays() : ORDRE.map((r) => ({ label: RUBRIQUES[r][lang][0], sub: RUBRIQUES[r][lang][1], links: pagesDe(lang, r).map((p) => link(p.id, lang)) })).filter((c) => c.links.length > 1);
 export const navDirect = (lang: Locale): NavLink[] =>
-  ORDRE.map((r) => pagesDe(lang, r)).filter((ps) => ps.length === 1).map(([p]) => ({ href: route(p.id, lang), label: RUBRIQUES[p.rubrique][lang][0] }));
+  lang === 'en' ? [] : ORDRE.map((r) => pagesDe(lang, r)).filter((ps) => ps.length === 1).map(([p]) => ({ href: route(p.id, lang), label: RUBRIQUES[p.rubrique][lang][0] }));
 const SITE: Record<Locale, string> = { en: 'The site', sv: 'Webbplatsen', nb: 'Nettstedet', da: 'Webstedet', fi: 'Sivusto' };
 export const footerColumns = (lang: Locale): NavCategory[] => [
-  ...ORDRE.map((r) => ({ label: RUBRIQUES[r][lang][0], links: pagesDe(lang, r).map((p) => link(p.id, lang)) })).filter((c) => c.links.length),
+  ...(lang === 'en' ? parPays(true) : ORDRE.map((r) => ({ label: RUBRIQUES[r][lang][0], links: pagesDe(lang, r).map((p) => link(p.id, lang)) })).filter((c) => c.links.length)),
   { label: SITE[lang], links: ['home', 'method', 'about', 'contact', 'editorial', ...(lang === 'en' ? ['widget'] : []), 'terms', 'privacy', 'cookies'].map((i) => link(i, lang)) },
 ];
 export const popularLinks = (_lang: Locale): NavLink[] => [];

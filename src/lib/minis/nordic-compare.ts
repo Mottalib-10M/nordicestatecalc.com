@@ -1,0 +1,55 @@
+/** Outil de l'accueil anglais et de /embed/ : la même famille dans les quatre pays (seul outil multi-pays du site). */
+import * as se from '../engine/se';
+import * as no from '../engine/no';
+import * as dk from '../engine/dk';
+import * as fi from '../engine/fi';
+import { money, exemple, JN, N4 } from './_kit';
+import { BUILD_TODAY } from '../today';
+import { PAYS, PAYS_LISTE, type Pays } from '../pays';
+import type { MiniSpec } from '../mini-types';
+export default (l: string): MiniSpec => ({
+  title: 'Who inherits what in Sweden, Norway, Denmark or Finland?',
+  cta: '', exemple: () => exemple(l),
+  inputs: [
+    { id: 'land', label: 'Country whose law applies', def: 0, choisir: 'Choose the country', rapides: ['1', '2', '3', '4'], options: PAYS_LISTE.map((p, i) => ({ value: String(i + 1), label: PAYS[p].nomEn })) },
+    { id: 'estate', label: 'The deceased’s net estate, in that country’s currency', def: 2000000, max: 1000000000, remember: 'nec-en-estate' },
+    { id: 'gift', label: 'Was the deceased married?', def: 1, options: JN(l) },
+    { id: 'barn', label: 'Children (all with the surviving spouse)', def: 2, options: N4(l) },
+  ],
+  run: (v) => {
+    const p: Pays | undefined = PAYS_LISTE[v.land - 1];
+    if (!p) return { head: ['', ''], rows: [], vide: true };
+    const kr = (x: number) => money(p)(x, l);
+    const g = v.gift === 1, n = v.barn, d = BUILD_TODAY;
+    let spouse = 0, child = 0, reserved = 0, tax = 0, note = '', src = '';
+    if (p === 'se') {
+      const r = se.arv({ kvarlatenskap: v.estate, gift: g, gemensammaBarn: n, sarkullbarn: 0, jour: d });
+      spouse = r.make; child = g ? 0 : r.perBarn; reserved = se.laglott(v.estate, n).perBarn;
+      note = g && n ? `The spouse inherits with free right of disposal; each child holds a deferred share worth ${kr(r.efterarvPerBarn)} today. No inheritance tax.` : 'No inheritance tax in Sweden.';
+      src = 'Swedish Inheritance Code ch. 2, 3 and 7.';
+    } else if (p === 'no') {
+      const r = no.arv({ formue: v.estate, ektefelle: g, samboerFellesBarn: false, barn: n, foreldre: true, jour: d });
+      spouse = r.partner; child = r.perBarn; reserved = no.pliktdel(v.estate, n, d).perBarn;
+      note = 'The spouse may instead keep the community property undivided (uskifte). No inheritance tax in Norway.';
+      src = 'Norwegian Inheritance Act ss. 4, 8, 9 and 50; basic amount (G) from NAV.';
+    } else if (p === 'dk') {
+      const r = dk.arv({ formue: v.estate, aegtefaelle: g, boern: n, jour: d });
+      spouse = r.aegtefaelle; child = r.perBarn; reserved = dk.tvangsarv(v.estate, n, g, d).perBarn;
+      tax = n ? dk.boafgift(child * n, d).afgift / n : 0;
+      note = 'Estate duty is 15% of what the children inherit together above one allowance for the estate; the spouse is exempt.';
+      src = 'Danish Inheritance Act ss. 1, 5, 9 and 11; Estate Duty Act ss. 1, 3 and 6.';
+    } else {
+      const r = fi.perinto({ jaamisto: v.estate, puoliso: g, lapset: n });
+      spouse = r.puoliso; child = r.perLapsi; reserved = r.lakiosa;
+      tax = n ? fi.perintovero(child, 1).vero : 0;
+      note = g && n ? 'The spouse does not inherit but keeps possession of the shared home, and receives half of the marital property in the division.' : 'Inheritance tax follows the class I scale in force since 1 January 2026.';
+      src = 'Finnish Code of Inheritance ch. 2, 3 and 7; Inheritance and Gift Tax Act s. 14.';
+    }
+    return {
+      head: g ? ['The spouse inherits', kr(spouse)] : n ? ['Each child inherits', kr(child)] : ['To parents or siblings', kr(v.estate)],
+      rows: n ? [...(g ? [['Each child inherits now', kr(child)] as [string, string]] : []), ['A child’s reserved share against a will', kr(reserved)], ['Inheritance tax on one child’s share', kr(tax)]] : [],
+      note, sources: src,
+      go: [`All ${PAYS[p].nomEn} calculators →`, `/en/#${PAYS[p].segmentEn}`],
+    };
+  },
+});

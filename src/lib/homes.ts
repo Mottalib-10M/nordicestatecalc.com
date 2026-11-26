@@ -1,4 +1,4 @@
-/** Accueils des langues locales : `src/content/home/<pays>.ts`. */
+/** Accueils des langues locales : `src/content/home/<pays>.ts` (l'accueil anglais est `home/en.ts`, lu par HubPage). */
 import type { HomeDef } from './guide-types';
 import type { Pays } from './pays';
 const mods = import.meta.glob<{ default: HomeDef }>(['../content/home/{se,no,dk,fi}.ts'], { eager: true });

@@ -1,1 +1,186 @@
-{ "_lisezmoi": "À lire sur la source officielle avant la première page de ce pays (PLAN-PAGES.md).", "retrieved_at": "2026-11-26", "sources": {} }
+{
+ "_lisezmoi": "Danmark : règles et montants lus le 2026-11-26 sur retsinformation.dk (versions consolidées) et skm.dk. Montants indexés : datés ; 2027 seulement si publié.",
+ "retrieved_at": "2026-11-26",
+ "arv": {
+  "aegtefaelleAndel": 0.5,
+  "tvangsarvAndel": 0.25,
+  "tvangsarvLoft": [
+   {
+    "from": "2026-01-01",
+    "v": 1580000
+   }
+  ],
+  "suppleringsarv": [
+   {
+    "from": "2026-01-01",
+    "v": 950000
+   }
+  ],
+  "testamentsvidner": 2
+ },
+ "doedsbo": {
+  "boudlaeg": [
+   {
+    "from": "2026-01-01",
+    "v": 55000
+   }
+  ],
+  "skifteafgift": 1500,
+  "skifteafgiftTillaeg": 9000,
+  "skifteafgiftGraense": 1500000,
+  "boopgoerelseManeder": 15,
+  "skaeringsdagManeder": 12
+ },
+ "boafgift": {
+  "sats": 0.15,
+  "tillaeg": 0.25,
+  "bundfradrag": [
+   {
+    "from": "2026-01-01",
+    "v": 392300
+   },
+   {
+    "from": "2027-01-01",
+    "v": 403700
+   }
+  ],
+  "gaveBundfradrag": [
+   {
+    "from": "2026-01-01",
+    "v": 80600
+   },
+   {
+    "from": "2027-01-01",
+    "v": 83000
+   }
+  ]
+ },
+ "skilsmisse": {
+  "gebyr": [
+   {
+    "from": "2026-01-01",
+    "v": 875
+   },
+   {
+    "from": "2027-01-01",
+    "v": 915
+   }
+  ],
+  "vilkaarsforhandling": [
+   {
+    "from": "2026-01-01",
+    "v": 2150
+   },
+   {
+    "from": "2027-01-01",
+    "v": 2300
+   }
+  ],
+  "separationManeder": 6,
+  "adskiltAar": 2
+ },
+ "uskiftet": {
+  "formueoversigtManeder": 6
+ },
+ "notar": {
+  "afgift": 300
+ },
+ "sources": {
+  "arveloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2021/1347",
+   "label": {
+    "da": "Arveloven, lovbekendtgørelse nr. 1347 af 15. juni 2021 (retsinformation.dk)",
+    "en": "Danish Inheritance Act, Consolidated Act no. 1347 of 15 June 2021 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "arvBeloeb": {
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1416",
+   "label": {
+    "da": "Bekendtgørelse nr. 1416 af 24. november 2025 om regulering af beløb i henhold til arveloven (2026)",
+    "en": "Order no. 1416 of 24 November 2025 adjusting the amounts in the Inheritance Act (2026)"
+   },
+   "statut": "lu"
+  },
+  "doedsboskifteloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2021/1807",
+   "label": {
+    "da": "Lov om skifte af dødsboer, lovbekendtgørelse nr. 1807 af 3. september 2021 (retsinformation.dk)",
+    "en": "Danish Administration of Estates Act, Consolidated Act no. 1807 of 3 September 2021 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "doedsboBeloeb": {
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1417",
+   "label": {
+    "da": "Bekendtgørelse nr. 1417 af 24. november 2025 om regulering af beløb i henhold til dødsboskifteloven (2026)",
+    "en": "Order no. 1417 of 24 November 2025 adjusting the amounts in the Administration of Estates Act (2026)"
+   },
+   "statut": "lu"
+  },
+  "retsafgiftsloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2021/425",
+   "label": {
+    "da": "Lov om retsafgifter, lov nr. 425 af 16. marts 2021 (retsinformation.dk)",
+    "en": "Danish Court Fees Act, Act no. 425 of 16 March 2021 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "boafgiftsloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2023/11",
+   "label": {
+    "da": "Boafgiftsloven, lovbekendtgørelse nr. 11 af 6. januar 2023 (retsinformation.dk)",
+    "en": "Danish Estate Duty Act, Consolidated Act no. 11 of 6 January 2023 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "boafgiftSatser": {
+   "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/boafgiftsloven",
+   "label": {
+    "da": "Skatteministeriet – satser og beløbsgrænser i boafgiftsloven 2026 og 2027",
+    "en": "Danish Ministry of Taxation – rates and thresholds in the Estate Duty Act, 2026 and 2027"
+   },
+   "statut": "lu"
+  },
+  "aegtefaelleloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2019/774",
+   "label": {
+    "da": "Lov om ægtefællers økonomiske forhold, lovbekendtgørelse nr. 774 af 7. august 2019 (retsinformation.dk)",
+    "en": "Danish Act on the Property Relations of Spouses, Consolidated Act no. 774 of 7 August 2019 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "aegteskabsloven": {
+   "url": "https://www.retsinformation.dk/eli/lta/2026/663",
+   "label": {
+    "da": "Lov om ægteskabs indgåelse og opløsning, lovbekendtgørelse nr. 663 af 1. juli 2026 (retsinformation.dk)",
+    "en": "Danish Formation and Dissolution of Marriage Act, Consolidated Act no. 663 of 1 July 2026 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "gebyr2026": {
+   "url": "https://www.retsinformation.dk/eli/lta/2025/1442",
+   "label": {
+    "da": "Bekendtgørelse nr. 1442 af 26. november 2025 om gebyrer på det familieretlige område i 2026",
+    "en": "Order no. 1442 of 26 November 2025 on family-law fees in 2026"
+   },
+   "statut": "lu"
+  },
+  "gebyr2027": {
+   "url": "https://www.retsinformation.dk/eli/lta/2026/977",
+   "label": {
+    "da": "Bekendtgørelse nr. 977 af 9. november 2026 om gebyrer på det familieretlige område i 2027",
+    "en": "Order no. 977 of 9 November 2026 on family-law fees in 2027"
+   },
+   "statut": "lu"
+  },
+  "fremtidsfuldmagt": {
+   "url": "https://www.retsinformation.dk/eli/lta/2016/618",
+   "label": {
+    "da": "Lov nr. 618 af 8. juni 2016 om fremtidsfuldmagter (retsinformation.dk)",
+    "en": "Danish Act no. 618 of 8 June 2016 on continuing powers of attorney (retsinformation.dk)"
+   },
+   "statut": "lu"
+  }
+ }
+}

@@ -13,9 +13,35 @@ export const pct = (x: number, l: string, d = 1) => formatPercent(x, d, l);
 export const num = (x: number, l: string, d = 0) => formatNumber(x, d, l);
 export const dateLongue = (iso: string, l: string) => displayDate(iso, LANG_TAGS[l as keyof typeof LANG_TAGS] ?? 'en-GB');
 /** Unité des champs montant : « kr » ou « € ». */
-export const antal = (l: string, aucun: string, none: string) => [0, 1, 2, 3, 4, 5].map((n) => ({ value: String(n), label: n ? String(n) : T(l, aucun, none) }));
+
 export const unite = (pays: Pays) => PAYS[pays].unit;
 /** Phrase d'exemple du site (« Example for a single parent with one child aged 8 ») + précisions propres à l'outil. */
 export const exemple = (l: string, suite = '') => `${(P.exemple.description as Record<string, string>)[l] ?? P.exemple.description.en}${suite}`;
 /** Jour de référence (AAAA-MM-JJ) → nombre de jours depuis l'époque, et retour : pour les dates saisies en AAAAMMJJ. */
 export const jourDe = (aaaammjj: number) => { const s = String(aaaammjj); return `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}`; };
+import type { MiniInput, MiniSpec, MiniOut } from '../mini-types';
+const OUI: Record<string, [string, string]> = { sv: ['Ja', 'Nej'], nb: ['Ja', 'Nei'], da: ['Ja', 'Nej'], fi: ['Kyllä', 'Ei'], en: ['Yes', 'No'] };
+/** Oui (1) / non (0) dans la langue. */
+export const JN = (l: string) => [{ value: '1', label: (OUI[l] ?? OUI.en)[0] }, { value: '0', label: (OUI[l] ?? OUI.en)[1] }];
+const AUCUN: Record<string, string> = { sv: 'Inga', nb: 'Ingen', da: 'Ingen', fi: 'Ei yhtään', en: 'None' };
+/** 0 à 4 (boutons). */
+export const N4 = (l: string) => [0, 1, 2, 3, 4].map((n) => ({ value: String(n), label: n ? String(n) : (AUCUN[l] ?? AUCUN.en) }));
+const DATE: Record<string, [string, string]> = { sv: ['Månad', 'År'], nb: ['Måned', 'År'], da: ['Måned', 'År'], fi: ['Kuukausi', 'Vuosi'], en: ['Month', 'Year'] };
+const tag = (l: string) => LANG_TAGS[l as keyof typeof LANG_TAGS] ?? 'en-GB';
+/** Trois champs pour une date (jour, mois, année) ; `isoV(v)` rend AAAA-MM-JJ (jour ramené à la fin du mois). */
+export const dateIn = (l: string, jour: string, annees: [number, number] = [2025, 2027]): MiniInput[] => [
+  { id: 'dag', label: jour, def: 10, max: 31 },
+  { id: 'm', label: (DATE[l] ?? DATE.en)[0], def: 11, options: Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: new Intl.DateTimeFormat(tag(l), { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, i, 1))) })) },
+  { id: 'a', label: (DATE[l] ?? DATE.en)[1], def: 2026, options: Array.from({ length: annees[1] - annees[0] + 1 }, (_, i) => ({ value: String(annees[0] + i), label: String(annees[0] + i) })) },
+];
+export const isoV = (v: Record<string, number>) => { const fin = new Date(Date.UTC(v.a, v.m, 0)).getUTCDate(); return `${v.a}-${String(v.m).padStart(2, '0')}-${String(Math.min(fin, Math.max(1, Math.round(v.dag) || 1))).padStart(2, '0')}`; };
+/** Champ montant dans la monnaie du pays. */
+export const amt = (pays: Pays, id: string, label: string, def: number, extra: Partial<MiniInput> = {}): MiniInput => ({ id, label, def, unit: PAYS[pays].unit, max: 1000000000, ...extra });
+/** Chemin d'une page du pays dans la langue de l'outil (liens `go` : chemins en dur, sans le routeur). */
+export const lien = (l: string, pays: Pays, local: string, en: string) => (l === 'en' ? `/en/${PAYS[pays].segmentEn}/${en}/` : `/${PAYS[pays].lang}/${local}/`);
+/** Outil d'accueil : une question à boutons (≤ 5 situations), la règle qui s'applique et le lien vers la page. */
+export const start = (l: string, title: string, question: string, cas: Array<{ label: string; out: MiniOut }>): MiniSpec => ({
+  title, cta: '', exemple: () => exemple(l),
+  inputs: [{ id: 'sit', label: question, def: 1, options: cas.map((c, i) => ({ value: String(i + 1), label: c.label })) }],
+  run: (v) => cas[Math.min(cas.length, Math.max(1, v.sit)) - 1].out,
+});

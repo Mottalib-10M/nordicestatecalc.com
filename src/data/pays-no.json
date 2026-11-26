@@ -1,13 +1,99 @@
 {
-  "_lisezmoi": "Norge : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source et a été lue à « retrieved_at ». G change le 1er mai.",
-  "retrieved_at": "2026-11-26",
-  "G": [ { "from": "2025-05-01", "v": 130160 }, { "from": "2026-05-01", "v": 136549 } ],
-  "arv": { "ektefelleAndelBarn": 0.25, "ektefelleMinG": 4, "ektefelleAndelForeldre": 0.5, "ektefelleMinGForeldre": 6, "samboerG": 4, "pliktdelAndel": 0.6666666666666666, "pliktdelTakG": 15, "testamentsvitner": 2, "uskifteMeldingDager": 60 },
-  "skilsmisse": { "separasjonAr": 1, "bruddAr": 2, "meklingBarnAlder": 16 },
-  "sources": {
-    "arveloven": { "url": "https://lovdata.no/dokument/NL/lov/2019-06-14-21", "label": { "nb": "Arveloven (LOV-2019-06-14-21), §§ 8, 9, 12-15, 19, 42 og 50 (lovdata.no)", "en": "Norwegian Inheritance Act 2019, ss. 8, 9, 12-15, 19, 42 and 50 (lovdata.no)" }, "statut": "lu" },
-    "ekteskapsloven": { "url": "https://lovdata.no/dokument/NL/lov/1991-07-04-47", "label": { "nb": "Ekteskapsloven (LOV-1991-07-04-47), §§ 20-22, 26, 54, 55 og 58 (lovdata.no)", "en": "Norwegian Marriage Act 1991, ss. 20-22, 26, 54, 55 and 58 (lovdata.no)" }, "statut": "lu" },
-    "vergemalsloven": { "url": "https://lovdata.no/dokument/NL/lov/2010-03-26-9", "label": { "nb": "Vergemålsloven (LOV-2010-03-26-9), §§ 78-84 (lovdata.no)", "en": "Norwegian Guardianship Act 2010, ss. 78-84 (lovdata.no)" }, "statut": "lu" },
-    "grunnbelop": { "url": "https://www.nav.no/grunnbelopet", "label": { "nb": "NAV – grunnbeløpet i folketrygden", "en": "NAV – the National Insurance basic amount (G)" }, "statut": "lu" }
+ "_lisezmoi": "Norge : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source et a été lue à « retrieved_at ». G change le 1er mai.",
+ "retrieved_at": "2026-11-26",
+ "G": [
+  {
+   "from": "2025-05-01",
+   "v": 130160
+  },
+  {
+   "from": "2026-05-01",
+   "v": 136549
   }
+ ],
+ "arv": {
+  "ektefelleAndelBarn": 0.25,
+  "ektefelleMinG": 4,
+  "ektefelleAndelForeldre": 0.5,
+  "ektefelleMinGForeldre": 6,
+  "samboerG": 4,
+  "pliktdelAndel": 0.6666666666666666,
+  "pliktdelTakG": 15,
+  "testamentsvitner": 2,
+  "uskifteMeldingDager": 60
+ },
+ "skilsmisse": {
+  "separasjonAr": 1,
+  "bruddAr": 2,
+  "meklingBarnAlder": 16
+ },
+ "sources": {
+  "arveloven": {
+   "url": "https://lovdata.no/dokument/NL/lov/2019-06-14-21",
+   "label": {
+    "nb": "Arveloven (lov 14. juni 2019 nr. 21) (lovdata.no)",
+    "en": "Norwegian Inheritance Act 2019 (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "ekteskapsloven": {
+   "url": "https://lovdata.no/dokument/NL/lov/1991-07-04-47",
+   "label": {
+    "nb": "Ekteskapsloven (lov 4. juli 1991 nr. 47) (lovdata.no)",
+    "en": "Norwegian Marriage Act 1991 (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "vergemalsloven": {
+   "url": "https://lovdata.no/dokument/NL/lov/2010-03-26-9",
+   "label": {
+    "nb": "Vergemålsloven (lov 26. mars 2010 nr. 9), kapittel 10 (lovdata.no)",
+    "en": "Norwegian Guardianship Act 2010, chapter 10 (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "grunnbelop": {
+   "url": "https://www.nav.no/grunnbelopet",
+   "label": {
+    "nb": "NAV – grunnbeløpet i folketrygden",
+    "en": "NAV – the National Insurance basic amount (G)"
+   },
+   "statut": "lu"
+  },
+  "skatteloven": {
+   "url": "https://lovdata.no/lov/1999-03-26-14/%C2%A79-7",
+   "label": {
+    "nb": "Skatteloven § 9-7: inngangsverdi ved arv og gave (lovdata.no)",
+    "en": "Norwegian Taxation Act s. 9-7: cost base on inheritance and gift (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "skatteloven93": {
+   "url": "https://lovdata.no/lov/1999-03-26-14/%C2%A79-3",
+   "label": {
+    "nb": "Skatteloven § 9-3: skattefritak ved salg av egen bolig (lovdata.no)",
+    "en": "Norwegian Taxation Act s. 9-3: exemption on the sale of your own home (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "arveavgift": {
+   "url": "https://www.skatteetaten.no/person/skatt/hjelp-til-riktig-skatt/gave-og-arv/",
+   "label": {
+    "nb": "Skatteetaten – gave og arv: arveavgift er fjernet",
+    "en": "Norwegian Tax Administration – gifts and inheritance: inheritance tax is abolished"
+   },
+   "statut": "lu"
+  },
+  "ektepaktGebyr": {
+   "url": "https://www.brreg.no/bedrift/gebyr-for-registrering-og-tinglysing/",
+   "label": {
+    "nb": "Brønnøysundregistrene – gebyrer for registrering og tinglysing (ektepakt)",
+    "en": "Brønnøysund Register Centre – registration fees (marital agreement)"
+   },
+   "statut": "lu"
+  }
+ },
+ "ektepakt": {
+  "tinglysingGebyr": 1417
+ }
 }

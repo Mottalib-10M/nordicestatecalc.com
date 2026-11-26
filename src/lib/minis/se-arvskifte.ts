@@ -1,10 +1,10 @@
 import { arv, pbb } from '../engine/se';
-import { T, EX, money, unite, exemple } from './_kit';
+import { T, EX, money, unite, exemple, JN, N4 } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('se');
-const JN = (l: string) => [{ value: '1', label: T(l, 'Ja', 'Yes') }, { value: '0', label: T(l, 'Nej', 'No') }];
-const N = (l: string) => [0, 1, 2, 3, 4].map((n) => ({ value: String(n), label: n ? String(n) : T(l, 'Inga', 'None') }));
+
+
 export default (l: string): MiniSpec => ({
   title: T(l, 'Vem ärver vad?', 'Who inherits what?'),
   cta: '',
@@ -12,9 +12,9 @@ export default (l: string): MiniSpec => ({
   inputs: [
     { id: 'kvar', label: T(l, 'Den dödes del efter bodelning och skulder', 'The deceased’s share after property division and debts'), def: EX.se.estate, unit: unite('se'), max: 1000000000, remember: 'nec-se-kvar' },
     { id: 'gift', label: T(l, 'Var den döde gift?', 'Was the deceased married?'), def: EX.se.spouse, options: JN(l) },
-    { id: 'gem', label: T(l, 'Barn med den efterlevande maken', 'Children with the surviving spouse'), def: EX.se.children, options: N(l), showIf: (v) => v.gift === 1 },
-    { id: 'barn', label: T(l, 'Barn', 'Children'), def: EX.se.children, options: N(l), showIf: (v) => v.gift !== 1 },
-    { id: 'sar', label: T(l, 'Barn från ett tidigare förhållande (särkullbarn)', 'Children from another relationship'), def: 0, options: N(l), showIf: (v) => v.gift === 1 },
+    { id: 'gem', label: T(l, 'Barn med den efterlevande maken', 'Children with the surviving spouse'), def: EX.se.children, options: N4(l), showIf: (v) => v.gift === 1 },
+    { id: 'barn', label: T(l, 'Barn', 'Children'), def: EX.se.children, options: N4(l), showIf: (v) => v.gift !== 1 },
+    { id: 'sar', label: T(l, 'Barn från ett tidigare förhållande (särkullbarn)', 'Children from another relationship'), def: 0, options: N4(l), showIf: (v) => v.gift === 1 },
     { id: 'egen', label: T(l, 'Makens egen del efter bodelning och enskild egendom', 'The spouse’s own share after division, plus separate property'), def: EX.se.spouseOwn, unit: unite('se'), max: 1000000000, avance: true, showIf: (v) => v.gift === 1 },
   ],
   run: (v) => {

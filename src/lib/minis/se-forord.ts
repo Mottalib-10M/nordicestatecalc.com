@@ -1,0 +1,26 @@
+import { bodelning } from '../engine/se';
+import P from '../../data/pays-se.json';
+import { T, EX, money, exemple, amt } from './_kit';
+import type { MiniSpec } from '../mini-types';
+const kr = money('se');
+export default (l: string): MiniSpec => ({
+  title: T(l, 'Bodelning med och utan äktenskapsförord', 'Division with and without a prenuptial agreement'),
+  cta: '', exemple: () => exemple(l, T(l, ', här jämförs en skilsmässa med och utan förord', ', here a divorce is compared with and without an agreement')),
+  inputs: [
+    amt('se', 'a', T(l, 'Dina tillgångar efter skulder', 'Your assets after debts'), EX.se.estate + EX.se.spouseOwn),
+    amt('se', 'ea', T(l, 'varav enskild egendom enligt förordet', 'of which separate property under the agreement'), EX.se.spouseOwn),
+    amt('se', 'b', T(l, 'Din makes tillgångar efter skulder', 'Your spouse’s assets after debts'), EX.se.spouseOwn),
+    amt('se', 'eb', T(l, 'varav enskild egendom enligt förordet', 'of which separate property under the agreement'), 0, { avance: true }),
+  ],
+  run: (v) => {
+    const ea = Math.min(v.ea, v.a), eb = Math.min(v.eb, v.b);
+    const utan = bodelning({ gods: v.a, skulder: 0 }, { gods: v.b, skulder: 0 });
+    const med = bodelning({ gods: v.a - ea, skulder: 0 }, { gods: v.b - eb, skulder: 0 });
+    return {
+      head: [T(l, 'Du behåller med förord', 'You keep with the agreement'), kr(med.lott + ea, l)],
+      rows: [[T(l, 'Du behåller utan förord', 'You keep without an agreement'), kr(utan.lott, l)], [T(l, 'Din make får med förord', 'Your spouse gets with the agreement'), kr(med.lott + eb, l)], [T(l, 'Din make får utan förord', 'Your spouse gets without an agreement'), kr(utan.lott, l)], [T(l, 'Registrering hos Skatteverket', 'Registration with the Tax Agency'), kr(P.forord.registreringsavgift, l)]],
+      note: T(l, 'Förordet gäller från den dag det ges in till Skatteverket. Det ska vara skriftligt, daterat och undertecknat av er båda.', 'The agreement takes effect from the day it is submitted to the Tax Agency. It must be in writing, dated and signed by both of you.'),
+      sources: T(l, 'Äktenskapsbalken 7 kap. 2–3 §§, 11 kap. 3 §; Skatteverket (ansökningsavgift).', 'Marriage Code ch. 7 ss. 2–3, ch. 11 s. 3; Swedish Tax Agency (application fee).'),
+    };
+  },
+});

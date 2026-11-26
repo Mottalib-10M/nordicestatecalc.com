@@ -55,3 +55,18 @@ export function samboDelning(samboegendom: number, skulder: number, dodsfall: bo
   const minimum = dodsfall ? Math.min(netto, P.sambo.minimumPbb * pbb(jour)) : 0;
   return { netto, efterlevande: Math.max(halva, minimum), minimum };
 }
+/** Stämpelskatt (lag 1984:404, 5, 8, 9 §§) : une gåva est imposée si la contrepartie atteint 85 % de la valeur ; 15 kr par
+ *  millier entier de la plus haute de la contrepartie et du taxeringsvärde, minimum 50 kr (personne physique). */
+export function stampelskatt(vederlag: number, taxeringsvarde: number) {
+  const s = P.stampel;
+  const pliktig = taxeringsvarde > 0 ? vederlag >= s.gavaGrans * taxeringsvarde : vederlag > 0;
+  const underlag = Math.max(vederlag, taxeringsvarde);
+  return { pliktig, grans: s.gavaGrans * taxeringsvarde, underlag, skatt: pliktig ? Math.max(s.minimum, Math.floor(underlag / 1000) * s.perTusen) : 0 };
+}
+/** Plus-value d'une privatbostadsfastighet héritée (IL 44:21, 45:33, 65:7) : l'héritier reprend le prix d'acquisition du
+ *  défunt ; 22/30 du gain sont imposés à 30 %. */
+export function kapitalvinst(forsaljning: number, anskaffning: number, forbattring: number, kostnader: number) {
+  const vinst = Math.max(0, forsaljning - anskaffning - forbattring - kostnader);
+  const k = P.kapitalvinst;
+  return { vinst, skatt: vinst * k.andelPrivatbostad * k.skatt, effektiv: k.andelPrivatbostad * k.skatt };
+}

@@ -1,0 +1,16 @@
+import { G } from '../engine/no';
+import P from '../../data/pays-no.json';
+import { T, money, lien, start } from './_kit';
+import { BUILD_TODAY } from '../today';
+const kr = money('no');
+export default (l: string) => {
+  const p = (a: string, b: string) => lien(l, 'no', a, b);
+  const a = P.arv, g = G(BUILD_TODAY);
+  return start(l, T(l, 'Hva gjelder for deg?', 'What applies in your situation?'), T(l, 'Hva har skjedd?', 'What has happened?'), [
+    { label: T(l, 'Ektefellen min er død', 'My spouse has died'), out: { head: [T(l, 'Uskifte må meldes innen', 'Undivided estate must be notified within'), T(l, `${a.uskifteMeldingDager} dager`, `${a.uskifteMeldingDager} days`)], rows: [[T(l, 'Ektefellens arv med barn', 'Spouse’s share with children'), T(l, 'en firedel', 'one quarter')], [T(l, 'Minst', 'At least'), kr(a.ektefelleMinG * g, l)], [T(l, 'Særkullsbarn', 'Children from another relationship'), T(l, 'må samtykke til uskifte', 'must consent to an undivided estate')]], go: [T(l, 'Kan jeg sitte i uskifte? →', 'Can I keep the estate undivided? →'), p('uskiftet-bo', 'undivided-estate')] } },
+    { label: T(l, 'En forelder er død', 'A parent has died'), out: { head: [T(l, 'Barna arver', 'The children inherit'), T(l, 'likt, etter ektefellens del', 'equally, after the spouse’s share')], rows: [[T(l, 'Ektefelle', 'Spouse'), T(l, 'en firedel, minst 4 G', 'one quarter, at least 4 G')], [T(l, 'Samboer med felles barn', 'Cohabitant with a joint child'), kr(a.samboerG * g, l)], [T(l, 'Arveavgift', 'Inheritance tax'), kr(0, l)]], go: [T(l, 'Regn ut arven →', 'Work out the shares →'), p('arv', 'inheritance')] } },
+    { label: T(l, 'Vi skal skilles', 'We are divorcing'), out: { head: [T(l, 'Skilsmisse etter separasjon', 'Divorce after separation'), T(l, `${P.skilsmisse.separasjonAr} år`, `${P.skilsmisse.separasjonAr} year`)], rows: [[T(l, 'Uten separasjon', 'Without separation'), T(l, `${P.skilsmisse.bruddAr} år fra hverandre`, `${P.skilsmisse.bruddAr} years apart`)], [T(l, 'Mekling', 'Mediation'), T(l, `ved felles barn under ${P.skilsmisse.meklingBarnAlder} år`, `with joint children under ${P.skilsmisse.meklingBarnAlder}`)]], go: [T(l, 'Regn ut datoen →', 'Work out the date →'), p('skilsmisse', 'divorce')] } },
+    { label: T(l, 'Jeg vil skrive testament', 'I want to write a will'), out: { head: [T(l, 'Barnas pliktdel', 'Children’s reserved share'), T(l, 'to tredeler', 'two thirds')], rows: [[T(l, 'Tak per barn', 'Cap per child'), kr(a.pliktdelTakG * g, l)], [T(l, 'Form', 'Form'), T(l, `skriftlig, ${a.testamentsvitner} vitner`, `in writing, ${a.testamentsvitner} witnesses`)]], go: [T(l, 'Regn ut pliktdelen →', 'Work out the reserved share →'), p('testament', 'will-forced-share')] } },
+    { label: T(l, 'Jeg vil lage fullmakt', 'I want a power of attorney'), out: { head: [T(l, 'Fremtidsfullmakt', 'Lasting power of attorney'), T(l, 'skriftlig, to vitner', 'in writing, two witnesses')], rows: [[T(l, 'Fullmektigen', 'The attorney'), T(l, 'kan ikke være vitne', 'cannot be a witness')], [T(l, 'Trer i kraft', 'Takes effect'), T(l, 'når du ikke lenger kan ivareta egne interesser', 'when you can no longer look after your interests')]], go: [T(l, 'Sjekk formkravene →', 'Check the form →'), p('fremtidsfullmakt', 'lasting-power-of-attorney')] } },
+  ]);
+};

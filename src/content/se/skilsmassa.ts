@@ -22,7 +22,7 @@ export default defineGuide({
 ${H.table(['Situation', 'Betänketid', 'Dom tidigast'], [['Båda vill, inga barn under 16 år hemma', 'nej', 'direkt'], ['En vill, eller barn under 16 år hemma', 'ja', 'efter sex månader'], ['Åtskilda i minst två år', 'nej', 'direkt']], 'Äktenskapsbalken 5 kap.', ['l', 'l', 'l'])}
 <p>Reglerna står i ${H.src('aktenskapsbalken', 'äktenskapsbalken')} 5 kap. 1–4 §§. Betänketiden börjar när ni gemensamt ansöker, eller när den enes yrkande delges den andra.</p>
 <h2>Fullfölj i tid</h2>
-<p>När betänketiden har löpt i minst sex månader ska dom meddelas om någon av er då framställer ett särskilt yrkande om det. Har inget yrkande kommit in inom ett år från betänketidens början är frågan om äktenskapsskillnad fallen. Sätt därför båda datumen i kalendern.</p>
+<p>När betänketiden har löpt i minst sex månader ska dom meddelas om någon av er då framställer ett särskilt yrkande om det. Har inget yrkande kommit in inom ett år från betänketidens början är frågan om äktenskapsskillnad fallen. Sätt därför båda datumen i kalendern. Under betänketiden är ni fortfarande gifta, och ni kan när som helst ta tillbaka ansökan om ni ångrar er.</p>
 <h2>Avgift och nästa steg</h2>
 <p>Avgiften följer av ${H.src('domstolsavgifter', 'förordningen om avgifter vid de allmänna domstolarna')}: äktenskapsmål hör till den lägsta kategorin. När domen har vunnit laga kraft är äktenskapet upplöst. Egendomen fördelas genom ${H.a('se-bodelning', 'bodelning')}, som utgår från förhållandena den dag talan om skilsmässa väcktes. Ett ${H.a('se-aktenskapsforord', 'äktenskapsförord')} avgör vad som hålls utanför.</p>`,
   },

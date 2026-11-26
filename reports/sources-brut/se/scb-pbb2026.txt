@@ -1,0 +1,54 @@
+URL: https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/prisbasbeloppet-for-ar-2026/
+Lu le 2026-11-26
+
+
+Prisbasbeloppet för år 2026
+In English
+Lättläst
+Press
+Kontakt
+Kakor på scb.se
+På SCB använder vi kakor för att webbplatsen ska fungera och för mätning så att vi vet hur den används. Mätningarna används för att göra förbättringar i innehåll, design och upplevelse.
+Acceptera alla
+Endast nödvändiga
+Hantera
+Hem
+Hitta statistik
+Priser och ekonomiska tendenser
+Konsumentprisindex (KPI)
+Prisbasbeloppet för år 2026
+ Lyssna
+ Prisbasbeloppet 2026
+Prisbasbeloppet för år 2026
+ Statistiknyhet från SCB
+2025-07-14 8.00 
+Prisbasbeloppet enligt socialförsäkringsbalken (2010:110) har för år 2026 beräknats till 59 200 kronor. Det innebär att prisbasbeloppet för år 2026 är 400 kronor högre än prisbasbeloppet för år 2025.
+Beräkningarna av prisbasbeloppet (tidigare benämning basbeloppet) ska enligt de nuvarande bestämmelserna i socialförsäkringsbalken, utgå från bastalet 36 396, som ligger till grund för 1998 års prisbasbelopp. Detta bastal ska årligen multipliceras med ett jämförelsetal som anger förhållandet mellan det allmänna prisläget i juni året före det år som prisbasbeloppet avser och prisläget i juni 1997.
+Regeringen har uppdragit åt Statistiska centralbyrån (SCB) att utifrån dessa bestämmelser beräkna prisbasbeloppet. Beräkningarna ska göras med utgångspunkt i förändringen av konsumentprisindex.
+Beräkning av prisbasbeloppet
+Konsumentprisindex med två decimaler har för juni 1997 och juni 2025 beräknats till 257,38 respektive 418,94 (1980=100). Jämförelsetalet har sedan beräknats som 418,94/257,38 = 1,6277. Bastalet 36 396, som beräkningarna av prisbasbeloppet ska utgå från, har uppräknats genom multiplikation med jämförelsetalet 1,6277.
+Prisbasbeloppet för år 2026 har således beräknats till 59 200 kronor (36 396 * 1,6277 = 59 200) efter avrundning till närmaste hundratal kronor, vilket är en höjning med 400 kronor jämfört med prisbasbeloppet för år 2025.
+Förhöjt prisbasbelopp
+Regeringen har även uppdragit åt SCB att beräkna det förhöjda prisbasbeloppet som används vid beräkning av pensionsgrundande inkomst och tillgodoräknande av pensionspoäng. Det förhöjda prisbasbeloppet ska beräknas på samma sätt som det ordinarie prisbasbeloppet, men med skillnaden att bastalet är 37 144. Det förhöjda prisbasbeloppet för år 2026 har beräknats till 60 500 kronor (37 144 * 1,6277 = 60 500) efter avrundning till närmaste hundratal kronor, vilket är en höjning med 500 kronor jämfört med det förhöjda prisbasbeloppet för år 2025.
+Prisbasbeloppet och det förhöjda prisbasbeloppet ska fastställas av regeringen.
+Använd gärna fakta ur den här statistiknyheten men kom ihåg att ange Källa: SCB.
+Mer om statistiken
+Information om statistikens kvalitet, framställningssätt samt tabeller och diagram med mera.
+Missa inte viktig statistik
+Prenumerera på statistiknyheter
+Statistikansvarig myndighet
+SCB 
+E-post:
+priser@scb.se
+Förfrågningar
+Kamala Krishnan 
+Telefon:
+010-479 44 81
+E-post:
+kamala.krishnan@scb.se
+Caroline Neander 
+Telefon:
+010-479 46 21
+E-post:
+caroline.neander@scb.se
+Dela sidan:

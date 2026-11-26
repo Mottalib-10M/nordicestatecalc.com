@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id1aefa7ef-f9e9-4d8e-accd-d22f6c9ac9f3" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/BEKC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id86ba09a3-331d-46c2-800b-a663c855e598">
+    <DocumentType>BEK Æ#LOKDOK05</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20240154705</AccessionNumber>
+    <DocumentId>AA014536</DocumentId>
+    <UniqueDocumentId>247082</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om ændring af bekendtgørelse om fremtidsfuldmagter</DocumentTitle>
+    <Year>2024</Year>
+    <DiesSigni>2024-12-09</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2024-12-13</StartDate>
+    <EndDate REFid="submit_1">2024-12-14</EndDate>
+    <Status>Valid</Status>
+    <Number>1547</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2024-12-13</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Helene Bendtsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2023-09509</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id238f049d-4407-48d4-8647-ae9b8745e63b">
+    <Titel id="id95b49871-8a6f-46cf-b2b1-290f6fabf577">
+      <Linea>
+        <Char>Bekendtgørelse om ændring af bekendtgørelse om fremtidsfuldmagter</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id3ce08fc4-c779-426b-947d-37f53b1769a3">
+    <AendringCentreretParagraf id="idffe7fe40-78e0-40a1-aad2-a32f44e02a21" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I bekendtgørelse nr. 1018 af 23. august 2017 om fremtidsfuldmagter, som ændret ved bekendtgørelse nr. 322 af 26. marts 2019, foretages følgende ændring:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="idc0914822-7d68-406b-b0fa-838e3a8939ba">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="ida3e31b38-3b2e-4cc0-a62b-ceac61022dbe">
+          <AendringDefinition id="id4856ad40-9b5c-4f59-81e8-a0eb1fc20959">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 23, stk. 1,</Char>
+                <Char> ændres »1.010 kr.« til: »1.475 kr.«</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ida45089c9-4eb9-4ee4-882b-3c6c2ba625aa">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="idfc6885c9-ee6e-4798-b917-e329c2c597ce" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Stk id="idf974ff9e-b9a9-42e8-82bb-07883bdeeecf">
+        <Exitus>
+          <Linea>
+            <Char>Bekendtgørelsen træder i kraft den 1. januar 2025.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id5d415832-94ad-452a-81bd-fd1d087479c1">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

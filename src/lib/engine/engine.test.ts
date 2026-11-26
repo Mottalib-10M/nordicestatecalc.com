@@ -94,10 +94,15 @@ describe('fi', () => {
     expect(fi.perintovero(1500000, 1).vero).toBe(244000);
     expect(fi.perintovero(100000, 1, { puoliso: true }).vero).toBe(0);
     expect(fi.perintovero(100000, 1, { alaikainen: true }).vero).toBe(800);
+    // Décès d'avant le 1.1.2026 : ancien barème (seuil 20 000 €), loi 1349/2025.
+    expect(fi.perintovero(100000, 1, {}, '2025-12-31').vero).toBe(8700);
+    expect(fi.perintovero(25000, 1, {}, '2025-06-01').vero).toBeCloseTo(450, 6);
+    expect(fi.perintovero(100000, 1, {}, '2026-06-01').vero).toBe(8000);
   });
   it('délais', () => {
     expect(fi.perunkirjoitus('2026-11-30')).toEqual({ viimeistaan: '2027-02-28', verolle: '2027-03-28' });
     expect(fi.avioero('2026-03-01', false)).toEqual({ aikaisintaan: '2026-09-01', viimeistaan: '2027-03-01', maksu: 355 });
+    expect(fi.avioero('2024-03-01', false).maksu).toBeNull();
     expect(fi.avioero('2026-03-01', true)).toEqual({ aikaisintaan: '2026-03-01', viimeistaan: null, maksu: 240 });
   });
   it('ositus : tasinko', () => { expect(fi.ositus({ omaisuus: 300000, velat: 50000, vapaa: 0 }, { omaisuus: 50000, velat: 0, vapaa: 0 })).toMatchObject({ saastoA: 250000, saastoB: 50000, puolet: 150000, tasinkoAlleB: 100000 }); });

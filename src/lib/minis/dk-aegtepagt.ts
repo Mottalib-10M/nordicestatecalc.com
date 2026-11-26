@@ -17,7 +17,7 @@ export default (l: string): MiniSpec => ({
     return {
       head: [T(l, 'Du beholder med ægtepagt', 'You keep with the agreement'), kr(med.a, l)],
       rows: [[T(l, 'Du beholder uden ægtepagt', 'You keep without an agreement'), kr(uden.a, l)], [T(l, 'Din ægtefælle får med ægtepagt', 'Your spouse gets with the agreement'), kr(med.b, l)], [T(l, 'Din ægtefælle får uden ægtepagt', 'Your spouse gets without an agreement'), kr(uden.b, l)]],
-      note: T(l, 'Ægtepagten er kun gyldig, når den er underskrevet af jer begge og tinglyst i personbogen. Afgiften for tinglysning står hos Tinglysningsretten.', 'The agreement is only valid once signed by both of you and registered in the Register of Persons. The registration duty is published by the Land Registration Court.'),
+      note: T(l, 'Ægtepagten er kun gyldig, når den er underskrevet af jer begge og tinglyst i personbogen. Fremgangsmåden og afgiften for tinglysningen oplyses af Tinglysningsretten.', 'The agreement is only valid once signed by both of you and registered in the Register of Persons (personbogen). The Land Registration Court (Tinglysningsretten) gives the procedure and the registration duty.'),
       sources: T(l, 'Lov om ægtefællers økonomiske forhold §§ 5, 12, 20 og 26.', 'Act on the Property Relations of Spouses ss. 5, 12, 20 and 26.'),
     };
   },

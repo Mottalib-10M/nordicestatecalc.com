@@ -2,6 +2,8 @@
 import P from '../../data/pays-no.json';
 import { enVigueur, plusMois, plusJours } from './bareme';
 export const G = (jour: string) => enVigueur(P.G, jour).v;
+/** Gebyr de tinglysing d'une ektepakt (brreg.no), fixé par année civile. */
+export const ektepaktGebyr = (jour: string) => enVigueur(P.ektepakt.tinglysingGebyr, jour).v;
 
 export interface ArvIn { formue: number; ektefelle: boolean; samboerFellesBarn: boolean; barn: number; foreldre: boolean; jour: string }
 /** Arveloven §§ 8, 9, 12 : ektefelle 1/4 (min. 4 G) avec livsarvinger, 1/2 (min. 6 G) avec les parents, tout sinon ; samboer avec enfant commun 4 G. */

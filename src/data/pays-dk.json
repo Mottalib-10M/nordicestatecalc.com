@@ -1,16 +1,48 @@
 {
- "_lisezmoi": "Danmark : règles et montants lus le 2026-11-26 sur retsinformation.dk (versions consolidées) et skm.dk. Montants indexés : datés ; 2027 seulement si publié.",
+ "_lisezmoi": "Danmark : règles et montants relus mot pour mot le 2026-11-26 sur retsinformation.dk (XML des textes, copies dans reports/sources-brut/dk/), skm.dk, borger.dk et familieretshuset.dk. Montants indexés : listes datées ; les bekendtgørelser 2027 « regulering af beløb » (arveloven, dødsboskifteloven) n'étaient PAS parues le 2026-11-26 (dernier n° de Lovtidende 2026 lu : 1052) : pas de ligne 2027 pour tvangsarvLoft, suppleringsarv, boudlaeg. Lignes 2022-2025 ajoutées pour les décès passés (BEK 2171/2021, 1487/2022, 1511/2023, 1341/2024 ; 2172/2021, 1485/2022, 1512/2023, 1340/2024).",
  "retrieved_at": "2026-11-26",
  "arv": {
   "aegtefaelleAndel": 0.5,
   "tvangsarvAndel": 0.25,
   "tvangsarvLoft": [
    {
+    "from": "2022-01-01",
+    "v": 1360000
+   },
+   {
+    "from": "2023-01-01",
+    "v": 1410000
+   },
+   {
+    "from": "2024-01-01",
+    "v": 1450000
+   },
+   {
+    "from": "2025-01-01",
+    "v": 1510000
+   },
+   {
     "from": "2026-01-01",
     "v": 1580000
    }
   ],
   "suppleringsarv": [
+   {
+    "from": "2022-01-01",
+    "v": 820000
+   },
+   {
+    "from": "2023-01-01",
+    "v": 850000
+   },
+   {
+    "from": "2024-01-01",
+    "v": 870000
+   },
+   {
+    "from": "2025-01-01",
+    "v": 910000
+   },
    {
     "from": "2026-01-01",
     "v": 950000
@@ -20,6 +52,22 @@
  },
  "doedsbo": {
   "boudlaeg": [
+   {
+    "from": "2022-01-01",
+    "v": 47000
+   },
+   {
+    "from": "2023-01-01",
+    "v": 49000
+   },
+   {
+    "from": "2024-01-01",
+    "v": 51000
+   },
+   {
+    "from": "2025-01-01",
+    "v": 52000
+   },
    {
     "from": "2026-01-01",
     "v": 55000
@@ -53,7 +101,8 @@
     "from": "2027-01-01",
     "v": 83000
    }
-  ]
+  ],
+  "soeskendeFritagetFra": "2027-01-01"
  },
  "skilsmisse": {
   "gebyr": [
@@ -89,48 +138,48 @@
   "arveloven": {
    "url": "https://www.retsinformation.dk/eli/lta/2021/1347",
    "label": {
-    "da": "Arveloven, lovbekendtgørelse nr. 1347 af 15. juni 2021 (retsinformation.dk)",
-    "en": "Danish Inheritance Act, Consolidated Act no. 1347 of 15 June 2021 (retsinformation.dk)"
+    "da": "Arveloven, lovbekendtgørelse nr. 1347 af 15. juni 2021 med senere ændringer (retsinformation.dk)",
+    "en": "Danish Inheritance Act, Consolidated Act no. 1347 of 15 June 2021 as later amended (retsinformation.dk)"
    },
    "statut": "lu"
   },
   "arvBeloeb": {
    "url": "https://www.retsinformation.dk/eli/lta/2025/1416",
    "label": {
-    "da": "Bekendtgørelse nr. 1416 af 24. november 2025 om regulering af beløb i henhold til arveloven (2026)",
-    "en": "Order no. 1416 of 24 November 2025 adjusting the amounts in the Inheritance Act (2026)"
+    "da": "Bekendtgørelse nr. 1416 af 24. november 2025 om regulering af beløb i henhold til arveloven (beløb for 2026; tidligere år: nr. 2171/2021, 1487/2022, 1511/2023 og 1341/2024)",
+    "en": "Order no. 1416 of 24 November 2025 adjusting the amounts in the Inheritance Act (2026 amounts; earlier years: nos. 2171/2021, 1487/2022, 1511/2023 and 1341/2024)"
    },
    "statut": "lu"
   },
   "doedsboskifteloven": {
    "url": "https://www.retsinformation.dk/eli/lta/2021/1807",
    "label": {
-    "da": "Lov om skifte af dødsboer, lovbekendtgørelse nr. 1807 af 3. september 2021 (retsinformation.dk)",
-    "en": "Danish Administration of Estates Act, Consolidated Act no. 1807 of 3 September 2021 (retsinformation.dk)"
+    "da": "Lov om skifte af dødsboer, lovbekendtgørelse nr. 1807 af 3. september 2021 med senere ændringer (retsinformation.dk)",
+    "en": "Danish Administration of Estates Act, Consolidated Act no. 1807 of 3 September 2021 as later amended (retsinformation.dk)"
    },
    "statut": "lu"
   },
   "doedsboBeloeb": {
    "url": "https://www.retsinformation.dk/eli/lta/2025/1417",
    "label": {
-    "da": "Bekendtgørelse nr. 1417 af 24. november 2025 om regulering af beløb i henhold til dødsboskifteloven (2026)",
-    "en": "Order no. 1417 of 24 November 2025 adjusting the amounts in the Administration of Estates Act (2026)"
+    "da": "Bekendtgørelse nr. 1417 af 24. november 2025 om regulering af beløb i henhold til dødsboskifteloven (beløb for 2026; tidligere år: nr. 2172/2021, 1485/2022, 1512/2023 og 1340/2024)",
+    "en": "Order no. 1417 of 24 November 2025 adjusting the amounts in the Administration of Estates Act (2026 amount; earlier years: nos. 2172/2021, 1485/2022, 1512/2023 and 1340/2024)"
    },
    "statut": "lu"
   },
   "retsafgiftsloven": {
    "url": "https://www.retsinformation.dk/eli/lta/2021/425",
    "label": {
-    "da": "Lov om retsafgifter, lov nr. 425 af 16. marts 2021 (retsinformation.dk)",
-    "en": "Danish Court Fees Act, Act no. 425 of 16 March 2021 (retsinformation.dk)"
+    "da": "Lov om retsafgifter, lov nr. 425 af 16. marts 2021, §§ 27 og 33 (retsinformation.dk)",
+    "en": "Danish Court Fees Act, Act no. 425 of 16 March 2021, ss. 27 and 33 (retsinformation.dk)"
    },
    "statut": "lu"
   },
   "boafgiftsloven": {
    "url": "https://www.retsinformation.dk/eli/lta/2023/11",
    "label": {
-    "da": "Boafgiftsloven, lovbekendtgørelse nr. 11 af 6. januar 2023 (retsinformation.dk)",
-    "en": "Danish Estate Duty Act, Consolidated Act no. 11 of 6 January 2023 (retsinformation.dk)"
+    "da": "Boafgiftsloven, lovbekendtgørelse nr. 11 af 6. januar 2023 med senere ændringer (retsinformation.dk)",
+    "en": "Danish Estate Duty Act, Consolidated Act no. 11 of 6 January 2023 as later amended (retsinformation.dk)"
    },
    "statut": "lu"
   },
@@ -189,9 +238,42 @@
     "en": "Order no. 1018 of 23 August 2017 on lasting powers of attorney, s. 23, as amended by Order no. 1547 of 9 December 2024 (retsinformation.dk)"
    },
    "statut": "lu"
+  },
+  "boafgiftSoeskende": {
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1000",
+   "label": {
+    "da": "Lov nr. 1000 af 17. november 2026, § 4: søskende og deres børn fritages for tillægsboafgift fra 2027 (retsinformation.dk)",
+    "en": "Act no. 1000 of 17 November 2026, s. 4: siblings and their children exempt from the additional estate duty from 2027 (retsinformation.dk)"
+   },
+   "statut": "lu"
+  },
+  "borgerDoedsfald": {
+   "url": "https://www.borger.dk/sundhed-og-sygdom/doedsfald--hospice-og-behandlingstestamente/doedsfald",
+   "label": {
+    "da": "borger.dk – Dødsfald: bankkonti og skifteretsattest",
+    "en": "borger.dk – Death: bank accounts and the probate court certificate (in Danish)"
+   },
+   "statut": "lu"
+  },
+  "borgerSkilsmisse": {
+   "url": "https://www.borger.dk/familie-og-boern/skilsmisse-og-familiebrud/separation-og-skilsmisse",
+   "label": {
+    "da": "borger.dk – Separation og skilsmisse",
+    "en": "borger.dk – Separation and divorce (in Danish)"
+   },
+   "statut": "lu"
+  },
+  "familieretshusetIkraft": {
+   "url": "https://familieretshuset.dk/emner/fremtidsfuldmagt/hvis-du-vil-saette-en-fremtidsfuldmagt-i-kraft/",
+   "label": {
+    "da": "Familieretshuset – Hvis du vil sætte en fremtidsfuldmagt i kraft",
+    "en": "Familieretshuset – Bringing a lasting power of attorney into force (in Danish)"
+   },
+   "statut": "lu"
   }
  },
  "fremtidsfuldmagt": {
-  "ikraftsaettelseGebyr": 1475
+  "ikraftsaettelseGebyr": 1475,
+  "ikraftsaettelseGebyrFra": "2025-01-01"
  }
 }

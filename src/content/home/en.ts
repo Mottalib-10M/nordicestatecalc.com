@@ -5,10 +5,11 @@ import type { Pays } from '../../lib/pays';
 // Accueil anglais : les quatre pays côte à côte, chacun dans sa monnaie (helpers par pays).
 const X = (p: Pays): Helpers => helpers('en', p);
 const noMin = () => X('no').kr(X('no').P.arv.ektefelleMinG * X('no').M.G(X('no').today));
+const noSam = () => X('no').kr(X('no').P.arv.samboerG * X('no').M.G(X('no').today));
 const noTak = () => X('no').kr(X('no').P.arv.pliktdelTakG * X('no').M.G(X('no').today));
 const dkBund = () => X('dk').kr(X('dk').M.bundfradrag(X('dk').today));
 const dkSup = () => X('dk').kr(X('dk').M.suppleringsarv(X('dk').today));
-const fiKyn = () => X('fi').kr(X('fi').P.perintovero.kynnys);
+const fiKyn = () => X('fi').kr(X('fi').M.asteikko().kynnys);
 const sePbb = () => X('se').kr(X('se').P.arv.makeMinimumPbb * X('se').M.pbb(X('se').today));
 
 export default defineHome({
@@ -34,10 +35,11 @@ ${X('se').table(['', 'Sweden', 'Norway', 'Denmark', 'Finland'], [
   ['Spouse, with joint children', 'everything, children wait', 'one quarter', 'half', 'nothing, keeps the home'],
   ['Spouse’s minimum', sePbb(), noMin(), `up to ${dkSup()}`, 'possession of the home'],
   ['Children’s reserved share', 'half their share', `two thirds, max ${noTak()} each`, 'a quarter of their share', 'half their share'],
-  ['Unmarried partner', 'no inheritance', '4 G with a joint child', 'no inheritance', 'no inheritance'],
+  ['Unmarried partner', 'no inheritance', `${noSam()} with a joint child`, 'no inheritance', 'no inheritance'],
   ['Inheritance tax for a child', 'none', 'none', `15% above ${dkBund()} per estate`, `from ${fiKyn()} per share`],
-  ['Will: witnesses', 'two, present together', 'two', 'notary, or two together', 'two, present together'],
-], 'Default rules in 2026, each in the country’s own currency', ['l', 'l', 'l', 'l', 'l'])}`,
+  ['Will: witnesses', 'two, present together', 'two, together or separately', 'notary, or two together', 'two, present together'],
+], 'Default rules, each in the country’s own currency', ['l', 'l', 'l', 'l', 'l'])}
+<p>Until when the indexed amounts apply. Sweden (four price base amounts): ${X('se').valable(X('se').P.prisbasbelopp)} Norway (the basic amount, G, changes every 1 May): ${X('no').valable(X('no').P.G)} Denmark (thresholds of the Inheritance Act): ${X('dk').valable(X('dk').P.arv.suppleringsarv)} Denmark (estate duty allowance): ${X('dk').valable(X('dk').P.boafgift.bundfradrag)}</p>`,
     body: () => `
 <h2>Sweden</h2>
 <p>The ${X('se').src('arvdabalken', 'Swedish Inheritance Code')} lets the spouse inherit before the joint children, and the ${X('se').src('aktenskapsbalken', 'Marriage Code')} splits marital property equally on divorce or death. An estate inventory must be held within three months. Start with ${X('se').a('se-arvskifte', 'who inherits what')}, ${X('se').a('se-bouppteckning', 'the estate inventory')} or ${X('se').a('se-skilsmassa', 'divorce')}.</p>

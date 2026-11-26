@@ -7,6 +7,7 @@ import { LANG_TAGS } from '../data/site-config';
 import { BUILD_TODAY } from './today';
 import { PAYS, type Pays } from './pays';
 import { MOTEURS } from './engine/index';
+import { valable } from './minis/_kit';
 
 const esc = (s: string | number) => String(s).replace(/&(?!(?:[a-z]+|#\d+);)/g, '&amp;').replace(/</g, '&lt;');
 
@@ -19,6 +20,7 @@ export function helpers(lang: Locale, pays: Pays): Helpers {
     num: (n, d = 0) => formatNumber(n, d, lang),
     pct: (x, d = 1) => formatPercent(x, d, lang),
     date: (iso) => displayDate(iso, LANG_TAGS[lang]),
+    valable: (liste, mois = 12) => valable(lang, liste, BUILD_TODAY, mois),
     src: (key, text) => {
       const s = P.sources[key];
       if (!s) throw new Error(`source inconnue ${pays}.${key}`);

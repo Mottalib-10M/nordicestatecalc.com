@@ -1,0 +1,108 @@
+
+ BEK H#LOKDOK04
+ B
+ B20260099305
+ AA015529
+ 258660
+ Bekendtgørelse om anvendelse af domstolenes skifteportal
+ 2026
+ 2026-11-11
+ 2026-11-13
+ 2026-11-14
+ Valid
+ 993
+ Lovtidende A
+ 2026-11-13
+ A20210180729
+ 2021-09-03
+ Bekendtgørelse af lov om skifte af dødsboer
+ A20210180829
+ 2021-09-03
+ Bekendtgørelse af lov om ægtefælleskifte m.v.
+ A20240116229
+ 2024-11-09
+ Bekendtgørelse af konkursloven
+ A20250032129
+ 2025-03-20
+ Bekendtgørelse af lov om erhvervsdrivende fonde
+ A20250033129
+ 2025-03-20
+ Bekendtgørelse af lov om aktie- og anpartsselskaber (selskabsloven)
+ A20260063929
+ 2026-07-02
+ Bekendtgørelse af lov om visse erhvervsdrivende virksomheder (erhvervsvirksomhedsloven)
+ Nej
+ Jacob Nielsen
+ Laila Lindemark
+ Domstolsstyrelsen
+ Justitsmin.,\nDomstolsstyrelsen, j.nr. 26/20313
+ Justitsministeriet
+ Domstolsstyrelsen
+ Bekendtgørelse om anvendelse af domstolenes skifteportal
+ I medfør af § 3 a, stk. 8-10 i lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, som ændret ved lov nr. 697 af 24. maj 2022, lov nr. 1464 af 10. december 2024 og lov nr. 1765 af 29. december 2025, § 8 d, stk. 10-12, i lov om aktie- og anpartsselskaber, jf. lovbekendtgørelse nr. 331 af 20. marts 2025, som ændret ved lov nr. 1765 af 29. december 2025, § 10 a i lov om erhvervsdrivende fonde, jf. lovbekendtgørelse nr. 321 af 20. marts 2025, som ændret ved lov nr. 1765 af 29. december 2025, § 5 d i lov om visse erhvervsdrivende virksomheder, jf. lovbekendtgørelse nr. 639 af 2. juli 2026, § 6 a, stk. 8-10 i konkursloven, jf. lovbekendtgørelse nr. 1162 af 9. november 2024, som ændret ved lov nr. 1765 af 29. december 2025, og § 8 a, stk. 8-10 i lov om ægtefælleskifte m.v., jf. lovbekendtgørelse nr. 1808 af 3. september 2021, som ændret ved lov nr. 1765 af 29. december 2025, fastsættes:
+ Domstolenes skifteportal
+ § 1.
+ Domstolenes skifteportal er en digital selvbetjeningsløsning, som skal anvendes af alle aktører til behandling af sager om
+ 1)
+ skifte af dødsboer og skifte af en længstlevende ægtefælles del af fællesboet, herunder skifte af uskiftet bo, mens den længstlevende ægtefælle er i live,
+ 2)
+ tvangsopløsning af kapitalselskaber, erhvervsdrivende fonde og virksomheder med begrænset ansvar, reassumption, udpegelse af vurderingsmænd og udnævnelse af granskningsmænd,
+ 3)
+ forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og
+ 4)
+ ægtefælleskifte m.v., jf. ægtefælleskiftelovens § 1.
+ Stk. 2.
+ Enhver skriftlig meddelelse til skifteretten om sager nævnt i stk. 1, skal ske ved anvendelse af skifteportalen, medmindre skifteretten beslutter andet, jf. dødsboskiftelovens § 3 a, stk. 3-6, selskabslovens § 8 d, stk. 3-6, erhvervsvirksomhedslovens § 5 d, lov om erhvervsdrivende fonde § 10 a, konkurslovens § 6 a, stk. 3-6, ægtefælleskiftelovens § 8 a, stk. 3-6.
+ Stk. 3.
+ Indgives en meddelelse eller et dokument til skifteretten ikke ved anvendelse af skifteportalen, anses meddelelsen eller dokumentet ikke for behørigt indgivet, medmindre skifteretten beslutter andet.
+ Stk. 4.
+ For sager som nævnt i § 1, nr. 1, gælder, at fordringer eller krav mod afdøde, der gøres gældende over for boet, jf. dødsboskiftelovens § 10 a, stk. 1, 1. pkt., skal anmeldes på skifteportalen.
+ Det gælder også selvom fordringen eller kravet fremgår af en proformaopgørelse, der indgives på skifteportalen.
+ § 2.
+ Domstolenes skifteportal tilgås på et websted, som Domstolsstyrelsen bestemmer.
+ Adgang til skifteportalen sker ved log-in med MitID eller tilsvarende elektronisk identifikationsordning eller via et API (Application Programming Interface), jf. stk. 2.
+ Stk. 2.
+ Domstolsstyrelsen kan tildele adgang til domstolenes skifteportal via API (Application Programming Interface) til en juridisk person, der ansøger om adgang.
+ Ansøgeren skal opfylde de vilkår, der er fastsat af Domstolsstyrelsen.
+ Stk. 3.
+ Domstolsstyrelsen kan tilbagekalde API-adgangen, hvis ansøgeren ikke opfylder de vilkår, der er fastsat af Domstolsstyrelsen, jf. stk. 2.
+ Teknisk nedbrud eller driftsforstyrrelse
+ § 3.
+ Når der er teknisk nedbrud eller driftsforstyrrelser på domstolenes skifteportal, kan brugeren på anden vis sende en meddelelse eller et dokument til skifteretten, hvis
+ 1)
+ brugeren har frist samme dag for at foretage den pågældende handling,
+ 2)
+ klokken er mellem 15.00 og 23.59 på fristdagen, og
+ 3)
+ det fremgår under driftsinfo på domstolenes hjemmeside, at der er identificeret et teknisk nedbrud eller driftsforstyrrelser, der endnu ikke er løst.
+ Stk. 2.
+ Brugerens fremsendelse af meddelelsen eller dokumentet skal ske via sikker mail eller Digital Post.
+ Fremsendelsen skal ske til den skifteret, der behandler sagen.
+ Ved kære skal fremsendelse ske til den skifteret, hvis afgørelse kæres.
+ Stk. 3.
+ Skifteretten registrerer efterfølgende i relevant omfang meddelelsen eller dokumentet på domstolenes skifteportal.
+ Behandling af personoplysninger
+ § 4.
+ En person, som skifteretten udnævner som likvidator, udpeger som bobestyrer, bobehandler eller kurator, beskikker som rekonstruktør eller tillidsmand eller antager som medhjælper,
+ skal på domstolenes skifteportal have en profil med oplysninger om vedkommende og skal oplyse sit personnummer til skifteretten med henblik på entydig identifikation.
+ Profilerne indgår i et register.
+ § 5.
+ I dødsboskiftesager udstiller skifteretten oplysninger om afdødes navn, adresse på tidspunktet for dødsfaldet samt fødsels- og dødsdato til en bruger, der foretager log-in og fremsøger boet efter en afdød på domstolenes skifteportal.
+ Hvis afdøde har registreret navne- og adressebeskyttelse i Det Centrale Personregister, udstilles adressen ikke, så længe beskyttelsen er gældende i Det Centrale Personregister.
+ Stk. 2.
+ Efter at skifteretten har udleveret et bo efter en afdød, udstiller skifteretten oplysninger om navn, adresse, e-mailadresse og telefonnummer på boets kontaktperson eller bobestyrer til en bruger, der foretager log-in og fremsøger boet på domstolenes skifteportal, jf. dog stk. 3.
+ Stk. 3.
+ Har skifteretten udlagt et bo som boudlæg, udstiller skifteretten oplysninger om navn, adresse, e-mailadresse og telefonnummer på boets kontaktperson på domstolenes skifteportal til en bruger, der har givet oplysning om besiddelse af afdødes effekter, anmeldt tilgodehavender, der tilfalder boet, anmeldt en fordring eller et krav med pant eller anden sikkerhed eller anmeldt et krav vedrørende begravelsesudgifter.
+ § 6.
+ I sager om forebyggende rekonstruktion, rekonstruktion, konkurs og gældssanering udstiller skifteretten skyldners navn til en bruger, der foretager log-in på domstolenes skifteportal og fremsøger sagen.
+ Stk. 2.
+ I sager om tvangsopløsning, forebyggende rekonstruktion, rekonstruktion, konkurs og gældssanering udstiller skifteretten på domstolenes skifteportal oplysninger om likvidator, rekonstruktør, kurator eller medhjælper, når en bruger foretager log-in og fremsøger sagen.
+ Ikrafttrædelse
+ § 7.
+ Bekendtgørelsen træder i kraft den 18. november 2026.
+ Stk. 2.
+ Følgende bekendtgørelser ophæves:
+ 1)
+ Bekendtgørelse nr. 1708 af 11. december 2023 om anvendelse af domstolenes skifteportal i sager om dødsboskifte.
+ 2)
+ Bekendtgørelse nr. 256 af 13. marts 2024 om anvendelse af domstolenes skifteportal i sager om tvangsopløsning af kapitalselskaber, erhvervsdrivende fonde og virksomheder med begrænset ansvar.

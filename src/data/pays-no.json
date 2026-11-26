@@ -1,5 +1,5 @@
 {
- "_lisezmoi": "Norge : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source et a été lue à « retrieved_at ». G change le 1er mai.",
+ "_lisezmoi": "Norge : règles et montants (RECETTE §4, §17.4). Chaque valeur porte sa source et a été lue à « retrieved_at ». G change le 1er mai (G 2027 non publié au 2026-11-26) ; gebyr brreg fixé par année civile (2027 non publié au 2026-11-26). Copies des sources : reports/sources-brut/no/.",
  "retrieved_at": "2026-11-26",
  "G": [
   {
@@ -91,9 +91,54 @@
     "en": "Brønnøysund Register Centre – registration fees (marital agreement)"
    },
    "statut": "lu"
+  },
+  "skatteloven550": {
+   "url": "https://lovdata.no/lov/1999-03-26-14/%C2%A75-50",
+   "label": {
+    "nb": "Skatteloven § 5-50: arv og gave regnes ikke som inntekt (lovdata.no)",
+    "en": "Norwegian Taxation Act s. 5-50: inheritance and gifts are not income (lovdata.no)"
+   },
+   "statut": "lu"
+  },
+  "domstolSkifte": {
+   "url": "https://www.domstol.no/no/dodsfall-arv-og-skifte/forskjellige-former-for-skifte/",
+   "label": {
+    "nb": "Domstolene – forskjellige former for skifte, uskifte (domstol.no)",
+    "en": "Courts of Norway – ways of settling an estate, undivided estate (domstol.no)"
+   },
+   "statut": "lu"
+  },
+  "domstolTestament": {
+   "url": "https://www.domstol.no/no/testament/hvordan-oppretter-du-et-testament/",
+   "label": {
+    "nb": "Domstolene – hvordan oppretter du et testament? (domstol.no)",
+    "en": "Courts of Norway – how to make a will (domstol.no)"
+   },
+   "statut": "lu"
+  },
+  "domstolOppbevaring": {
+   "url": "https://www.domstol.no/no/testament/onsker-du-a-oppbevare-testamentet-ditt-i-tingretten/",
+   "label": {
+    "nb": "Domstolene – oppbevaring av testament i tingretten (domstol.no)",
+    "en": "Courts of Norway – depositing a will with the district court (domstol.no)"
+   },
+   "statut": "lu"
+  },
+  "vergemal": {
+   "url": "https://www.vergemal.no/alternativer-til-vergemal/fremtidsfullmakt/fremtidsfullmakt",
+   "label": {
+    "nb": "Sivilrettsforvaltningen – fremtidsfullmakt (vergemal.no)",
+    "en": "Norwegian Civil Affairs Authority – lasting powers of attorney (vergemal.no)"
+   },
+   "statut": "lu"
   }
  },
  "ektepakt": {
-  "tinglysingGebyr": 1417
+  "tinglysingGebyr": [
+   {
+    "from": "2026-01-01",
+    "v": 1417
+   }
+  ]
  }
 }

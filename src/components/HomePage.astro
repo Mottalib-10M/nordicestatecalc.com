@@ -40,7 +40,7 @@ const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[
   {/* Les pages du pays (ou des quatre pays en anglais) : un article par rubrique, titre et liens ; ancres par pays. */}
   <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" data-chrome>
     {cats.map((c) => (
-      <article id={c.id} class="scroll-mt-24 rounded-lg border-t-4 border-[#FECC02] bg-navy-50 p-4">
+      <article id={c.id} class="scroll-mt-24 rounded-lg border-t-4 border-[#BA0C2F] bg-navy-50 p-4">
         <h2 class="text-base font-semibold text-navy-900">{c.label}</h2>
         {c.sub && <p class="mt-1 text-sm text-navy-700">{c.sub}</p>}
         <ul class="mt-2 space-y-1 text-sm">{c.links.map((k) => <li><a href={k.href} class="text-accent-700 underline">{k.label}</a></li>)}</ul>

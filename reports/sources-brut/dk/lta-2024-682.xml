@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id244ce9b0-2a3f-4cd5-8997-e92d832eaa58" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/LOVC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idaeb6661d-b568-4f68-a336-4708b1a6779e">
+    <DocumentType>LOV Æ#LOKDOK02</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20240068230</AccessionNumber>
+    <DocumentId>AN016342</DocumentId>
+    <UniqueDocumentId>243536</UniqueDocumentId>
+    <DocumentTitle>Lov om ændring af boafgiftsloven (Bo- og gaveafgiftsfritagelse)</DocumentTitle>
+    <Year>2024</Year>
+    <DiesSigni>2024-06-11</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2024-06-11</StartDate>
+    <EndDate REFid="submit_1">2026-06-24</EndDate>
+    <Status>Valid</Status>
+    <Number>682</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2024-06-11</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">FREDERIK R.</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Jeppe Bruus</Signature>
+    <PlaceOfSignature>Givet på Christiansborg Slot</PlaceOfSignature>
+    <JournalNumber>Skattemin., j.nr. 2024-1292</JournalNumber>
+    <Ministry>Skatte- og Vækstministeriet</Ministry>
+    <AdministrativeAuthority>Skatteforvaltningen</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="idaba15135-466c-4768-b6d6-e0895ea4136b">
+    <Titel id="id596c1071-8d79-4b39-9ad1-5ce90d1efe4c">
+      <Linea>
+        <Char>Lov om ændring af boafgiftsloven</Char>
+      </Linea>
+    </Titel>
+    <UnderTitel id="id0016f844-0b4a-423a-b5df-ba72062fff50">
+      <Linea>
+        <Char>(Bo- og gaveafgiftsfritagelse)</Char>
+      </Linea>
+    </UnderTitel>
+  </TitelGruppe>
+  <DokumentIndhold id="id6f6e6599-8780-40f0-93b4-33c35c013293">
+    <Hymne id="id0be71db2-b15a-4c8f-b9c6-0122331dacd1">
+      <Exitus>
+        <Linea>
+          <Char>VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt:</Char>
+        </Linea>
+      </Exitus>
+      <Exitus>
+        <Linea>
+          <Char>Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov:</Char>
+        </Linea>
+      </Exitus>
+    </Hymne>
+    <AendringCentreretParagraf id="id8824444e-3fbb-4882-9e44-09ee9f05cc13" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I boafgiftsloven, jf. lovbekendtgørelse nr. 11 af 6. januar 2023, som ændret ved § 7 i lov nr. 1795 af 28. december 2023, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id0172c53b-9302-47b8-8b38-409f0bfc74cf">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="idc4208be6-db7d-4aaa-80fd-f55e70b1c8a6">
+          <AendringDefinition id="id7bf78dcc-e61b-4e4a-95b2-f2880ad8f7c7">
+            <Exitus>
+              <Linea>
+                <Char>Efter § 3 indsættes:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idbb639359-7a77-4036-97f0-8c3608dc241c">
+            <AendringNyTekst>
+              <Paragraf id="ida3ec2cc0-dfb0-4200-8f2a-46185a680687" localId="3a">
+                <Explicatus>§ 3 a.</Explicatus>
+                <Stk id="id4943bc8a-f4a9-49d4-9398-081c4521492f">
+                  <Exitus>
+                    <Linea>
+                      <Char>Arv, der fra en regent tilfalder den, til hvem tronen overgår, dennes ægtefælle, den nye tronfølger eller dennes ægtefælle, er undtaget fra boafgiftspligten.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>1. pkt. finder tilsvarende anvendelse for arv, der fra en tidligere regent tilfalder regenten, dennes ægtefælle, tronfølgeren eller dennes ægtefælle.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>1. pkt. finder tilsvarende anvendelse for arv, der fra en ægtefælle til regenten tilfalder tronfølgeren eller dennes ægtefælle, og arv, der fra en ægtefælle til en tidligere regent tilfalder regenten, dennes ægtefælle, tronfølgeren eller dennes ægtefælle.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>3. pkt. omfatter også arv fra en ægtefælle til en afdød regent eller afdød tidligere regent.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+              <Stk id="id8c17bb53-38ba-4152-bc42-4f6d5bad18fd">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Stk. 1 finder tilsvarende anvendelse, når retten til kapital overgår ved succession mellem personerne som nævnt i stk. 1.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id50cd7447-fbfd-4643-ab9b-8fa97b8b08c8">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id47ee5500-c63e-47cd-8d36-79ddd2e82257">
+          <AendringDefinition id="idfaa7f46e-e281-44e5-8180-01c54d559fa5">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 22 </Char>
+                <Char>indsættes som </Char>
+                <Char formaChar="Italic">stk. 6:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idc05172d1-d1a2-43a4-9a4b-c4a3a0f7cc0a">
+            <AendringNyTekst>
+              <Stk id="id0de5219b-e547-4522-b824-00d9b6d4a934">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Italic">Stk. 6.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Gaver fra en regent eller dennes ægtefælle til tronfølgeren eller dennes ægtefælle er undtaget fra gaveafgiftspligten.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>1. pkt. finder tilsvarende anvendelse for gaver fra en tidligere regent eller dennes ægtefælle til regenten, dennes ægtefælle, tronfølgeren eller dennes ægtefælle.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="id10cfe8a9-8f9d-46a1-b7c2-edb841f65398" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Stk id="id47a00f0b-2552-495c-8a2d-18748f44ab21">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven træder i kraft dagen efter bekendtgørelsen i Lovtidende.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id0d2952f0-23ce-4b72-905f-43e59b8c8d9d">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven har virkning for boer og anmeldelser vedrørende personer, som afgår ved døden den 1. januar 2024 eller senere, for successioner, som indtræder den 1. januar 2024 eller senere, for anmeldelser om udbetaling af arv fra uskiftet bo, der finder sted den 1. januar 2024 eller senere, for skifte af uskiftede boer, hvor begæring om skifte indgives den 1. januar 2024 eller senere, og for gaver, som modtages den 1. januar 2024 eller senere.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idb87f6181-5262-4201-9141-b60f10a0a3eb">
+    <UnderskriftStedDato />
+    <Segl>
+      <Linea>
+        <Char>Under Vor Kongelige Hånd og Segl</Char>
+      </Linea>
+    </Segl>
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

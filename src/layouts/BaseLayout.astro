@@ -33,6 +33,10 @@ const cats = navCategories(lang) as Array<{ label: string; sub?: string; links: 
 // Site multi-pays (nordicestatecalc.com) : une page n'existe que dans la langue de son pays + l'anglais ; le sélecteur
 // ne propose que les langues où la page existe (sinon href « undefined »).
 const otherLocales = LOCALES.filter((l) => l !== lang && (!alts || alts[l]));
+// Nom entier de chaque langue (un code « NB » ne dit rien à un lecteur) ; au-delà de deux langues, l'en-tête mobile
+// (390 px) déborderait : elles vont en tête du menu ☰, en toutes lettres.
+const NOM_LANGUE: Record<string, string> = { sv: 'Svenska', nb: 'Norsk', da: 'Dansk', fi: 'Suomi', en: 'English' };
+const languesDansMenu = otherLocales.length > 2;
 // Un emplacement passé sous condition ({cond && <p slot=…>}) compte comme présent pour
 // Astro.slots.has : on regarde ce qu'il rend, sinon une rangée vide de 13 px s'ajoute (/en/).
 const crumbAside = Astro.slots.has('crumb-aside') ? (await Astro.slots.render('crumb-aside')).trim() : '';
@@ -121,11 +125,11 @@ const crumbAside = Astro.slots.has('crumb-aside') ? (await Astro.slots.render('c
   <body class="min-h-screen bg-white text-navy-900 antialiased" data-clarity-mask="true">
     <a href="#main-content" class="skip-link">{ui.skipToContent}</a>
     <header>
-    <nav class="fixed top-0 z-50 w-full border-b-4 border-[#E8C547] bg-[#14444A]" aria-label={ui.mainNav}>
+    <nav class="fixed top-0 z-50 w-full border-b-4 border-[#00205B] bg-[#BA0C2F]" aria-label={ui.mainNav}>
       <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-3 px-4">
         <a href={homeHref} class="shrink-0 whitespace-nowrap flex items-center gap-2 font-bold text-white">
           <img src="/logo.svg" class="h-8 w-8 rounded-md" width="32" height="32" alt="" />
-          <span>{marque.avant}{marque.accent && <span class="text-[#E8C547]">{marque.accent}</span>}{marque.apres}</span>
+          <span>{marque.avant}{marque.accent && <span class="text-white">{marque.accent}</span>}{marque.apres}</span>
         </a>
         {/* 2026-11-26 : couleur des liens du menu posée UNE fois ici (data-nav-liens), héritée par les rubriques et
              les liens directs : un en-tête de couleur (charte §10.5) change cette classe seule (avant : text-navy-600 en dur
@@ -145,10 +149,10 @@ const crumbAside = Astro.slots.has('crumb-aside') ? (await Astro.slots.render('c
           {direct.map((l) => <a href={l.href} class="whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium hover:bg-white/15">{l.label}</a>)}
           {choix && <label class="ml-2"><span class="sr-only">{choix.label}</span><select data-choix-nav class="max-w-[12rem] cursor-pointer rounded-full border border-navy-300 bg-white py-1.5 pl-3 pr-7 text-sm font-medium text-navy-800 hover:border-accent-500">
             <option value="">{choix.choisir}</option>{choix.options.map((o) => <option value={o.href} selected={o.href === pathname}>{o.label}</option>)}</select></label>}
-          {otherLocales.map((l) => <a href={alts ? alts[l] : route('home', l)} hreflang={l} class="whitespace-nowrap ml-1 rounded-lg border border-white/60 px-2 py-1.5 text-xs font-semibold uppercase text-white hover:bg-white/15">{l}</a>)}
+          {otherLocales.map((l) => <a href={alts ? alts[l] : route('home', l)} hreflang={l} lang={l} title={NOM_LANGUE[l]} class="whitespace-nowrap ml-1 rounded-lg border border-white/60 px-2 py-1.5 text-xs font-semibold uppercase text-white hover:bg-white/15">{l}</a>)}
         </div>
         <div class="flex items-center gap-2 lg:hidden">
-          {otherLocales.map((l) => <a href={alts ? alts[l] : route('home', l)} hreflang={l} class="rounded-lg border border-white/60 px-2 py-1 text-xs font-semibold uppercase text-white">{l}</a>)}
+          {!languesDansMenu && otherLocales.map((l) => <a href={alts ? alts[l] : route('home', l)} hreflang={l} lang={l} class="rounded-lg border border-white/60 px-2 py-1 text-xs font-semibold text-white">{NOM_LANGUE[l]}</a>)}
           <button id="mobile-menu-toggle" class="p-2 text-white" aria-label={ui.menuOpen} aria-expanded="false" aria-controls="mobile-menu">
             <svg class="menu-icone-ouvrir h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" /></svg>
             <svg class="menu-icone-fermer hidden h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 6l12 12M18 6L6 18" /></svg>
@@ -161,6 +165,7 @@ const crumbAside = Astro.slots.has('crumb-aside') ? (await Astro.slots.render('c
            ne défile quand on les ouvre). */}
       <div id="mobile-menu" class="hidden h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-navy-200 bg-white px-4 pb-4 lg:hidden">
         <div class="border-b border-navy-100 py-2"><a href={homeHref} class="block py-2 text-sm font-semibold leading-snug text-navy-900">{ui.breadcrumbHome}</a></div>
+        {languesDansMenu && <div class="flex flex-wrap gap-2 border-b border-navy-100 py-3">{otherLocales.map((l) => <a href={alts ? alts[l] : route('home', l)} hreflang={l} lang={l} class="rounded-lg border border-navy-300 px-3 py-2 text-sm font-medium text-navy-900">{NOM_LANGUE[l]}</a>)}</div>}
         {choix && <div class="border-b border-navy-100 py-3"><label class="block text-sm font-semibold text-navy-900">{choix.label}
           <select data-choix-nav class="mt-2 block h-12 w-full cursor-pointer rounded-lg border border-accent-500 bg-white px-3 text-base font-normal text-navy-900">
             <option value="">{choix.choisir}</option>{choix.options.map((o) => <option value={o.href} selected={o.href === pathname}>{o.label}</option>)}</select></label></div>}

@@ -9,8 +9,9 @@ describe('mini-outils', () => {
     for (const l of [...(PAYS[pays] ? [PAYS[pays].lang] : []), 'en']) it(`${nom} ${l}`, () => {
       const s = f(l);
       const base = Object.fromEntries(s.inputs.map((i) => [i.id, i.def]));
-      const premier = s.inputs[0];
-      const variantes = premier.choisir ? (premier.options ?? []).map((o) => ({ ...base, [premier.id]: Number(o.value) })) : [base];
+      // Tous les champs `choisir` (partis vides) reçoivent tour à tour chacune de leurs options : produit cartésien.
+      let variantes: Array<Record<string, number>> = [base];
+      for (const i of s.inputs.filter((x) => x.choisir)) variantes = variantes.flatMap((v) => (i.options ?? []).map((o) => ({ ...v, [i.id]: Number(o.value) })));
       for (const v of variantes) {
         const out = s.run(v, {});
         expect(JSON.stringify(out)).not.toMatch(/NaN|undefined|Infinity/);

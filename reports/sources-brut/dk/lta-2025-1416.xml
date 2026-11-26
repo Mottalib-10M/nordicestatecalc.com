@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id1bae5e4e-b93c-432b-9406-adcfdfc2a56f" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id3683d00c-d43b-4c5f-8122-89be21f1fc1f">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20250141605</AccessionNumber>
+    <DocumentId>AA015035</DocumentId>
+    <UniqueDocumentId>253817</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af beløb i henhold til arveloven</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-11-24</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-12-01</StartDate>
+    <EndDate REFid="submit_1">2025-12-02</EndDate>
+    <Status>Valid</Status>
+    <Number>1416</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-12-01</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20210134729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2021-06-15</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af arveloven</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Troels Sten Nielsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2025-10470</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id417cbcc6-f6e5-47cc-94e2-54d9b98eb3ca">
+    <Titel id="ide0c866ce-4401-4838-806f-023a013587d3">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af beløb i henhold til arveloven</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idf90187b8-f6bd-483c-a22d-fa1342e0929b">
+    <Indledning id="id2e42a348-cdbf-41c3-89d5-582757ef01a1">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 97, stk. 2, i arveloven, jf. lovbekendtgørelse nr. 1347 af 15. juni 2021, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id8cfef26f-4d5e-4d78-9f66-0f92e9e02c7a" localId="1">
+      <Kapitel id="id4e934bf7-3821-49b8-95a9-7ea23eda0514" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id042e2488-670e-444c-98d3-443bd834a244" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id6aac9ea7-b117-4db7-b6a8-c29f34024131">
+              <Exitus>
+                <Linea>
+                  <Char>Efter arvelovens § 97, stk. 1, reguleres beløbsgrænserne i lovens § 5, stk. 2, og § 11, stk. 2, årligt pr. 1. januar med 2,0 pct. tillagt eller fratrukket tilpasningskvotienten (tilpasningsprocenten) for det pågældende finansår, jf. lov om satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af den gældende beløbsgrænse før afrunding på reguleringstidspunktet.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det regulerede beløb afrundes opad til det nærmeste hele kronebeløb, der kan deles med 10.000.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id815bc328-b5b4-4798-b49b-97a28877d653">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2026 udgør 2,8, jf. § 2 i bekendtgørelse nr. 1056 af 25. august 2025 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id349b6e27-e2fc-4e58-a63e-f07071a8a196" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id844717b9-efd9-411b-8a9f-d5ef638f5912">
+              <Exitus>
+                <Linea>
+                  <Char>Med virkning for perioden 1. januar 2026 – 31. december 2026 udgør det beløb, der er nævnt i arvelovens § 5, stk. 2, 1.580.000 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id34b1dc4b-7c31-45b4-afea-7779a4153c81" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idd96ea369-6161-4ac7-98e6-82ae343194d6">
+              <Exitus>
+                <Linea>
+                  <Char>Med virkning for perioden 1. januar 2026 – 31. december 2026 udgør det beløb, der er nævnt i arvelovens § 11, stk. 2, 950.000 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id0f1d6b3d-dc54-45e9-8889-2bf63d0ef49d" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id6f5054b8-33b9-4ea9-924b-31162133a5f2">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idcae60646-4cbb-4f53-a9ce-6f9b6ee9a9d3">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

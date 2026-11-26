@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idc413f9bf-19fb-4b95-b484-17db242a921d" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="ida2b93b4f-e534-4b24-94e8-6c27840560a7">
+    <DocumentType>BEK Æ#LOKDOK05</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20260099505</AccessionNumber>
+    <DocumentId>AA015552</DocumentId>
+    <UniqueDocumentId>258875</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om ændring af bekendtgørelse om formueoversigten i uskiftet bo</DocumentTitle>
+    <Year>2026</Year>
+    <DiesSigni>2026-09-17</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2026-11-13</StartDate>
+    <EndDate REFid="submit_1">2026-11-14</EndDate>
+    <Status>Valid</Status>
+    <Number>995</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2026-11-13</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Troels Sten Nielsen </Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2026-04866</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id4ed3ceef-5120-4560-ae1a-c957bf1cfba9">
+    <Titel id="id6f0f10b3-463e-4d3a-9605-3c1a4c49ccac">
+      <Linea>
+        <Char>Bekendtgørelse om ændring af bekendtgørelse om formueoversigten i uskiftet bo</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="ide93dacf4-d34a-4d79-b720-a8c3456fb08e">
+    <AendringCentreretParagraf id="id4cb1ec66-d6fd-442b-bd00-27d296423012" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I bekendtgørelse nr. 1554 af 18. december 2007 om formueoversigten i uskiftet bo, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id597b65fe-1701-4ad5-a41f-b4bbab2d5531">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id0824c931-3ef8-45e5-b336-b9672652e498">
+          <AendringDefinition id="id509c57fe-3941-4cf8-b497-0d0e3033557c">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">Indledningen </Char>
+                <Char>affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id11a31fac-21d9-45ba-acc4-6d2f492befb0">
+            <AendringNyTekst>
+              <Indledning id="idbc4c2100-4d8f-47eb-882e-4825458a0403">
+                <Exitus>
+                  <Linea>
+                    <Char>I medfør af § 22, stk. 6, i arveloven, jf. lovbekendtgørelse nr. 1347 af 15. juni 2021, fastsættes:</Char>
+                  </Linea>
+                </Exitus>
+              </Indledning>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ideb163906-9954-4aaf-ac96-d8a7b639eb24">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id3f481077-4554-4f42-808d-7880335c0881">
+          <AendringDefinition id="idc3312c40-94bc-4c36-b7f8-d5f75dc57a76">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 3 </Char>
+                <Char>affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4031a84d-23f8-469f-b256-a26fb9dde110">
+            <AendringNyTekst>
+              <Paragraf id="id5e511aa2-bd65-4e88-bae4-c08c0f6c9628" localId="3">
+                <Explicatus>§ 3.</Explicatus>
+                <Stk id="idadb801ae-aae7-4589-ae42-a09baa81d1d8">
+                  <Exitus>
+                    <Linea>
+                      <Char>Skifteretten videresender formueoversigten til told- og skatteforvaltningen.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="idd41abb2e-33c3-4a7d-b2a3-d17c041aed1c" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Stk id="id36b19723-0256-43f6-a1b1-a1c5d973a111">
+        <Exitus>
+          <Linea>
+            <Char>Bekendtgørelsen træder i kraft den 18. november 2026.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id0c4d2de4-9ae6-49d2-98b1-f72860319814">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id03c8b044-4e5b-4894-b405-e1a679314fc2" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/LOVC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id872ffc9a-d925-4ca8-b768-35e0131452ff">
+    <DocumentType>LOV Æ#LOKDOK02</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20220090330</AccessionNumber>
+    <DocumentId>AN015578</DocumentId>
+    <UniqueDocumentId>231639</UniqueDocumentId>
+    <DocumentTitle>Lov om ændring af ejendomsvurderingsloven, boafgiftsloven og dødsboskatteloven (Justeringer af tilbagebetalingsordningen m.v.)</DocumentTitle>
+    <Year>2022</Year>
+    <DiesSigni>2022-06-21</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2022-06-21</StartDate>
+    <EndDate REFid="submit_1">2026-06-23</EndDate>
+    <Status>Valid</Status>
+    <Number>903</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2022-06-21</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">MARGRETHE R.</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Jeppe Bruus</Signature>
+    <PlaceOfSignature>Givet på Christiansborg Slot</PlaceOfSignature>
+    <JournalNumber>Skattemin., j.nr. 2021-8695</JournalNumber>
+    <Ministry>Skatte- og Vækstministeriet</Ministry>
+    <AdministrativeAuthority>Skatteforvaltningen</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="id4fa8798e-ce24-45fd-95be-9961de4c1bc7">
+    <Titel id="ida429c8f9-0670-4801-925b-db61cae19ebe">
+      <Linea>
+        <Char>Lov om ændring af ejendomsvurderingsloven, boafgiftsloven og dødsboskatteloven</Char>
+      </Linea>
+    </Titel>
+    <UnderTitel id="idb98be5dd-831a-4c3c-b4b2-1bd0376b36eb">
+      <Linea>
+        <Char>(Justeringer af tilbagebetalingsordningen m.v.)</Char>
+      </Linea>
+    </UnderTitel>
+  </TitelGruppe>
+  <DokumentIndhold id="ida91d8edb-c6d4-4ed8-aa6e-9f13485e3823">
+    <Hymne id="idb1da139b-6899-4633-8f05-44a5904f9775">
+      <Exitus>
+        <Linea>
+          <Char>VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt:</Char>
+        </Linea>
+      </Exitus>
+      <Exitus>
+        <Linea>
+          <Char>Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov:</Char>
+        </Linea>
+      </Exitus>
+    </Hymne>
+    <AendringCentreretParagraf id="idc31a081a-c057-45a6-a750-29cd4dd4f7e4" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I ejendomsvurderingsloven, jf. lovbekendtgørelse nr. 1449 af 1. oktober 2020, som ændret ved § 1 i lov nr. 2227 af 29. december 2020, § 1 i lov nr. 291 af 27. februar 2021, § 2 i lov nr. 2614 af 28. december 2021 og § 7 i lov nr. 344 af 22. marts 2022, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="idd6710461-1df5-4832-be8e-511c90075aad">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="idd75a4619-6ab3-443c-b337-e92d37441d1e">
+          <AendringDefinition id="id6a8b8c37-f87a-4ef9-a39e-6ec039581b7b">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 74</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 3:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id388630f4-6943-4f20-857b-1669c27bba96">
+            <AendringNyTekst>
+              <Stk id="id6cf6cf9b-5adf-4fff-9476-ac68886ea832">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Bortset fra til afsluttede dødsboer, der genoptages som følge af stk. 1, 1. pkt., udbetales der ikke kompensation til juridiske personer, der ikke længere eksisterer.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id8c23eab3-d6da-4c9d-8ce9-7d46e4a5346b">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="idb7833b38-5012-48db-9f8b-65fe945474e6">
+          <AendringDefinition id="id8a4de410-2612-4ae3-89a4-fbfef189835c">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 76</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 3</Char>
+                <Char> og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">4:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4f0016e7-20e4-471b-9652-a413803fe9f1">
+            <AendringNyTekst>
+              <Stk id="id624c3166-f46c-476d-9959-06a9ac3188bb">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Beløb under 1.500 kr. til et dødsbo pr. ejendom udbetales ikke til et afsluttet dødsbo.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Er flere ejendomme vurderet samlet, gælder beløbsgrænsen efter 1. pkt. for udbetalingen til den samlede ejendom.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="idf6dace0c-3ca4-492b-bf96-8401261bf286">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Der svares ikke afgift efter §§ 27 eller 28 i lov om retsafgifter i forbindelse med genoptagelse af et afsluttet dødsbo, hvor bobehandling udelukkende sker med henblik på udbetaling af kompensation efter § 74, stk. 1, 1. pkt.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id39fcf724-be7a-43af-a04e-eb0481660762">
+        <Explicatus>3.</Explicatus>
+        <Aendring id="id9d8c5082-3dcc-4705-acdf-6bf7e78e4d3f">
+          <AendringDefinition id="id372f02e0-f3e8-4251-91ac-349741930935">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 89</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 11:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id8f7843cb-74e5-43ff-af88-ca3218bce832">
+            <AendringNyTekst>
+              <Stk id="id492d3425-5c24-4758-837e-19697636185f">
+                <Explicatus>Stk. 11.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Afsluttede dødsboer kan ikke genoptages alene med henblik på at klage over vurderinger og omvurderinger for perioden fra 2013 til og med 2019, jf. stk. 1 og 2, eller vurderingen pr. 1. januar 2020, jf. § 5.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idf6825bf4-4642-40e8-9f03-9dc6644c1da1" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I boafgiftsloven, jf. lovbekendtgørelse nr. 47 af 12. januar 2015, som ændret bl.a. ved § 2 i lov nr. 1836 af 8. december 2020 og senest ved § 4 i lov nr. 1179 af 8. juni 2021, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id13318eb8-762b-4023-b49b-638d34d8b270">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="ided43c469-ef0e-4f70-a376-e5485045eceb">
+          <AendringDefinition id="ideeb3b60a-75e1-468f-9e4c-1cc2da1551c2">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 3, stk. 1, litra g,</Char>
+                <Char> ændres »ligningslovens §§ 8 A eller 12, og« til: »ligningslovens §§ 8 A eller 12,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idee244ada-555a-4c32-bfb1-9224d750d945">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id62cc31cf-3fff-4410-942a-8ecae269215d">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="ide75689d7-d498-4257-9e0e-526ce6b51b41">
+          <AendringDefinition id="id8f649fd8-a87c-461a-83d1-436c5ea562f6">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 3, stk. 1, litra h,</Char>
+                <Char> ændres »aktieavancebeskatningslovens §§ 35 C-35 F.« til: »aktieavancebeskatningslovens §§ 35 C-35 F, og«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id1c775c7a-46cb-4641-b5f6-ae16ea93fc01">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ide647af09-fbb2-4ca9-85c6-49b5b6ae1a3d">
+        <Explicatus>3.</Explicatus>
+        <Aendring id="id27ed85bb-7641-4ee5-9bec-8e72fe84cbf3">
+          <AendringDefinition id="id176e07fe-59c7-4809-9402-a25bfc45baef">
+            <Exitus>
+              <Linea>
+                <Char>I</Char>
+                <Char formaChar="Bold"></Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 3, stk. 1,</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">litra i:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ide264d1ef-c8a1-46ac-8adc-3d48ca19e2fd">
+            <AendringNyTekst>
+              <Indentatio id="idf4af7c32-397e-412c-8038-56162915d631" formaInd="Litra">
+                <Explicatus>i)</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>arv som følge af udbetaling af kompensation efter ejendomsvurderingslovens §§ 74-76.</Char>
+                  </Linea>
+                </Exitus>
+              </Indentatio>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idfcfebb90-a34d-4288-83dc-1b2415a073ea" localId="3">
+      <Explicatus>§ 3</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I dødsboskatteloven, jf. lovbekendtgørelse nr. 426 af 28. marts 2019, som ændret senest ved § 4 i lov nr. 2614 af 28. december 2021, foretages følgende ændring:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="ida79bdc79-438a-4d65-9b6f-4f69dde9f464">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="idbfb822f4-3cdb-4465-a41c-a1c6cd3f189c">
+          <AendringDefinition id="id87481001-c317-47cc-90bd-147b366e9dac">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 1, stk. 2, 2. pkt.,</Char>
+                <Char> indsættes efter »lov om skifte af dødsboer,«: »og genoptagelsesboer, hvor bobehandling udelukkende sker med henblik på udbetaling af kompensation efter ejendomsvurderingslovens §§ 74-76,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4050ee5e-8f55-4c42-aa13-8ae7fe8daf44">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="id40e94e06-2809-4387-bc06-38b02e28a5eb" localId="4">
+      <Explicatus>§ 4</Explicatus>
+      <Stk id="idf485f337-52f8-4abb-9856-48a17b302e5e">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven træder i kraft den 1. juli 2022.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="ida54403d1-31c4-4c24-877d-bcc94e826425">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven har virkning for kompensation efter tilbagebetalingsordningen, der er endeligt beregnet fra og med den 1. juli 2022.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id59b668b8-8d64-4edb-b43e-c6d049890e59">
+    <UnderskriftStedDato id="id1a13b2f5-9842-4881-b143-0f049018c8c8" />
+    <Segl>
+      <Linea>
+        <Char>Under Vor Kongelige Hånd og Segl</Char>
+      </Linea>
+    </Segl>
+    <Underskriver id="id097c077a-ca39-4860-9f60-04b67c88d911" />
+  </UnderskriftGruppe>
+</Dokument>

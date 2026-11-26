@@ -12,7 +12,7 @@
       "sv": "Exempel: en gift förälder dör och efterlämnar make, två barn och ett dödsbo",
       "nb": "Eksempel: en gift forelder dør og etterlater ektefelle, to barn og et dødsbo",
       "da": "Eksempel: en gift forælder dør og efterlader ægtefælle, to børn og et dødsbo",
-      "fi": "Esimerkki: naimisissa oleva vanhempi kuolee, jälkeen jäävät puoliso, kaksi lasta ja kuolinpesä"
+      "fi": "Esimerkki: naimisissa oleva vanhempi kuolee, ja häneltä jää puoliso, kaksi lasta ja jäämistö"
     },
     "valeurs": {
       "se": { "estate": 2000000, "children": 2, "spouse": 1, "spouseOwn": 1000000 },

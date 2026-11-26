@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id39f4b8dc-d068-4b64-b1b3-7edc6d3fb567" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id104c1b1e-bbda-455c-9d88-5539d636d35b">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20230151205</AccessionNumber>
+    <DocumentId>AA013969</DocumentId>
+    <UniqueDocumentId>240595</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af beløb i henhold til dødsboskifteloven</DocumentTitle>
+    <Year>2023</Year>
+    <DiesSigni>2023-11-29</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2023-12-11</StartDate>
+    <EndDate REFid="submit_1">2024-09-25</EndDate>
+    <Status>Valid</Status>
+    <Number>1512</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2023-12-11</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20210180729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om skifte af dødsboer</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Lisbeth Gro Nielsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2023-07827</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+    <AdministrativeAuthority>Justitsministeriet</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="idf6710373-395b-412a-a623-62e1fd425bbe">
+    <Titel id="id004da418-e23f-45b2-8456-243c22bf3d51">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af beløb i henhold til dødsboskifteloven</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id043ce2d0-b8b7-41c5-94f0-731515a4bf42">
+    <Indledning id="id0268efa8-e39b-4002-9e43-4971a358361d">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 21, stk. 2, i lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idff72462e-67d7-429b-b44b-f1aaacc28c00" localId="1">
+      <Kapitel id="id9494aef1-424b-4ce9-9ec2-7b711d0cf67d" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id4f886029-7607-4aeb-b749-de677c58088d" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idcf70c527-f80a-4ce6-b219-d2d6472d9dbc">
+              <Exitus>
+                <Linea>
+                  <Char>Efter § 21, stk. 1, i lov om skifte af dødsboer reguleres det beløb, der er nævnt i lovens § 18, stk. 1, hvert år pr. 1. januar med 2,0 pct. tillagt eller fratrukket tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det regulerede beløb afrundes opad til det nærmeste hele kronebeløb, der kan deles med 1.000.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af den på reguleringstidspunktet gældende beløbsgrænse før afrunding.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id529c12fc-296c-4b8d-ae3a-b82ca3d911ba">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2024 udgør 1,5, jf. § 2 i bekendtgørelse nr. 1101 af 21. august 2023 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2024.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id39a7718f-924d-49c6-ba3f-d9d2f5431cac" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="idbeea10e3-180c-4897-a572-6027b53ba34a">
+              <Exitus>
+                <Linea>
+                  <Char>Med virkning for dødsfald, der indtræder i perioden 1. januar 2024 – 31. december 2024, udgør beløbet i § 18, stk. 1, 51.000 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id56a7f1cc-581a-4eab-af27-fb04d88c9423" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idcafce94e-764b-4871-856d-eb017eff2650">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2024.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="ide0ba0ca3-4ed6-4e50-8fc3-f2b7ccc9b65f">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

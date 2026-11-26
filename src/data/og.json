@@ -1,40 +1,40 @@
 {
- "accent": "#1D5C63",
+ "accent": "#BA0C2F",
  "symbol": "NE",
  "variants": [
   {
    "file": "og-sv.png",
    "title": "Arv 2026\nvem ärver vad, uträknat",
    "subtitle": "Bouppteckning · Arvskifte · Bodelning · Skilsmässa",
-   "badge": "Enligt lag, värden 2026 och 2027",
+   "badge": "Enligt lag, officiella källor",
    "brand": "Nordic Estate Calc"
   },
   {
    "file": "og-nb.png",
    "title": "Arv 2026\nhvem arver hva, utregnet",
    "subtitle": "Arv · Testament · Uskifte · Skilsmisse",
-   "badge": "Etter loven, satser 2026 og 2027",
+   "badge": "Etter loven, offisielle kilder",
    "brand": "Nordic Estate Calc"
   },
   {
    "file": "og-da.png",
    "title": "Arv 2026\nhvem arver hvad, udregnet",
    "subtitle": "Arv · Testamente · Dødsbo · Skilsmisse",
-   "badge": "Efter loven, satser 2026 og 2027",
+   "badge": "Efter loven, officielle kilder",
    "brand": "Nordic Estate Calc"
   },
   {
    "file": "og-fi.png",
    "title": "Perintö 2026\nkuka perii mitä, laskettuna",
    "subtitle": "Perintö · Perukirja · Ositus · Avioero",
-   "badge": "Lain mukaan, luvut 2026 ja 2027",
+   "badge": "Lain mukaan, viralliset lähteet",
    "brand": "Nordic Estate Calc"
   },
   {
    "file": "og-en.png",
    "title": "Inheritance in the Nordics 2026\nwho gets what, worked out",
    "subtitle": "Sweden · Norway · Denmark · Finland",
-   "badge": "From the statutes, 2026 and 2027 values",
+   "badge": "From the statutes, official sources",
    "brand": "Nordic Estate Calc"
   }
  ]

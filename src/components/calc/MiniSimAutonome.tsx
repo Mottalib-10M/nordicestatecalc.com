@@ -72,7 +72,7 @@ export default function MiniSimAutonome({ kind, lang = 'en', href, locale: local
   const champ = (i: MiniInput) => (enBoutons(i)
             ? <fieldset key={i.id} data-boutons className="min-w-0"><legend className="mb-1 block text-sm font-medium" style={{ color: C.text }}>{i.label}</legend>
                 <div className="flex flex-wrap gap-2">{i.options!.map((o) => { const oui = String(v[i.id]) === o.value; return (
-                  <button key={o.value} type="button" aria-pressed={oui} onClick={() => set(i.id)(Number(o.value))} className="rounded-lg border px-3 py-2 text-sm font-medium"
+                  <button key={o.value} type="button" data-choix={`${i.id}-${o.value}`} aria-pressed={oui} onClick={() => set(i.id)(Number(o.value))} className="rounded-lg border px-3 py-2 text-sm font-medium"
                     style={oui ? { background: C.link, borderColor: C.link, color: '#fff' } : { background: '#fff', borderColor: C.border, color: C.text }}>{o.label}</button>); })}</div></fieldset>
             : i.options
             ? <div key={i.id}><label htmlFor={fid(i.id)} className="mb-1 block text-sm font-medium" style={{ color: C.text }}>{i.label}</label>

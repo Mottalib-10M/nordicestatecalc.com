@@ -1,0 +1,15 @@
+SOURCE https://www.finlex.fi/fi/lainsaadanto/1995/540 (lu le 2026-11-26 ; extrait : phrases contenant « valtakirja », dont 2 luku 3 §)
+Valtuutus kiinteistön kauppaan
+Soveltuminen muihin luovutuksiin, esisopimukseen ja valtakirjaan
+Valtuutus kiinnityksen hakemiseen
+Valtuutus kiinteistön kauppaan
+Soveltuminen muihin luovutuksiin, esisopimukseen ja valtakirjaan
+Valtuutus kiinnityksen hakemiseen
+Valtuutus kiinteistön myyntiin on tehtävä kirjallisesti. Myyjän on allekirjoitettava valtakirja ja siitä on käytävä ilmi asiamies ja myytävä kiinteistö.
+Sähköisessä kaupankäyntijärjestelmässä asiamies voi toimia myyjän tai ostajan puolesta 9 a luvussa säädetyllä tavalla annetun sähköisen valtakirjan nojalla, josta käyvät ilmi 1 momentissa mainitut seikat. Asiamies voi toimia kaupankäyntijärjestelmässä myös sellaisen valtuutuksen nojalla, josta säädetään 9 a luvun 1 §:n 3 momentissa.
+Asiointijärjestelmän ylläpitäjälle toimitettavalla valtakirjalla voidaan antaa toiselle yleinen valtuutus käyttää asiointijärjestelmää valtuuttajan puolesta tai oikeus käyttää asiointijärjestelmää valtuuttajan puolesta asiakirjoja hyväksymättä.
+Sähköinen valtakirja kiinteistön kaupan tekemistä varten annetaan noudattaen soveltuvin osin, mitä kauppakirjan luonnoksen tekemisestä säädetään. Valtakirjan peruuttamisesta on soveltuvin osin voimassa, mitä 11 §:n 2 momentissa säädetään.
+Kiinteistön omistaja voi valtuuttaa asiamiehen hakemaan kiinnityksen. Kiinteistön omistajan on allekirjoitettava valtakirja, ja siitä on käytävä ilmi asiamies, kiinnityksen kohde ja kiinnityksen suuruus.
+Kiinnitysjärjestelmässä asiamies voi toimia kiinteistön omistajan puolesta 9 a luvussa säädetyllä tavalla annetun sähköisen valtakirjan nojalla, josta käyvät ilmi 1 momentissa mainitut seikat. Asiamies voi toimia kiinnitysjärjestelmässä myös sellaisen valtuutuksen nojalla, josta säädetään 9 a luvun 1 §:n 3 momentissa.
+Kiinteistön omistaja voi valtuuttaa asiamiehen perustamaan panttioikeuden. Kiinteistön omistajan on allekirjoitettava valtakirja ja siitä on käytävä ilmi valtuutetun nimi ja panttikirja.
+oikean omistajan luovutuskirja tai muu saantokirja taikka tämän puolesta toimineen edustajan valtakirja tai muu kelpoisuuden osoittava asiakirja on väärennetty;

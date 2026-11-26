@@ -1,0 +1,492 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id70525979-644d-49b6-80ad-c3800eeb040a" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/LOVC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idc5c15563-1275-440a-b5fd-37fd6015d448">
+    <DocumentType>LOV Æ#LOKDOK02</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20220069730</AccessionNumber>
+    <DocumentId>AA013118</DocumentId>
+    <UniqueDocumentId>231276</UniqueDocumentId>
+    <DocumentTitle>Lov om ændring af retsplejeloven, lov om Domstolsstyrelsen og lov om skifte af dødsboer (Antallet af højesteretsdommere, sammensætningen af Domstolsstyrelsens bestyrelse og digital anmeldelse til skifteretten af krav og tilgodehavender m.v. i sager om skifte af dødsbo)</DocumentTitle>
+    <Year>2022</Year>
+    <DiesSigni>2022-05-24</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2022-05-24</StartDate>
+    <EndDate REFid="submit_1">2023-01-26</EndDate>
+    <Status>Valid</Status>
+    <Number>697</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2022-05-24</DiesEdicti>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">MARGRETHE R.</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Mattias Tesfaye</Signature>
+    <PlaceOfSignature>Givet på Amalienborg</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr.  2021-410-0043</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id8db05d54-f78d-4052-aea9-42aeb1251293">
+    <Titel id="id7253ce81-d1af-4026-bfcc-be61da531fda">
+      <Linea>
+        <Char>Lov om ændring af retsplejeloven, lov om Domstolsstyrelsen og lov om skifte af dødsboer</Char>
+      </Linea>
+    </Titel>
+    <UnderTitel id="id6bcd3825-1c3a-4fc2-ba35-a32928fc7eb2">
+      <Linea>
+        <Char>(Antallet af højesteretsdommere, sammensætningen af Domstolsstyrelsens bestyrelse og digital anmeldelse til skifteretten af krav og tilgodehavender m.v. i sager om skifte af dødsbo)</Char>
+      </Linea>
+    </UnderTitel>
+  </TitelGruppe>
+  <DokumentIndhold id="id52dd9b66-24b6-4dde-9b27-eaf230408d6e">
+    <Hymne id="idde815f3a-3455-4a02-97f3-d3de3879d39f">
+      <Exitus>
+        <Linea>
+          <Char>VI MARGRETHE DEN ANDEN, af Guds Nåde Danmarks Dronning, gør vitterligt:</Char>
+        </Linea>
+      </Exitus>
+      <Exitus>
+        <Linea>
+          <Char>Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov:</Char>
+        </Linea>
+      </Exitus>
+    </Hymne>
+    <AendringCentreretParagraf id="idcaf8dcd2-de5f-4d4e-8a2c-a5b574825aaf" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I retsplejeloven, jf. lovbekendtgørelse nr. 1835 af 15. september 2021, som ændret senest ved § 1 i lov nr. 291 af 8. marts 2022, foretages følgende ændring:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id1513249a-d34a-40b6-bd11-7202bb184566">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id5dd49389-0de0-44f0-92ba-140045cec9b5">
+          <AendringDefinition id="id73efeb4b-dd59-41e9-a2ee-38c4ad8f08ce">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 2, stk. 1, 2. pkt.,</Char>
+                <Char> ændres »15« til: »17«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id147f33f0-4c25-4840-8d11-89ef2c9a2a36">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idef6b4858-59e6-475c-82db-b9b6f885f692" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I lov om Domstolsstyrelsen, jf. lovbekendtgørelse nr. 390 af 25. april 2017, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="idf349f9ad-2927-4721-8932-c0ac02063532">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id39d24e50-6eda-4fcb-a516-7623e7ac049e">
+          <AendringDefinition id="idb46cc883-cf02-4ce8-a5f1-223e6058a2d1">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 4, stk. 1,</Char>
+                <Char> indsættes efter »to landsdommere,«: »en byretspræsident,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id57480bc9-49a3-4aec-be50-a2daaa59d220">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id39cae31b-7b82-4be2-9afe-9b98be3f345f">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id037214ec-6224-4e0f-891e-f03743173e94">
+          <AendringDefinition id="idfd1c6c4c-6d95-481e-9525-b0bb71f3660c">
+            <Exitus>
+              <Linea>
+                <Char>I</Char>
+                <Char formaChar="Italic"> § 4, stk. 2,</Char>
+                <Char> indsættes efter 3. pkt. som nyt punktum:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idd29cad6b-8234-46fb-b979-b40e46b8197b">
+            <AendringNyTekst>
+              <Exitus>
+                <Linea>
+                  <Char>Byretspræsidenten beskikkes efter indstilling fra kollegiet af byretspræsidenter.</Char>
+                </Linea>
+              </Exitus>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idee1fae2f-14ae-4438-bbbf-9b2eacc31de7" localId="3">
+      <Explicatus>§ 3</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="idc6bcc973-a4eb-47cb-85fe-450a38599839">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id942ff67c-2286-4c7d-9f2d-ecfb6753c32f">
+          <AendringDefinition id="id1ca3be96-89c1-4cac-ab26-f2d3111bead2">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 8</Char>
+                <Char> indsættes efter stk. 1 som nyt stykke:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id907c5672-0dbe-4683-8ed1-bca3571dff6e">
+            <AendringNyTekst>
+              <Stk id="id29d765cb-169d-4672-9ea5-0e40508bda25">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Oplysning om besiddelse af afdødes aktiver gives til skifteretten på domstolenes skifteportal eller til den person, som varetager boets interesser.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>§ 10 a, stk. 5, finder tilsvarende anvendelse.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="idbfdc40b3-fafa-41de-b615-236f1b8100ea">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 2 og 3 bliver herefter stk. 3 og 4.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="idb71ad15a-1d7e-4d8f-b2ad-945584ba15f0">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id8e719544-0f1d-4517-a565-4dd7c2524627">
+          <AendringDefinition id="id7e64bdf3-939e-40ed-939c-498e45b74083">
+            <Exitus>
+              <Linea>
+                <Char>Efter kapitel 7</Char>
+                <Char formaChar="Italic"></Char>
+                <Char>indsættes:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id965c1744-83ea-4875-8898-3692e12ee542">
+            <AendringNyTekst>
+              <Kapitel id="id9a8a0e74-7b00-439c-b6ff-474efd60dc00" localId="7a">
+                <Explicatus>Kapitel 7 a</Explicatus>
+                <Rubrica id="id48b5baac-07a8-4869-80a1-bb9e3966d0e2">
+                  <Linea>
+                    <Char formaChar="Italic">Anmeldelse af krav og tilgodehavender</Char>
+                  </Linea>
+                </Rubrica>
+                <ParagrafGruppe>
+                  <Paragraf id="idf83cbf31-5786-4410-afc0-5b825969a2ff" localId="10a">
+                    <Explicatus>§ 10 a.</Explicatus>
+                    <Stk id="id9a120baf-40ba-4bf5-a8fd-cd0906cdd944">
+                      <Exitus>
+                        <Linea>
+                          <Char>Fordringer og andre krav mod boet anmeldes til skifteretten.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Anmeldelse skal ske på domstolenes skifteport‍al, jf. dog stk. 5.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="ide6d6b33e-8002-4b9b-981f-a9cae2b288ea">
+                      <Explicatus>Stk. 2.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Tilgodehavender, der tilfalder boet, anmeldes til skifteretten eller til den person, som varetager boets interesser.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Anmeldelse til skifteretten skal ske på domstolenes skifteportal, jf. dog stk. 5.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="iddb124346-c282-4189-94fd-f37a704924ef">
+                      <Explicatus>Stk. 3.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>En anmeldelse på domstolenes skifteportal anses for at være kommet frem, når den er tilgængelig for retten.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id9bad293f-008b-411e-8288-028adc9ddac8">
+                      <Explicatus>Stk. 4.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Den person, der varetager boets interesser, gør sig bekendt med anmeldte fordringer og andre krav, jf. stk. 1, tilgodehavender, der tilfalder boet, jf. stk. 2, og oplysninger om besiddelse af afdødes aktiver, jf. § 8, stk. 2, på domstolenes skifteportal, i det omfang anmeldelse eller oplysning er givet på portalen, jf. dog stk. 5.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id8582685b-7319-46ba-b130-3e41b6138dbd">
+                      <Explicatus>Stk. 5.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Vurderer skifteretten, at der foreligger særlige forhold, som gør, at en kreditor, kontaktperson m.v. ikke må forventes at kunne anvende domstolenes skifteportal, beslutter skifteretten, at den pågældende fritages for at anvende portalen.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id7ae30c41-959a-409d-84d9-1d136a47cb39">
+                      <Explicatus>Stk. 6.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Domstolsstyrelsen kan fastsætte nærmere regler om anvendelse af domstolenes skifteportal og om indførelse af data på portalen.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                  </Paragraf>
+                </ParagrafGruppe>
+              </Kapitel>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ida26a8566-c74f-4401-98cb-5db890ae4220">
+        <Explicatus>3.</Explicatus>
+        <Aendring id="id6eaa2e4a-6ea0-4fe9-9488-1b1c34b78fc0">
+          <AendringDefinition id="id0cf1c056-2049-4545-892f-642069a412a3">
+            <Exitus>
+              <Linea>
+                <Char formaChar="Italic">§ 51, 2. pkt.,</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idd5eba9d5-e4f4-48d2-94b8-fbbffa1e1c1f">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idb9d208fe-27a0-46aa-83e6-977ac5f8db38">
+        <Explicatus>4.</Explicatus>
+        <Aendring id="ida9f7cd4e-5f0c-40c6-a433-b05007e89328">
+          <AendringDefinition id="idfd31e952-57e0-4948-a39a-75713512ba98">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 81, stk. 3, nr. 2,</Char>
+                <Char> ændres »bekendtgørelsen,« til: »bekendtgørelsen, jf. § 10 a, stk. 1, og«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id3b9b6b81-e806-4aef-b05e-e63c1ba6268e">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id59f592b6-4416-485b-92d8-d38826e9cdd3">
+        <Explicatus>5.</Explicatus>
+        <Aendring id="id485a6387-aceb-4ef5-ace7-eb6c1170916c">
+          <AendringDefinition id="id76ef0965-c475-4554-8821-7c5eb298cfe1">
+            <Exitus>
+              <Linea>
+                <Char formaChar="Italic">§ 81, stk. 3, nr. 3,</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id7822faca-dca2-4453-83ba-4421737d9cc6">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="ida77c7ebb-b090-434b-bb52-00fbef7e51db">
+          <Exitus>
+            <Linea>
+              <Char>Nr. 4 bliver herefter nr. 3.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="id9735c590-3faf-42dc-a957-5b73091df43f">
+        <Explicatus>6.</Explicatus>
+        <Aendring id="idc4747c25-f1ce-4366-88d2-7c2b82bb67d0">
+          <AendringDefinition id="id26745e38-711f-4406-9d26-4a873d2f79f1">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 82, stk. 1, 2. pkt.,</Char>
+                <Char> ændres »§ 81, stk. 3, nr. 4,« til: »§ 81, stk. 3, nr. 3,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idc94ed485-28b0-4dac-8bcf-bdb1ba763e82">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idd34a7063-fe2a-4542-8092-9586174aabc3">
+        <Explicatus>7.</Explicatus>
+        <Aendring id="id2b701918-312c-4335-8b40-d05fac95251e">
+          <AendringDefinition id="id55599188-f002-41dc-8104-dd6329d2d1dc">
+            <Exitus>
+              <Linea>
+                <Char formaChar="Italic">§ 82, stk. 4,</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id56a09ed3-6d6d-432e-95a0-1542f6d9d061">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="idc38c3183-4dd6-4a4d-bebd-6112454c6fe5">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 5 bliver herefter stk. 4.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="id32eab084-1491-4ce7-8490-6811f4d166e4">
+        <Explicatus>8.</Explicatus>
+        <Aendring id="id7bcfa4e7-d0aa-4630-acde-990f10b72767">
+          <AendringDefinition id="id19ddc38b-dde2-470d-a058-8b73cdc1f281">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 105, stk. 1,</Char>
+                <Char> indsættes efter »afgørelser«: », jf. dog stk. 2 og 3«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id0a040919-37a5-4b38-8120-58af52d263ce">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id5bbb57a2-3952-4841-8d89-cd8c5179ef0f">
+        <Explicatus>9.</Explicatus>
+        <Aendring id="idcf6c7272-369f-4da7-a996-a300ce1fbb4c">
+          <AendringDefinition id="ida6867909-fbb9-484a-9c5b-b7332e8634b7">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 105, stk. 2,</Char>
+                <Char> udgår »dog«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id2ae92519-e79c-49c3-9917-e886a1aba8d1">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id4ca4c6ff-31da-447c-861c-36bf65362446">
+        <Explicatus>10.</Explicatus>
+        <Aendring id="id7786be6a-a8ba-473f-a185-d881218bd193">
+          <AendringDefinition id="id777cf415-5119-430a-a108-dc7f48b69669">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char formaChar="Italic">§ 105</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 3 og 4:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4743da01-e1b6-47e2-87ac-4e9604a0bb03">
+            <AendringNyTekst>
+              <Stk id="idee7980d2-c121-4b03-82f1-ef25eda03210">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Afslag på anmodning om fritagelse for anvendelse af domstolenes skifteportal, jf. § 10 a, stk. 5, kan ikke uden Procesbevillingsnævnets tilladelse indbringes for højere ret.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Procesbevillingsnævnet kan meddele tilladelse til kære, hvis beslutningen angår spørgsmål af væsentlig betydning for sagens forløb eller af afgørende betydning for den, der ansøger om kæretilladelse, og der i øvrigt er anledning til at lade afgørelsen prøve af en højere ret.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="ideb1be0e7-f9ae-45b7-a15c-9083040f1a42">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Ansøgning om kæretilladelse skal indgives til Procesbevillingsnævnet, inden 2 uger efter at beslutningen er truffet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="idb5f11f0c-7a0c-4aa5-91e0-eb6370accfa9" localId="4">
+      <Explicatus>§ 4</Explicatus>
+      <Stk id="id915f5f59-bb65-4970-8210-c132275af781">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven træder i kraft den 1. juni 2022, jf. dog stk. 2.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id405586b1-6313-48e3-91be-6b62e7829034">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Justitsministeren fastsætter tidspunktet for ikrafttrædelse af lovens § 3.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id7c731083-d143-4fb1-b8ea-96c950a13318">
+        <Explicatus>Stk. 3.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§ 3 finder anvendelse for sager, hvor dødsfaldet er sket efter bestemmelsens ikrafttræden, jf. dog stk. 4.</Char>
+          </Linea>
+          <Linea>
+            <Char>For sager, hvor dødsfaldet er sket før bestemmelsens ikrafttræden, finder de hidtil gældende regler anvendelse.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="idbae73850-659d-46e0-80fd-1ce4e153b954">
+        <Explicatus>Stk. 4.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Domstolsstyrelsen kan fastsætte regler om, at § 3 ikke finder anvendelse ved behandlingen af dødsboskiftesager i bestemte retskredse i en nærmere fastsat periode.</Char>
+          </Linea>
+          <Linea>
+            <Char>For disse sager finder de hidtil gældende regler anvendelse.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+    <IkraftCentreretParagraf id="id1f0a89bb-3848-41c9-8ff8-af3029669415" localId="5">
+      <Explicatus>§ 5</Explicatus>
+      <Stk id="idc31eff84-29ca-442d-b211-a8100a4a6dba">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven gælder ikke for Færøerne og Grønland, jf. dog stk. 2.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id76f33e46-fc0f-4246-b926-3782376b61a1">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§§ 2 og 3 kan ved kongelig anordning sættes i kraft for Færøerne og Grønland med de ændringer, som henholdsvis de færøske og de grønlandske forhold tilsiger.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id395c3a9f-6f9c-420a-9fd4-8362f4fb0ac5">
+    <UnderskriftStedDato id="idfd6dec4d-6cbd-4a48-9cdb-9773de2692d1" />
+    <Segl>
+      <Linea>
+        <Char>Under Vor Kongelige Hånd og Segl</Char>
+      </Linea>
+    </Segl>
+    <Underskriver id="id8e06c0b7-7e51-4bf2-afa7-e134dfa69eb1" />
+  </UnderskriftGruppe>
+</Dokument>

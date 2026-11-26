@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idb1d031cc-40c0-4fbb-a468-aa591fceb0c0" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKI.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id921baf1e-22d2-4d24-ab98-7c0d23b29b46">
+    <DocumentType>BEK I#LOKDOK06</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20260099005</AccessionNumber>
+    <DocumentId>AA015553</DocumentId>
+    <UniqueDocumentId>258876</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om ikrafttræden af § 2, nr. 2-19, og § 3, nr. 1, i lov om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer) og af § 1, nr. 11, og §§ 2-7 i lov om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.)</DocumentTitle>
+    <Year>2026</Year>
+    <DiesSigni>2026-09-17</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2026-11-13</StartDate>
+    <EndDate REFid="submit_1">2026-11-26</EndDate>
+    <Status>Valid</Status>
+    <Number>990</Number>
+    <EditorialNote id="editorial_1" />
+    <Ref_Accn REFid="editorial_1">A20240146430</Ref_Accn>
+    <Ref_Af REFid="editorial_1">2024-12-10</Ref_Af>
+    <Ref_Text REFid="editorial_1">Lov om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer)</Ref_Text>
+    <EditorialNote id="editorial_2" />
+    <Ref_Accn REFid="editorial_2">A20250176530</Ref_Accn>
+    <Ref_Af REFid="editorial_2">2025-12-29</Ref_Af>
+    <Ref_Text REFid="editorial_2">Lov om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.)</Ref_Text>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2026-11-25</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20210134729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2021-06-15</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af arveloven</Ref_Text>
+    <Concerns id="concerns_2" />
+    <Ref_Accn REFid="concerns_2">A20210180729</Ref_Accn>
+    <Ref_Af REFid="concerns_2">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_2">Bekendtgørelse af lov om skifte af dødsboer</Ref_Text>
+    <Concerns id="concerns_3" />
+    <Ref_Accn REFid="concerns_3">A20210180829</Ref_Accn>
+    <Ref_Af REFid="concerns_3">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_3">Bekendtgørelse af lov om ægtefælleskifte m.v.</Ref_Text>
+    <Concerns id="concerns_4" />
+    <Ref_Accn REFid="concerns_4">A20240116229</Ref_Accn>
+    <Ref_Af REFid="concerns_4">2024-11-09</Ref_Af>
+    <Ref_Text REFid="concerns_4">Bekendtgørelse af konkursloven</Ref_Text>
+    <Concerns id="concerns_5" />
+    <Ref_Accn REFid="concerns_5">A20250032129</Ref_Accn>
+    <Ref_Af REFid="concerns_5">2025-03-20</Ref_Af>
+    <Ref_Text REFid="concerns_5">Bekendtgørelse af lov om erhvervsdrivende fonde</Ref_Text>
+    <Concerns id="concerns_6" />
+    <Ref_Accn REFid="concerns_6">A20250033129</Ref_Accn>
+    <Ref_Af REFid="concerns_6">2025-03-20</Ref_Af>
+    <Ref_Text REFid="concerns_6">Bekendtgørelse af lov om aktie- og anpartsselskaber (selskabsloven)</Ref_Text>
+    <Concerns id="concerns_7" />
+    <Ref_Accn REFid="concerns_7">A20250129829</Ref_Accn>
+    <Ref_Af REFid="concerns_7">2025-11-07</Ref_Af>
+    <Ref_Text REFid="concerns_7">Bekendtgørelse af lov om rettens pleje</Ref_Text>
+    <Concerns id="concerns_8" />
+    <Ref_Accn REFid="concerns_8">A20260063929</Ref_Accn>
+    <Ref_Af REFid="concerns_8">2026-07-02</Ref_Af>
+    <Ref_Text REFid="concerns_8">Bekendtgørelse af lov om visse erhvervsdrivende virksomheder (erhvervsvirksomhedsloven)</Ref_Text>
+    <Republished>Ja</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Nicolai Wammen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Troels Sten Nielsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2026-04866</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id0cd8c3e0-cf5f-4837-a2c4-744380fb6422">
+    <Titel id="idb13a0405-7144-4906-9ab2-df87e44aad15">
+      <Linea>
+        <Char>Bekendtgørelse om ikrafttræden af § 2, nr. 2-19, og § 3, nr. 1, i lov om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer) og af § 1, nr. 11, og §§ 2-7 i lov om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.)</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="idfea94158-578b-48a4-ba48-ad36687a54ae">
+    <Indledning id="id8e586d8d-3593-4f40-8e29-71c1ad1b26c0">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 4, stk. 2, i lov nr. 1464 af 10. december 2024 om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer) og i medfør af § 9, stk. 2, i lov nr. 1765 af 29. december 2025 om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.) fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id63378150-e383-4946-a9ca-fd6b583ad51d" localId="1">
+      <Kapitel id="id8810e2d6-ff17-48bd-b7ed-c256295d80d9" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id962daafc-272c-4478-9421-0a955087af75" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="idb71385f4-228a-48fd-8b32-bcc0c71e5420">
+              <Exitus>
+                <Linea>
+                  <Char>§ 2, nr. 2-19, og § 3, nr. 1, i lov nr. 1464 af 10. december 2024 om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer) sættes i kraft.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idec8515c8-42d7-4005-93dd-eb0fd55b3da7" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="ide6088fe2-b4f3-4949-9c43-e21574a010e2">
+              <Exitus>
+                <Linea>
+                  <Char>§ 1, nr. 11, og</Char>
+                  <Char formaChar="Bold"></Char>
+                  <Char>§§ 2-7 i lov nr. 1765 af 29. december 2025 om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.) sættes i kraft.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id12210e45-2912-4e69-a89f-1327b72ba43d" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idb69bde9d-2103-4c48-abe5-f7b042bebf03">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 18. november 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idde21b16c-97d1-4607-8609-7266baae75b6">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

@@ -1,0 +1,209 @@
+SOURCE https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/perintoverolaskuri/ (lu le 2026-11-26)
+
+ Perintöverolaskuri - vero.fi
+ Verohallinnon nimissä on lähetetty huijausviestejä. Lue lisää huijauksista.
+ Avaa chattibotin keskustelu
+ Henkilöasiakkaat
+ Yritysasiakkaat
+ OmaVero
+ Hoida veroasiasi OmaVerossa.
+ Kirjaudu OmaVeroon
+ Tietoa OmaVerosta
+ Henkilöasiakkaat
+Etusivu 
+ Verokortti ja veroilmoitus
+ Verokortti
+ Veroilmoitus
+ Ennakkovero
+ Tulot
+ Tilinumero ja osoitteenmuutos
+ Suomesta ulkomaille
+ Ulkomailta Suomeen
+ Vähennykset
+ Kotitalousvähennys
+ Matkakulut
+ Kilometrikorvaus ja päiväraha
+ Tulonhankkimismenot
+ Etätyö
+ Kaikki vähennykset
+ Omaisuus ja asuminen
+ Varainsiirtovero ja asunnon osto
+ Asunnon myynti
+ Kiinteistövero
+ Rakentamisilmoitukset
+ Lahja
+ Perintö ja kuolinpesä
+ Sijoitukset
+ Vuokratulot
+ Luovutusvoitto
+ Autovero
+ Metsä
+ Maksut ja palautukset
+ Maksaminen
+ Veronpalautus
+ Jäännösvero
+ Maksuvaikeudet
+ Henkilöasiakkaat
+ Omaisuus ja asuminen
+ Perintö ja kuolinpesä
+ Perintöverolaskuri
+Perintöverolaskuri – kuinka paljon perintöveroa pitää maksaa?
+Perintöverolaskurilla voit alustavasti laskea, paljonko sinun pitää maksaa perintöveroa, kun saat omaisuutta perintönä tai testamentilla. Laskurin tulos perustuu merkitsemääsi summaan. Laskuri ei ota huomioon kaikkia mahdollisia vähennyksiä, esimerkiksi hallintaoikeusvähennystä. Sillä ei myöskään voi laskea myöhässä olevan perintöveron viivästysseuraamuksia.
+Jos oma osuutesi perinnöstä on alle 20 000 euroa (1.1.2026 alkaen alle 30 000 euroa), veroa ei tarvitse maksaa. Jos perinnön arvo on 30 000 euroa tai enemmän, perintöveroa maksetaan koko arvosta.
+Perukirja ja mahdollinen testamentti määräävät, minkä kokoisesta perintöosuudesta jokainen maksaa veroa.
+Esimerkki: Kuolinpesän omaisuuden arvo on 150 000 euroa. Perillisiä on 3, ja jokainen saa perinnöksi 1/3:n. Yksi perillinen merkitsee laskuriin oman perintöosuutensa eli 50 000 euroa.
+Veroluokat ja perintöverotaulukot
+Perinnönsaajat on jaettu kahteen veroluokkaan perinnönjättäjän ja perinnönsaajan sukulaisuussuhteen mukaan. Ensimmäisessä veroluokassa vero on edullisempi.
+Huomaa, että vaikka alle 30 000 euron perinnöt ovat verovapaita, perintöveroa laskettaessa tätä 29 999 euron verotonta osaa ei vähennetä perintöosuuden arvosta. Se on jo otettu huomioon perintöverotaulukossa. Laske siis perintövero perintöosuutesi koko arvon mukaan.
+Kuulut 1. veroluokkaan, jos olet 
+perinnönjättäjän aviopuoliso tai rekisteröidyn parisuhteen osapuoli
+perillinen suoraan alenevassa tai ylenevässä polvessa eli lapsi, lapsenlapsi, vanhempi, isovanhempi
+aviopuolison tai entisen aviopuolison perillinen suoraan alenevassa polvessa 
+perinnönjättäjän kihlakumppani, joka saa avustuksen (perintökaaren 8 luvun 2 §).
+Kuulut 1. veroluokkaan, jos olet elänyt perinnönjättäjän kanssa avoliitossa ja täytät toisen seuraavista kohdista:
+Olet ollut aiemmin avioliitossa perinnönjättäjän kanssa.
+Sinulla on tai on ollut yhteinen lapsi perinnönjättäjän kanssa.
+Adoptiolapset ja -vanhemmat ovat verotuksellisesti samassa asemassa biologisten sukulaisten kanssa.
+Perintöverotaulukko 1.1.2026 alkaen
+1. veroluokka
+Perinnön arvo | 
+Vero alarajan kohdalla | 
+Veroprosentti yli menevästä osasta | 
+30 000–40 000 | 
+100 | 
+7 | 
+40 000–60 000 | 
+800 | 
+10 | 
+60 000–200 000 | 
+2 800 | 
+13 | 
+200 000–1 000 000 | 
+21 000 | 
+16 | 
+1 000 000– | 
+149 000 | 
+19 | 
+Esimerkki: Saat 45 000 euron perinnön äidiltäsi, joka kuoli 2.1.2026. 40 000:sta eurosta vero on 800 euroa. 40 000 euron ylimenevästä osasta eli 5 000 eurosta vero on 10 % eli 500 euroa. Maksat siis perintöveroa yhteensä 1 300 euroa..
+Perintöverotaulukko 31.12.2025 asti
+1. veroluokka
+Perinnön arvo | 
+Vero alarajan kohdalla | 
+Veroprosentti yli menevästä osasta | 
+20 000–40 000 | 
+100 | 
+7 | 
+40 000–60 000 | 
+1 500 | 
+10 | 
+60 000–200 000 | 
+3 500 | 
+13 | 
+200 000–1 000 000 | 
+21 700 | 
+16 | 
+1 000 000– | 
+149 700 | 
+19 | 
+Esimerkki: Saat 30 000 euron perinnön äidiltäsi, joka kuoli 30.12.2025. 20 000:sta eurosta vero on 100 euroa. 20 000 euron ylimenevästä osasta eli 10 000 eurosta vero on 7 % eli 700 euroa. Maksat siis perintöveroa yhteensä 800 euroa.
+2. veroluokkaan kuuluvat muut kuin lähimmät sukulaiset sekä suvun ja perheen ulkopuoliset henkilöt.
+Kuulut 2. veroluokkaan esimerkiksi näissä tilanteissa:
+Perinnönjättäjä on siskosi tai veljesi.
+Perinnönjättäjä on enosi, setäsi tai tätisi.
+Perinnönjättäjä on serkkusi.
+Perinnönjättäjä on ystäväsi tai joku muu perheen ulkopuolinen henkilö.
+Perintöverotaulukko 1.1.2026 alkaen
+2. veroluokka
+Perinnön arvo | 
+Vero alarajan kohdalla | 
+Veroprosentti yli menevästä osasta | 
+30 000–40 000 | 
+100 | 
+19 | 
+40 000–60 000 | 
+2 000 | 
+25 | 
+60 000–200 000 | 
+7 000 | 
+29 | 
+200 000–1 000 000 | 
+47 600 | 
+31 | 
+1 000 000 | 
+295 600 | 
+33 | 
+Esimerkki: Saat 35 000 euron perinnön sedältäsi 5.2.2026. 30 000 eurosta vero on 100 euroa. 30 000 euron ylimenevästä osasta eli 5 000 eurosta vero on 19 % eli 950 euroa. Maksat perintöveroa siis yhteensä 1 050 euroa.
+Perintöverotaulukko 31.12.2025 asti
+2. veroluokka
+Perinnön arvo | 
+Vero alarajan kohdalla | 
+Veroprosentti yli menevästä osasta | 
+20 000–40 000 | 
+100 | 
+19 | 
+40 000–60 000 | 
+3 900 | 
+25 | 
+60 000–200 000 | 
+8 900 | 
+29 | 
+200 000–1 000 000 | 
+49 500 | 
+31 | 
+1 000 000 | 
+297 500 | 
+33 | 
+Esimerkki: Saat 30 000 euron perinnön sedältäsi 30.12.2025. 20 000 eurosta vero on 100 euroa. 20 000 euron ylimenevästä osasta eli 10 000 eurosta vero on 19 % eli 1 900 euroa. Maksat perintöveroa siis yhteensä 2 000 euroa.
+Hallintaoikeusvähennys
+Lue tarkemmin hallintaoikeuden arvosta perintöverotuksessa
+Sukupolvenvaihdoshuojennus
+Alaikäinen perillinenkin voi saada yrityksen sukupolvenvaihdoshuojennuksen tietyin edellytyksin.
+Maksuohjeet saat perintöveropäätöksessä
+Perintöveron määrä vaikuttaa maksueriin.
+Näin maksuerät ja eräpäivät määräytyvät
+ Perintö ja kuolinpesä
+ Perunkirjoitus ja perukirja
+ Perintöverolaskuri
+ Perintöverotuspäätös
+ Maksuohjeet
+ Kuolinpesän veroasioiden hoito
+ Kuolinpesän tai perinnöksi saadun omaisuuden myynti
+ Perinnönjako ja kuolinpesän lakkauttaminen
+ Ulkomaisen perinnön verotus
+ Perunkirjoitus ja perukirja
+ Perintöverolaskuri
+ Perintöverotuspäätös
+ Maksuohjeet
+ Kuolinpesän veroasioiden hoito
+ Kuolinpesän tai perinnöksi saadun omaisuuden myynti
+ Perinnönjako ja kuolinpesän lakkauttaminen
+ Ulkomaisen perinnön verotus
+ Sivu on viimeksi päivitetty 1.1.2026
+ Kirjeet vain sähköisesti
+Saat käyttöösi Suomi.fi-viestit tai sähköisen veropostin, kun kirjaudut OmaVeroon.
+ Suomi.fi-viestit ja sähköinen veroposti
+ Asioi verkossa
+ OmaVero
+ Laskurit
+ Kaikki verkkoasiointipalvelut
+ Positiivinen luottotietorekisteri
+ Tulorekisteri
+ Yhteystiedot
+ Chat
+ Yhteystiedot ja asiointi
+ Sosiaalinen media
+ Paperilomakkeet
+ Käsittelyajat
+ Syventävät vero-ohjeet
+ Syventävät vero-ohjeet
+Syventävät vero-ohjeet on tarkoitettu erityisesti verotuksen ammattilaisille.
+ Syventävät vero-ohjeet
+ Verohallinto
+ Verohallinto
+Tietoa Verohallinnosta ja avoimista työpaikoista sekä ajankohtaisia uutisia ja tilastoja.
+ Tietoa Verohallinnosta
+ © Verohallinto
+ Tietosuoja
+ Palaute
+ Saavutettavuusseloste
+ Tulosta

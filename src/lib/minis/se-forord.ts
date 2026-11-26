@@ -19,7 +19,7 @@ export default (l: string): MiniSpec => ({
     return {
       head: [T(l, 'Du behåller med förord', 'You keep with the agreement'), kr(med.lott + ea, l)],
       rows: [[T(l, 'Du behåller utan förord', 'You keep without an agreement'), kr(utan.lott, l)], [T(l, 'Din make får med förord', 'Your spouse gets with the agreement'), kr(med.lott + eb, l)], [T(l, 'Din make får utan förord', 'Your spouse gets without an agreement'), kr(utan.lott, l)], [T(l, 'Registrering hos Skatteverket', 'Registration with the Tax Agency'), kr(P.forord.registreringsavgift, l)]],
-      note: T(l, 'Förordet gäller från den dag det ges in till Skatteverket. Det ska vara skriftligt, daterat och undertecknat av er båda.', 'The agreement takes effect from the day it is submitted to the Tax Agency. It must be in writing, dated and signed by both of you.'),
+      note: T(l, 'Är ni gifta gäller förordet från den dag det ges in till Skatteverket. Ett förord mellan blivande makar gäller från vigseln om det ges in inom en månad efter den, annars från den dag det ges in. Det ska vara skriftligt, daterat och undertecknat av er båda. Avgiften är den som Skatteverket anger; den är inte knuten till något kalenderår.', 'If you are married, the agreement takes effect from the day it is submitted to the Tax Agency. An agreement between future spouses applies from the wedding if it is submitted within one month after it, otherwise from the day it is submitted. It must be in writing, dated and signed by both of you. The fee is the one the Tax Agency states; it is not tied to a calendar year.'),
       sources: T(l, 'Äktenskapsbalken 7 kap. 2–3 §§, 11 kap. 3 §; Skatteverket (ansökningsavgift).', 'Marriage Code ch. 7 ss. 2–3, ch. 11 s. 3; Swedish Tax Agency (application fee).'),
     };
   },

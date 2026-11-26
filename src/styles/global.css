@@ -4,7 +4,7 @@
 @font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/fonts/inter-var.woff2') format('woff2'); }
 @theme {
   --color-navy-50: #f8fafc; --color-navy-100: #f1f5f9; --color-navy-200: #e2e8f0; --color-navy-300: #cbd5e1; --color-navy-400: #94a3b8; --color-navy-500: #64748b; --color-navy-600: #475569; --color-navy-700: #334155; --color-navy-800: #1e293b; --color-navy-900: #0f172a; --color-navy-950: #020617;
-  --color-accent-50: #eef7fc; --color-accent-100: #d9edf8; --color-accent-200: #b3dbf1; --color-accent-300: #7fc2e6; --color-accent-400: #3fa0d6; --color-accent-500: #006AA7; --color-accent-600: #005a8e; --color-accent-700: #004a75; --color-accent-800: #003b5d; --color-accent-900: #002e49;
+  --color-accent-50: #eef2f9; --color-accent-100: #dbe3f2; --color-accent-200: #b7c6e4; --color-accent-300: #8aa1d1; --color-accent-400: #5673b6; --color-accent-500: #1f3f85; --color-accent-600: #00205B; --color-accent-700: #001a4b; --color-accent-800: #00143a; --color-accent-900: #000e2a;
   --color-success: #15803d; --color-warning: #b45309; --color-error: #dc2626;
   --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
   --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
@@ -136,49 +136,49 @@ main td[data-long] { text-align: left; }
 /* Dans une grille, le cadre du formulaire s'arrête sous ses champs au lieu de s'étirer à la hauteur du résultat. */
 .grid > form:has(> .grid-rows-subgrid) { align-self: start; }
 
-/* Charte de page aux couleurs du pays (MASTERFACTORY §10.5 ; bloc de la factory repris d'anmeldekosten.de le 2026-11-26, couleurs de la Suède, pays principal du site : bleu #006AA7, jaune #FECC02, sombre #0B2A40 ; NON vérifié en navigateur) :
+/* Charte de page (MASTERFACTORY §10.5), refaite le 2026-11-26 pour ne pas ressembler à nordicdebtcalc.com (bleu et jaune suédois) : rouge nordique #BA0C2F et bleu marine #00205B (les deux couleurs des drapeaux norvégien et danois, le marine étant aussi celui de la Finlande), teinte sombre #0A1633. Le rouge porte l'en-tête et le bandeau ; le marine porte titres, boutons, liens et chiffres ; contraste AA calculé (reports/RAPPORT-CONSTRUCTION.md) ; NON vu en navigateur :
    en-tête et bandeau du H1 pleins dans la couleur forte, filet de la 2e couleur, sections alternées teintées,
    simulateur en carte blanche à bord haut épais, chiffres-résultats grands, boutons pleins, pied sombre.
    Échelle --color-accent-* dans @theme ci-dessus ; règles hors couche, elles priment sur les utilitaires Tailwind. */
 /* EN-TÊTE PLEIN */
-header nav[aria-label], body > header:has(nav) { background: #006AA7; }
-header nav[aria-label] { border-bottom: 5px solid #FECC02; }
+header nav[aria-label], body > header:has(nav) { background: #BA0C2F; }
+header nav[aria-label] { border-bottom: 5px solid #00205B; }
 header nav[aria-label] :is(a, button, span, svg, summary) { color: #fff; }
 header nav[aria-label] button[class*="border"] { border-color: rgba(255,255,255,.6); }
 header nav[aria-label] > div :is(a, button, summary):hover { background: rgba(255,255,255,.16); }
 header nav [class~="bg-white"]:not(nav), #mobile-menu, header nav .nav-dropdown-panel { background: #fff; }
-header nav [class~="bg-white"]:not(nav) :is(a, button, span, svg), #mobile-menu :is(a, button, span, svg, summary), header nav .nav-dropdown-panel :is(a, span) { color: #0B2A40; }
-header nav [class~="bg-white"]:not(nav) a:hover, #mobile-menu a:hover, header nav .nav-dropdown-panel a:hover { background: #EAF4FB; }
+header nav [class~="bg-white"]:not(nav) :is(a, button, span, svg), #mobile-menu :is(a, button, span, svg, summary), header nav .nav-dropdown-panel :is(a, span) { color: #0A1633; }
+header nav [class~="bg-white"]:not(nav) a:hover, #mobile-menu a:hover, header nav .nav-dropdown-panel a:hover { background: #EEF2F9; }
 header nav img[src^="data:"], header nav img[src$="logo.svg"], header nav img[src$="favicon.svg"] { background: #fff; border-radius: 9px; padding: 3px; }
-.skip-link, a[href="#main-content"], a[href="#main"] { background: #0B2A40; color: #fff; }
+.skip-link, a[href="#main-content"], a[href="#main"] { background: #0A1633; color: #fff; }
 /* BANDEAU HÉROS PLEINE LARGEUR */
-main header[class^="mb-"] { border-image: linear-gradient(#006AA7 0 0) fill 0 / 0 / 1.25rem 100vmax 0; margin-bottom: 0; padding: 0 0 .75rem; }
+main header[class^="mb-"] { border-image: linear-gradient(#BA0C2F 0 0) fill 0 / 0 / 1.25rem 100vmax 0; margin-bottom: 0; padding: 0 0 .75rem; }
 main header[class^="mb-"]:has(~ :is([data-outil], astro-island)) { border-image-outset: 1.25rem 100vmax 7rem; }
 main header[class^="mb-"] :is(h1, p, a, span, time, li, strong, em) { color: #fff; }
 main header[class^="mb-"] h1 { letter-spacing: -0.02em; }
 main header[class^="mb-"] a { text-decoration-color: currentColor; text-decoration-thickness: 2px; }
-main header[class^="mb-"] ~ :not([data-outil], astro-island, style, script):has(~ :is([data-outil], astro-island)) { border-image: linear-gradient(#006AA7 0 0) fill 0 / 0 / 0 100vmax 7rem; margin-bottom: 0; padding-bottom: .75rem; }
+main header[class^="mb-"] ~ :not([data-outil], astro-island, style, script):has(~ :is([data-outil], astro-island)) { border-image: linear-gradient(#BA0C2F 0 0) fill 0 / 0 / 0 100vmax 7rem; margin-bottom: 0; padding-bottom: .75rem; }
 main header[class^="mb-"] ~ :not([data-outil], astro-island, style, script):has(~ :is([data-outil], astro-island)):is(p), main header[class^="mb-"] ~ :not([data-outil], astro-island, style, script):has(~ :is([data-outil], astro-island)) :is(p, label, span, li, strong, a:not([class*="bg-"])) { color: #fff; }
-main header[class^="mb-"] ~ :is([data-outil], astro-island):not(:is([data-outil], astro-island) ~ *) :is(.rechner, astro-island > div:first-child), main header[class^="mb-"] ~ [data-outil]:not(:is([data-outil], astro-island) ~ *) > div:first-child { background: #fff; border-top: 6px solid #FECC02; }
+main header[class^="mb-"] ~ :is([data-outil], astro-island):not(:is([data-outil], astro-island) ~ *) :is(.rechner, astro-island > div:first-child), main header[class^="mb-"] ~ [data-outil]:not(:is([data-outil], astro-island) ~ *) > div:first-child { background: #fff; border-top: 6px solid #00205B; }
 /* SECTIONS ALTERNÉES */
-main section:nth-of-type(odd):not(:has(h1)) { border-image: linear-gradient(#DCEDF8 0 0) fill 0 / 0 / 0 100vmax; padding-block: 1.75rem; }
-main h1 { color: #006AA7; }
-main h2, main details summary { color: #006AA7; }
-main h2:not(details h2):not(summary h2):not(.sr-only)::before { content: ""; display: inline-block; width: .62em; height: .62em; margin-right: .5rem; border-radius: 3px; background: #FECC02; vertical-align: .05em; }
+main section:nth-of-type(odd):not(:has(h1)) { border-image: linear-gradient(#E3EAF5 0 0) fill 0 / 0 / 0 100vmax; padding-block: 1.75rem; }
+main h1 { color: #00205B; }
+main h2, main details summary { color: #00205B; }
+main h2:not(details h2):not(summary h2):not(.sr-only)::before { content: ""; display: inline-block; width: .62em; height: .62em; margin-right: .5rem; border-radius: 3px; background: #BA0C2F; vertical-align: .05em; }
 /* CHIFFRES-RÉSULTATS */
-main [data-resultat] { background: #EAF4FB; border: 0; border-left: 6px solid #FECC02; }
-main [data-resultat] :is([class*="text-["][class*="font-bold"], [class*="text-2xl"][class*="font-bold"], [class*="text-3xl"], [class*="text-4xl"]) { color: #006AA7; font-size: 2.4rem; line-height: 1.1; }
-main div.bg-accent-50, main div[class~="bg-accent-50"] { background: #EAF4FB; border-left: 6px solid #FECC02; }
-main table thead th { color: #006AA7; border-bottom: 0; box-shadow: inset 0 -3px 0 #FECC02; }
-main details { border-color: #A9D2EC; }
-main details[open] > summary, main details > summary:hover { background: #EAF4FB; }
+main [data-resultat] { background: #EEF2F9; border: 0; border-left: 6px solid #BA0C2F; }
+main [data-resultat] :is([class*="text-["][class*="font-bold"], [class*="text-2xl"][class*="font-bold"], [class*="text-3xl"], [class*="text-4xl"]) { color: #00205B; font-size: 2.4rem; line-height: 1.1; }
+main div.bg-accent-50, main div[class~="bg-accent-50"] { background: #EEF2F9; border-left: 6px solid #BA0C2F; }
+main table thead th { color: #00205B; border-bottom: 0; box-shadow: inset 0 -3px 0 #BA0C2F; }
+main details { border-color: #B7C6E4; }
+main details[open] > summary, main details > summary:hover { background: #EEF2F9; }
 /* BOUTONS ET LIENS */
-main a[class^="border-accent"], main a[class*=" border-accent"], main a[class~="bg-accent-50"], main :is(a, button)[class~="bg-accent-500"], main :is(a, button)[class~="bg-accent-600"], main :is(a, button)[class~="bg-accent-700"], main [aria-pressed="true"] { background: #0B2A40; color: #FFFFFF; border-color: #0B2A40; border-radius: 10px; }
-main a[class^="border-accent"]:hover, main a[class*=" border-accent"]:hover, main a[class~="bg-accent-50"]:hover, main :is(a, button)[class~="bg-accent-600"]:hover { background: #004B77; }
+main a[class^="border-accent"], main a[class*=" border-accent"], main a[class~="bg-accent-50"], main :is(a, button)[class~="bg-accent-500"], main :is(a, button)[class~="bg-accent-600"], main :is(a, button)[class~="bg-accent-700"], main [aria-pressed="true"] { background: #00205B; color: #FFFFFF; border-color: #00205B; border-radius: 10px; }
+main a[class^="border-accent"]:hover, main a[class*=" border-accent"]:hover, main a[class~="bg-accent-50"]:hover, main :is(a, button)[class~="bg-accent-600"]:hover { background: #0A1633; }
 main a[class^="border-accent"] *, main a[class*=" border-accent"] *, main a[class~="bg-accent-50"] *, main :is(a, button)[class~="bg-accent-500"] *, main :is(a, button)[class~="bg-accent-600"] *, main :is(a, button)[class~="bg-accent-700"] *, main [aria-pressed="true"] * { color: #FFFFFF; }
-main :is(.prose, p, li, td) a:not([class*="bg-"]):not([class*="border-accent"]) { color: #006AA7; text-decoration: underline; text-decoration-color: #FECC02; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+main :is(.prose, p, li, td) a:not([class*="bg-"]):not([class*="border-accent"]) { color: #00205B; text-decoration: underline; text-decoration-color: #BA0C2F; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 /* PIED DE PAGE PLEIN */
-footer { background: #0B2A40; border-top: 5px solid #FECC02; }
+footer { background: #0A1633; border-top: 5px solid #BA0C2F; }
 footer, footer :is(h2, h3, p, li, a, span, div, small, strong) { color: #E8EAF0; }
 footer :is(h2, h3) { color: #fff; }
 footer a:hover { color: #fff; text-decoration: underline; }

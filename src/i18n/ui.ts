@@ -26,7 +26,7 @@ const sv: UI = {
 };
 const nb: UI = {
   updatedOn: 'Oppdatert', editorialPolicy: 'Redaksjonelle prinsipper', contactLabel: 'Kontakt', reviewedBy: 'Kontrollert av',
-  skipToContent: 'Til innholdet', mainNav: 'Hovedmeny', breadcrumbLabel: 'Brødsmuler', breadcrumbHome: 'Start', menuOpen: 'Åpne menyen',
+  skipToContent: 'Til innholdet', mainNav: 'Hovedmeny', breadcrumbLabel: 'Brødsmulesti', breadcrumbHome: 'Start', menuOpen: 'Åpne menyen',
   faqTitle: 'Vanlige spørsmål', relatedCalculators: 'Relaterte sider og kalkulatorer', sourcesTitle: 'Kilder', writtenBy: 'Skrevet av',
   asOf: 'Satser for', lastUpdated: 'kontrollert',
   footerValidated: 'Kilder: lovtekst på lovdata.no, NAV, Statsforvalteren og domstol.no, oppgitt på hver side',
@@ -38,7 +38,7 @@ const nb: UI = {
 };
 const da: UI = {
   updatedOn: 'Opdateret', editorialPolicy: 'Redaktionelle principper', contactLabel: 'Kontakt', reviewedBy: 'Kontrolleret af',
-  skipToContent: 'Til indholdet', mainNav: 'Hovedmenu', breadcrumbLabel: 'Brødkrummer', breadcrumbHome: 'Forside', menuOpen: 'Åbn menuen',
+  skipToContent: 'Til indholdet', mainNav: 'Hovedmenu', breadcrumbLabel: 'Brødkrummesti', breadcrumbHome: 'Forside', menuOpen: 'Åbn menuen',
   faqTitle: 'Ofte stillede spørgsmål', relatedCalculators: 'Relaterede sider og beregnere', sourcesTitle: 'Kilder', writtenBy: 'Skrevet af',
   asOf: 'Satser for', lastUpdated: 'kontrolleret',
   footerValidated: 'Kilder: lovtekst på retsinformation.dk, Skattestyrelsen, Familieretshuset og borger.dk, angivet på hver side',
@@ -55,9 +55,9 @@ const fi: UI = {
   asOf: 'Luvut vuodelle', lastUpdated: 'tarkistettu',
   footerValidated: 'Lähteet: lait Finlexissä, Digi- ja väestötietovirasto ja Verohallinto, mainittu jokaisella sivulla',
   footerBrowser: 'Ei tiliä · ei sähköpostia eikä puhelinnumeroa · tulos heti · maksuton',
-  footerDisclaimer: 'Riippumaton sivusto, jonka julkaisee Radif Partners. Emme ole asianajotoimisto emmekä viranomainen: emme anna henkilökohtaista neuvontaa, emme myy testamentteja tai sopimuksia emmekä ota palkkioita. Tulokset ovat arvioita eivätkä korvaa oikeudellista neuvontaa. Laskurit noudattavat lakia ja vuoden 2026 julkaistuja lukuja sekä vuoden 2027 lukuja, kun ne on vahvistettu; sitova on vain tuomioistuimen, Digi- ja väestötietoviraston tai Verohallinnon päätös.',
+  footerDisclaimer: 'Riippumaton sivusto, jonka julkaisee Radif Partners. Emme ole asianajotoimisto emmekä viranomainen: emme anna henkilökohtaista neuvontaa, emme myy testamentteja tai sopimuksia emmekä ota välityspalkkioita. Tulokset ovat arvioita eivätkä korvaa oikeudellista neuvontaa. Laskurit noudattavat lakia ja vuoden 2026 julkaistuja lukuja sekä vuoden 2027 lukuja, kun ne on vahvistettu; sitova on vain tuomioistuimen, Digi- ja väestötietoviraston tai Verohallinnon päätös.',
   footerPopular: '', notFound: 'Sivua ei ole.', readMore: 'Lue lisää',
-  publishedBy: 'Julkaisija', independent: ', riippumaton: ei asianajotoimisto, ei asiakirjamyyntiä, ei palkkioita.', method: 'Laskentatapa ja lähteet',
+  publishedBy: 'Julkaisija', independent: ', riippumaton: ei asianajotoimisto, ei asiakirjamyyntiä, ei välityspalkkioita.', method: 'Laskentatapa ja lähteet',
   explained: 'Kaikki selitettynä', countries: 'Maat',
 };
 const ALL: Record<Locale, UI> = { en, sv, nb, da, fi };

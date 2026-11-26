@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id805c7a73-1049-4e22-9869-f07f8fc02ca0" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id30ac9723-a9c7-4a88-9dff-c50b8effec3e">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20250141705</AccessionNumber>
+    <DocumentId>AA015036</DocumentId>
+    <UniqueDocumentId>253818</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om regulering af beløb i henhold til dødsboskifteloven</DocumentTitle>
+    <Year>2025</Year>
+    <DiesSigni>2025-11-24</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2025-12-01</StartDate>
+    <EndDate REFid="submit_1">2025-12-02</EndDate>
+    <Status>Valid</Status>
+    <Number>1417</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2025-12-01</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20210180729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om skifte af dødsboer</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Peter Hummelgaard</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Troels Sten Nielsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2025-10470</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="id915b0ccf-9272-465c-860e-48b30af4cb76">
+    <Titel id="ide4095b59-ceeb-45a4-b19f-8cd4cee0c83c">
+      <Linea>
+        <Char>Bekendtgørelse om regulering af beløb i henhold til dødsboskifteloven</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id20b34ca1-fedb-4d1d-974a-62468f76ac6e">
+    <Indledning id="id2a4b03d9-8356-4af2-a7cd-be470215db97">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 21, stk. 2, i lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="ide900d0fd-0280-4d17-a25a-2e5763396e52" localId="1">
+      <Kapitel id="id52306086-91ce-4c5d-8dfb-a9b10d3cc448" localId="1">
+        <ParagrafGruppe>
+          <Paragraf id="id93eeeea9-21a4-42f0-8b52-fd8092c392b3" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="ide78d5ca7-dcdc-4f52-bbc5-f04c72395574">
+              <Exitus>
+                <Linea>
+                  <Char>Efter § 21, stk. 1, i lov om skifte af dødsboer reguleres det beløb, der er nævnt i lovens § 18, stk. 1, hvert år pr. 1. januar med 2,0 pct. tillagt eller fratrukket tilpasningsprocenten for det pågældende finansår, jf. lov om en satsreguleringsprocent.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det regulerede beløb afrundes opad til det nærmeste hele kronebeløb, der kan deles med 1.000.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Reguleringen sker på grundlag af den på reguleringstidspunktet gældende beløbsgrænse før afrunding.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ide4565880-2709-4c36-9e6e-13ed3c99b4ab">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Tilpasningsprocenten for finansåret 2026 udgør 2,8, jf. § 2 i bekendtgørelse nr. 1056 af 25. august 2025 om satsreguleringsprocenten, tilpasningsprocenten og satstilpasningsprocenten for finansåret 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idaf0c851e-d9b1-4051-aaec-653380b13ac2" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id434d825e-8a0d-4380-8e85-e1eeb21daeb1">
+              <Exitus>
+                <Linea>
+                  <Char>Med virkning for dødsfald, der indtræder i perioden 1. januar 2026 - 31. december 2026, udgør beløbet i § 18, stk. 1, 55.000 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id7f50cd3b-5cd8-478b-9ac0-4eecbbfba5d6" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idbb010b58-f2d8-41c2-9342-878568c6b804">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id5bc2925c-c574-47d7-82d5-4e6dd030d748">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

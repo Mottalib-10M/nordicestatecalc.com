@@ -33,6 +33,8 @@ export interface Helpers {
   /** Le personnage d'exemple du site, valeurs du pays de la page. */
   ex: Exemple;
   today: string;
+  /** « Ce montant vaut jusqu'au … » pour un montant daté des paramètres (`H.P.arv.tvangsarvLoft`) ; `mois` = 12. */
+  valable: (liste: Array<{ from: string; v: number }>, mois?: number) => string;
 }
 
 export interface PageText {

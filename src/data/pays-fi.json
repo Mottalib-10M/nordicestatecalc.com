@@ -1,5 +1,5 @@
 {
- "_lisezmoi": "Suomi : règles et montants lus le 2026-11-26 sur finlex.fi (ajantasainen), vero.fi, dvv.fi et tuomioistuimet.fi.",
+ "_lisezmoi": "Suomi : règles et montants relus mot pour mot le 2026-11-26 sur finlex.fi (ajantasainen), vero.fi, dvv.fi, tuomioistuimet.fi et suomi.fi ; copies texte dans reports/sources-brut/fi/. Montants datés = listes {from, v} ; barème de perintövero = liste `asteikot` datée par jour de décès (PerVL 1349/2025 : l'ancien barème reste applicable si la verovelvollisuus a commencé avant le 1.1.2026).",
  "retrieved_at": "2026-11-26",
  "perinto": {
   "lakiosaAndel": 0.5,
@@ -7,16 +7,32 @@
   "verolleKk": 1,
   "lakiosaVaatimusKk": 6,
   "moiteKk": 6,
-  "todistajat": 2
+  "todistajat": 2,
+  "avioOikeusVanheneeVuotta": 10,
+  "vanhentuminenVoimaan": "2026-06-01",
+  "vanhentuminenAikaisintaan": "2031-06-01"
  },
  "avioero": {
   "harkintaKk": 6,
   "takarajaKk": 12,
   "erillaanVuotta": 2,
-  "hakemusmaksu": 240,
-  "jatkokasittely": 115
+  "_maksut": "OM asetus 1021/2024 : en vigueur du 1.1.2025 au 31.12.2027 (maksutKk = 36 mois) ; avant 2025 : montant non lu, l'outil ne chiffre pas.",
+  "maksutKk": 36,
+  "hakemusmaksu": [
+   {
+    "from": "2025-01-01",
+    "v": 240
+   }
+  ],
+  "jatkokasittely": [
+   {
+    "from": "2025-01-01",
+    "v": 115
+   }
+  ]
  },
  "avioehto": {
+  "_rekisterointi": "dvv.fi/avioehto, lu le 2026-11-26 : « Vuonna 2026: 87 euroa » ; 2027 non publié à cette date.",
   "rekisterointi": [
    {
     "from": "2026-01-01",
@@ -25,64 +41,132 @@
   ]
  },
  "valtuutus": {
-  "vahvistus": 138
+  "_vahvistus": "dvv.fi/edunvalvontavaltuutus, lu le 2026-11-26 : « Päätös edunvalvontavaltuutuksen vahvistamisesta maksaa 138 euroa. » ; la page ne donne pas d'année.",
+  "vahvistus": 138,
+  "luettu": "2026-11-26"
  },
  "perintovero": {
+  "_asteikot": "PerVL 13-14 § ; 1.1.2026 : laki 1349/2025 (alaraja 30 000 €), « Jos verovelvollisuus on alkanut ennen tämän lain voimaantuloa, sovelletaan tämän lain voimaan tullessa voimassa olleita säännöksiä » ; avant : laki 1320/2016 (voimaan 1.1.2017, alaraja 20 000 €). Les deux barèmes sont aussi sur vero.fi (perintöverolaskuri). Aucune modification du barème pour 2027 dans le texte consolidé lu le 2026-11-26 (286/2026 : 60 a § ; 1003/2026 : abroge 60 §).",
+  "_kynnys": "Alias du seuil du barème courant (= dernier asteikot[].kynnys), gardé pour src/content/home/en.ts (fichier partagé) ; les fichiers fi lisent asteikko(jour).kynnys.",
   "kynnys": 30000,
   "puolisovahennys": 90000,
   "alaikaisyysvahennys": 60000,
-  "luokka1": [
+  "asteikot": [
    {
-    "alaraja": 30000,
-    "vakio": 100,
-    "pros": 0.07
+    "from": "2017-01-01",
+    "kynnys": 20000,
+    "luokka1": [
+     {
+      "alaraja": 20000,
+      "vakio": 100,
+      "pros": 0.07
+     },
+     {
+      "alaraja": 40000,
+      "vakio": 1500,
+      "pros": 0.1
+     },
+     {
+      "alaraja": 60000,
+      "vakio": 3500,
+      "pros": 0.13
+     },
+     {
+      "alaraja": 200000,
+      "vakio": 21700,
+      "pros": 0.16
+     },
+     {
+      "alaraja": 1000000,
+      "vakio": 149700,
+      "pros": 0.19
+     }
+    ],
+    "luokka2": [
+     {
+      "alaraja": 20000,
+      "vakio": 100,
+      "pros": 0.19
+     },
+     {
+      "alaraja": 40000,
+      "vakio": 3900,
+      "pros": 0.25
+     },
+     {
+      "alaraja": 60000,
+      "vakio": 8900,
+      "pros": 0.29
+     },
+     {
+      "alaraja": 200000,
+      "vakio": 49500,
+      "pros": 0.31
+     },
+     {
+      "alaraja": 1000000,
+      "vakio": 297500,
+      "pros": 0.33
+     }
+    ]
    },
    {
-    "alaraja": 40000,
-    "vakio": 800,
-    "pros": 0.1
-   },
-   {
-    "alaraja": 60000,
-    "vakio": 2800,
-    "pros": 0.13
-   },
-   {
-    "alaraja": 200000,
-    "vakio": 21000,
-    "pros": 0.16
-   },
-   {
-    "alaraja": 1000000,
-    "vakio": 149000,
-    "pros": 0.19
-   }
-  ],
-  "luokka2": [
-   {
-    "alaraja": 30000,
-    "vakio": 100,
-    "pros": 0.19
-   },
-   {
-    "alaraja": 40000,
-    "vakio": 2000,
-    "pros": 0.25
-   },
-   {
-    "alaraja": 60000,
-    "vakio": 7000,
-    "pros": 0.29
-   },
-   {
-    "alaraja": 200000,
-    "vakio": 47600,
-    "pros": 0.31
-   },
-   {
-    "alaraja": 1000000,
-    "vakio": 295600,
-    "pros": 0.33
+    "from": "2026-01-01",
+    "kynnys": 30000,
+    "luokka1": [
+     {
+      "alaraja": 30000,
+      "vakio": 100,
+      "pros": 0.07
+     },
+     {
+      "alaraja": 40000,
+      "vakio": 800,
+      "pros": 0.1
+     },
+     {
+      "alaraja": 60000,
+      "vakio": 2800,
+      "pros": 0.13
+     },
+     {
+      "alaraja": 200000,
+      "vakio": 21000,
+      "pros": 0.16
+     },
+     {
+      "alaraja": 1000000,
+      "vakio": 149000,
+      "pros": 0.19
+     }
+    ],
+    "luokka2": [
+     {
+      "alaraja": 30000,
+      "vakio": 100,
+      "pros": 0.19
+     },
+     {
+      "alaraja": 40000,
+      "vakio": 2000,
+      "pros": 0.25
+     },
+     {
+      "alaraja": 60000,
+      "vakio": 7000,
+      "pros": 0.29
+     },
+     {
+      "alaraja": 200000,
+      "vakio": 47600,
+      "pros": 0.31
+     },
+     {
+      "alaraja": 1000000,
+      "vakio": 295600,
+      "pros": 0.33
+     }
+    ]
    }
   ]
  },
@@ -114,8 +198,8 @@
   "perintoverotaulukko": {
    "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/perintoverolaskuri/",
    "label": {
-    "fi": "Verohallinto – perintöverolaskuri ja perintöverotaulukko 1.1.2026 alkaen",
-    "en": "Finnish Tax Administration – inheritance tax calculator and scale from 1 January 2026"
+    "fi": "Verohallinto – perintöverolaskuri ja perintöverotaulukot (1.1.2026 alkaen ja 31.12.2025 asti)",
+    "en": "Finnish Tax Administration – inheritance tax calculator and scales (from 1 January 2026 and until 31 December 2025)"
    },
    "statut": "lu"
   },
@@ -128,7 +212,7 @@
    "statut": "lu"
   },
   "valtuutusDvv": {
-   "url": "https://dvv.fi/edunvalvontavaltuutus",
+   "url": "https://dvv.fi/edunvalvontavaltuutus-eli-tuen-tarpeen-ennakointi",
    "label": {
     "fi": "Digi- ja väestötietovirasto – edunvalvontavaltuutus",
     "en": "Digital and Population Data Services Agency – continuing power of attorney"
@@ -136,10 +220,98 @@
    "statut": "lu"
   },
   "karajaoikeusMaksut": {
-   "url": "https://tuomioistuimet.fi/fi/index/asiointijajulkisuus/maksut.html",
+   "url": "https://www.tuomioistuimet.fi/asiointi/maksut/",
    "label": {
     "fi": "Tuomioistuinlaitos – käräjäoikeuden maksut (avioeroasia)",
     "en": "Finnish courts – district court fees (divorce)"
+   },
+   "statut": "lu"
+  },
+  "hakemusmaksuAsetus": {
+   "url": "https://www.finlex.fi/fi/lainsaadanto/saadoskokoelma/2024/1021",
+   "label": {
+    "fi": "Oikeusministeriön asetus eräistä tuomioistuinten hakemusmaksuista vuosina 2025–2027 (1021/2024)",
+    "en": "Ministry of Justice Decree on certain court application fees in 2025–2027 (1021/2024)"
+   },
+   "statut": "lu"
+  },
+  "avioeroTuomioistuimet": {
+   "url": "https://www.tuomioistuimet.fi/asiat/perhe-ja-hakemusasiat/avioero/",
+   "label": {
+    "fi": "Tuomioistuinlaitos – avioero",
+    "en": "Finnish courts – divorce"
+   },
+   "statut": "lu"
+  },
+  "veroPerukirja": {
+   "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/perunkirjoitus_ja_perukirj/",
+   "label": {
+    "fi": "Verohallinto – perunkirjoitus ja perukirja",
+    "en": "Finnish Tax Administration – estate inventory and inventory deed"
+   },
+   "statut": "lu"
+  },
+  "veroPerinnonjako": {
+   "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/perinnonjako/",
+   "label": {
+    "fi": "Verohallinto – perinnönjako ja kuolinpesän lakkauttaminen",
+    "en": "Finnish Tax Administration – distribution of the estate"
+   },
+   "statut": "lu"
+  },
+  "veroValtakirja": {
+   "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/kuolinpesan-veroasioiden-hoito/valtakirja-kuolinpesan-veroasioiden-hoitoon/",
+   "label": {
+    "fi": "Verohallinto – valtakirja kuolinpesän veroasioiden hoitoon",
+    "en": "Finnish Tax Administration – power of attorney for an estate’s tax matters"
+   },
+   "statut": "lu"
+  },
+  "veroHallintaoikeus": {
+   "url": "https://www.vero.fi/henkiloasiakkaat/omaisuus/perinto/perunkirjoitus_ja_perukirj/hallintaoikeus/",
+   "label": {
+    "fi": "Verohallinto – hallintaoikeus perintöverotuksessa",
+    "en": "Finnish Tax Administration – right of possession in inheritance taxation"
+   },
+   "statut": "lu"
+  },
+  "suomifiPerunkirjoitus": {
+   "url": "https://www.suomi.fi/oppaat/laheisen-kuolema/vainajan-omaisuus/perunkirjoitus",
+   "label": {
+    "fi": "Suomi.fi – perunkirjoitus (opas vainajan läheiselle)",
+    "en": "Suomi.fi – the estate inventory (guide for relatives)"
+   },
+   "statut": "lu"
+  },
+  "suomifiKaytannonAsiat": {
+   "url": "https://www.suomi.fi/oppaat/laheisen-kuolema/kuolemantapauksen-sattuessa/kaytannon-asiat-kuolemantapauksessa",
+   "label": {
+    "fi": "Suomi.fi – käytännön asiat kuolemantapauksessa (pankki, laskut, vuokra)",
+    "en": "Suomi.fi – practical matters after a death (bank, bills, tenancy)"
+   },
+   "statut": "lu"
+  },
+  "suomifiKuolinpesa": {
+   "url": "https://www.suomi.fi/oppaat/laheisen-kuolema/vainajan-omaisuus/kuolinpesan-omaisuuden-hoitaminen",
+   "label": {
+    "fi": "Suomi.fi – kuolinpesän omaisuuden hoitaminen",
+    "en": "Suomi.fi – managing the estate’s property"
+   },
+   "statut": "lu"
+  },
+  "sukuselvitysDvv": {
+   "url": "https://dvv.fi/sukuselvitys",
+   "label": {
+    "fi": "Digi- ja väestötietovirasto – sukuselvitys",
+    "en": "Digital and Population Data Services Agency – family record (sukuselvitys)"
+   },
+   "statut": "lu"
+  },
+  "maakaari": {
+   "url": "https://www.finlex.fi/fi/lainsaadanto/1995/540",
+   "label": {
+    "fi": "Maakaari 540/1995, 2 luvun 3 § (finlex.fi)",
+    "en": "Finnish Code of Real Estate 540/1995, ch. 2 s. 3 (finlex.fi)"
    },
    "statut": "lu"
   }

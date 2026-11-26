@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idd4aa4e78-cda3-46f3-9363-88e1af4bbd0f" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="ida627bd5a-6af1-465b-bba9-8efedda03d81">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20260097705</AccessionNumber>
+    <DocumentId>DU000370</DocumentId>
+    <UniqueDocumentId>258769</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om størrelsen af gebyrer på det familieretlige område i 2027</DocumentTitle>
+    <Year>2026</Year>
+    <DiesSigni>2026-11-09</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2026-11-10</StartDate>
+    <EndDate REFid="submit_1">2026-11-11</EndDate>
+    <Status>Valid</Status>
+    <Number>977</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2026-11-10</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20190077329</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2019-08-07</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om børns forsørgelse</Ref_Text>
+    <Concerns id="concerns_2" />
+    <Ref_Accn REFid="concerns_2">A20230107429</Ref_Accn>
+    <Ref_Af REFid="concerns_2">2023-08-09</Ref_Af>
+    <Ref_Text REFid="concerns_2">Bekendtgørelse af navneloven</Ref_Text>
+    <Concerns id="concerns_3" />
+    <Ref_Accn REFid="concerns_3">A20260066929</Ref_Accn>
+    <Ref_Af REFid="concerns_3">2026-07-01</Ref_Af>
+    <Ref_Text REFid="concerns_3">Bekendtgørelse af adoptionsloven</Ref_Text>
+    <Concerns id="concerns_4" />
+    <Ref_Accn REFid="concerns_4">A20260066329</Ref_Accn>
+    <Ref_Af REFid="concerns_4">2026-07-01</Ref_Af>
+    <Ref_Text REFid="concerns_4">Bekendtgørelse af lov om ægteskabs indgåelse og opløsning</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Julie Grunnet Wang</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Henriette Braad Olesen</Signature>
+    <PlaceOfSignature>Socialministeriet</PlaceOfSignature>
+    <JournalNumber>Socialmin., j.nr. 2021-4946</JournalNumber>
+    <Ministry>Socialministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="ida6830178-81db-471a-af75-f0da79bff15a">
+    <Titel id="idc8069544-dc95-42d7-a492-10b947178c61">
+      <Linea>
+        <Char>Bekendtgørelse om størrelsen af gebyrer på det familieretlige område i 2027</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id88be774d-94d7-434d-893d-8b39872b61d2">
+    <Indledning id="id498aa041-1275-4c11-a281-d3d8a432fd1a">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 13, stk. 4, 2. pkt., og § 39, stk. 1, 3. pkt., i lov om ægteskabs indgåelse og opløsning, jf. lovbekendtgørelse nr. 663 af 1. juli 2026, § 17 a, stk. 1, 2. pkt., i lov om børns forsørgelse, jf. lovbekendtgørelse nr. 773 af 7. august 2019, § 25 a, stk. 1, i navneloven, jf. lovbekendtgørelse nr. 1074 af 9. august 2023, som ændret ved lov nr. 1687 af 30. december 2024, og § 15 c i adoptionsloven, jf. lovbekendtgørelse nr. 669 af 1. juli 2026, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="idc6a4a7df-24bc-499c-961c-45fa841dd380" localId="1">
+      <Kapitel id="id4eec8ab4-77af-4ded-b8a4-8e284cbbe79b" localId="1">
+        <ParagrafGruppe>
+          <Rubrica id="id74e83170-63f6-405a-bb5d-4baf6bd94c0a">
+            <Linea>
+              <Char formaChar="Italic">Gebyr i sager om prøvelse af ægteskabsbetingelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idbebac9a3-463a-408a-a491-c4083b9f68b4" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id59c7fb34-7183-4e44-b7cb-22230d3f0de5">
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for ansøgning om prøvelse af ægteskabsbetingelserne, jf. § 13, stk. 4, jf. stk. 3, i lov om ægteskabs indgåelse og opløsning, fastsættes til 2.100 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id5b47c705-f116-4e68-980b-e5b424b61711">
+            <Linea>
+              <Char formaChar="Italic">Gebyr i sager om separation og skilsmisse</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id843a40dc-524c-4904-b965-e05fc8778f9a" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="ida0800b3b-b74d-435a-ab38-b1354856a77d">
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for anmodning om separation og skilsmisse, jf. § 39, stk. 1 og 2, i lov om ægteskabs indgåelse og opløsning, fastsættes til 915 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idb8ba21c3-ee2b-4eb8-b48c-854079babe3d">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for afholdelse af vilkårsforhandling, jf. § 39, stk. 1 og 2, i lov om ægteskabs indgåelse og opløsning, fastsættes til 2.300 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id8805987b-ebbf-41b1-b66b-affacedf604a">
+            <Linea>
+              <Char formaChar="Italic">Gebyr i sager om ændring af børnebidrag</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id8aef61fb-27f9-40bd-992a-0bac6596f461" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idbf71705b-8137-4990-84c0-c273fde63fa6">
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for ansøgning om ændring af børnebidrag, jf. § 17 a, stk. 1 og 4, i lov om børns forsørgelse, fastsættes til 3.700 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idfa923e07-2bfa-4aee-afbf-8c5569493cb2">
+            <Linea>
+              <Char formaChar="Italic">Gebyr i sager om navneændring</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id41ba3634-09a0-4542-afed-f10efc055c46" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="idca3cd297-aaea-4e0c-b2a1-25766b047760">
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for ansøgning om ændring af navne, jf. § 25 a, stk. 1, i navneloven, udgør 654,88 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id3089f183-ac0d-439f-bcfa-8ab81e48f830">
+            <Linea>
+              <Char formaChar="Italic">Gebyr i sager om voksenadoption</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idcec48ad7-778d-485f-affc-dc0818a05f99" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="idec2bd83b-023d-4fe6-9486-8c398ddcdb37">
+              <Exitus>
+                <Linea>
+                  <Char>Gebyret for ansøgning om adoption af en person, der er fyldt 18 år, jf. § 15 c i adoptionsloven, udgør 3.284,20 kr.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id57c4593d-8985-4c61-a58f-5a4daac6a24a">
+            <Linea>
+              <Char formaChar="Italic">Ikrafttræden og overgangsbestemmelser</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idd043e61d-f5f7-44d9-aac1-eac5d588160d" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="idfd51ccf4-8fc6-4d20-b661-474abc97d686">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. januar 2027.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id46754a05-9b99-4304-8664-6280b339707a">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>§ 1, § 2, stk. 1, og §§ 3 og 4 finder ikke anvendelse for anmodninger og ansøgninger, der er indgivet før bekendtgørelsens ikrafttræden.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For sådanne anmodninger og ansøgninger betales det gebyr, der var fastsat i de regler, der var gældende på det tidspunkt, hvor anmodningen eller ansøgningen blev indgivet.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id41e0bf8e-3dc2-4293-8d99-b8aa7ded1fa3">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>§ 2, stk. 2, finder ikke anvendelse i sager, hvor en ægtefælle før bekendtgørelsens ikrafttræden efter § 38, stk. 1, nr. 1, i lov om ægteskabs indgåelse og opløsning har anmodet om vilkårsforhandling, eller hvor Familieretshuset før bekendtgørelsens ikrafttræden efter § 38, stk. 1, nr. 2, i lov om ægteskabs indgåelse og opløsning har indkaldt ægtefællerne til vilkårsforhandling.</Char>
+                </Linea>
+                <Linea>
+                  <Char>For afholdelse af vilkårsforhandling efter 1. pkt. betales det gebyr, der var fastsat i de regler, der var gældende på det tidspunkt, hvor anmodningen blev indgivet, henholdsvis hvor ægtefællerne blev indkaldt til vilkårsforhandling.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id8bdfa4b0-02cb-40d6-9257-b9666d4c0786">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>§ 5 finder ikke anvendelse for ansøgninger, der er indgivet før bekendtgørelsens ikrafttræden.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id191550ea-9248-4f65-9ad2-37e24d27a4b6">
+              <Explicatus>Stk. 5.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelse nr. 1442 af 26. november 2025 om størrelsen af gebyrer på det familieretlige område i 2026 ophæves.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id3e249c33-4e2c-4088-8e50-7552e854fd88">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

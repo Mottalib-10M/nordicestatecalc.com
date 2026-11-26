@@ -3,7 +3,8 @@ import * as se from '../engine/se';
 import * as no from '../engine/no';
 import * as dk from '../engine/dk';
 import * as fi from '../engine/fi';
-import { money, exemple, JN, N4 } from './_kit';
+import { money, exemple, JN, N4, valable, dateLongue } from './_kit';
+import { PP } from '../engine/params';
 import { BUILD_TODAY } from '../today';
 import { PAYS, PAYS_LISTE, type Pays } from '../pays';
 import type { MiniSpec } from '../mini-types';
@@ -42,13 +43,14 @@ export default (l: string): MiniSpec => ({
       const r = fi.perinto({ jaamisto: v.estate, puoliso: g, lapset: n });
       spouse = r.puoliso; child = r.perLapsi; reserved = r.lakiosa;
       tax = n ? fi.perintovero(child, 1).vero : 0;
-      note = g && n ? 'The spouse does not inherit but keeps possession of the shared home, and receives half of the marital property in the division.' : 'Inheritance tax follows the class I scale in force since 1 January 2026.';
+      note = g && n ? 'The spouse does not inherit but keeps possession of the shared home, and receives half of the marital property in the division.' : `Inheritance tax follows the class I scale that applies to deaths from ${dateLongue(fi.asteikko()!.from, l)}.`;
       src = 'Finnish Code of Inheritance ch. 2, 3 and 7; Inheritance and Gift Tax Act s. 14.';
     }
     return {
-      head: g ? ['The spouse inherits', kr(spouse)] : n ? ['Each child inherits', kr(child)] : ['To parents or siblings', kr(v.estate)],
-      rows: n ? [...(g ? [['Each child inherits now', kr(child)] as [string, string]] : []), ['A child’s reserved share against a will', kr(reserved)], ['Inheritance tax on one child’s share', kr(tax)]] : [],
-      note, sources: src,
+      head: g && !(n && spouse === 0) ? ['The spouse inherits', kr(spouse)] : n ? ['Each child inherits', kr(child)] : ['To parents or siblings', kr(v.estate)],
+      rows: n ? [...(g && spouse > 0 ? [['Each child inherits now', kr(child)] as [string, string]] : g ? [['The spouse inherits', 'nothing by law'] as [string, string]] : []), ['A child’s reserved share against a will', kr(reserved)], ['Inheritance tax on one child’s share', kr(tax)]] : [],
+      // Montants indexés (prisbasbelopp, G, seuils danois) : l'écran dit jusqu'à quand ils valent.
+      note: [note, p === 'se' ? valable(l, PP.se.prisbasbelopp) : p === 'no' ? valable(l, PP.no.G) : p === 'dk' ? valable(l, PP.dk.arv.suppleringsarv) : ''].filter(Boolean).join(' '), sources: src,
       go: [`All ${PAYS[p].nomEn} calculators →`, `/en/#${PAYS[p].segmentEn}`],
     };
   },

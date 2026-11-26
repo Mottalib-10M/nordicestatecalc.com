@@ -1,7 +1,100 @@
-# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : CONSTRUIT, phase de test à faire
+# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : CONSTRUIT ET RELU (2026-11-26), prêt pour la phase de test
 
 Idée n° 28 de `reports/niches-2026-11-25/SYNTHESE-IDEES.md` : succession, procuration, divorce, SE NO DK FI, langues locales + anglais.
 Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nordicinheritance.com, nordicfamilycalc.com ; rien acheté).
+
+## Relecture du 2026-11-26 (avant la phase de test) — ce qui suit prime sur les sections plus bas
+
+Build OK (100 pages), vitest **258 verts**, `check:statique` **EXIT 0** (journal `reports/nordicestatecalc-check-statique-2026-11-26.log` ;
+71 sources, 0 morte). Plan de test : `reports/PLAN-TEST.md` (cinq passages de captures, un par langue). Copies des textes
+officiels lus : `reports/sources-brut/<pays>/`. Rien n'a été vu dans un navigateur.
+
+### Les quatre points où la source avait contredit le plan : tous CONFIRMÉS, mot pour mot
+- **NO, témoins du testament** — arveloven § 42 (https://lovdata.no/dokument/NL/lov/2019-06-14-21) : « To vitner skal bevitne
+  underskriften ved at testator skriver under dokumentet eller vedkjenner seg underskriften mens vitnene sammen eller hver for
+  seg er til stede. » Pages testament (nb + en), accueil nb, outil d'accueil, tableau de l'accueil anglais alignés. La
+  fremtidsfullmakt garde SA règle (vergemålsloven § 81 : « til stede sammen ») ; ajouté partout l'oubli du § 81 al. 2 (le
+  conjoint, samboer, parents, enfants et petits-enfants du fullmektig ne peuvent pas être témoins).
+- **DK, plus de refleksionsperiode** — ægteskabsloven, LBK 663 du 1.7.2026 (https://www.retsinformation.dk/eli/lta/2026/663) :
+  § 29 « Ægtefæller har ret til separation eller skilsmisse, når de er enige om det » ; § 30 stk. 2 « … skilsmisse efter 6 måneders
+  separation » ; § 42 a « (Ophævet) » ; borger.dk : « Refleksionsperioden blev afskaffet den 1. juli 2020 ». Corrigé : les 6 mois
+  courent de la séparation (pas de la demande) ; l'arveret entre époux tombe dès la séparation (arveloven § 49).
+- **SE, förord** — ÄktB 7 kap. 3 § (https://data.riksdagen.se/dokument/sfs-1987-230.text) : « … gäller från äktenskapets
+  ingående, om det ges in till Skatteverket inom en månad från det att äktenskapet ingicks. I annat fall gäller
+  äktenskapsförordet först från och med den dag då det ges in till Skatteverket. » La note de l'outil ne donnait que le second cas : corrigée.
+- **FI, conjoint et enfants** — perintökaari 2:1, 3:1, 3:1 a (https://www.finlex.fi/fi/lainsaadanto/1965/40) : « Jos perittävä oli
+  naimisissa eikä häneltä ole jäänyt rintaperillistä, menee jäämistö eloonjääneelle puolisolle. » Toutes les pages fi + en, l'accueil
+  et les outils disent : le leski n'hérite pas, garde le logement, et l'ositus n'est pas un héritage. Le comparateur anglais
+  affichait « The spouse inherits 0 € » pour la Finlande : corrigé (« Each child inherits »).
+
+### Erreurs de droit trouvées en plus, et corrigées
+- SE : les enfants communs comptés comme dödsbodelägare (ÄB 18:1 al. 3 : ils ne le sont pas quand le conjoint hérite) ; ordre
+  des étapes (bouppteckning, dettes, bodelning, arvskifte : ÄB 23:1) ; « original + copie » du förord (Skatteverket : pas de copie) ;
+  outil gåva qui disait « köp » au-dessus de 85 %.
+- NO : la minstearv du conjoint ne peut PAS être retirée par testament (§ 10 al. 2) ; « les enfants n'héritent qu'au décès du
+  survivant » retiré ; mekling (§ 26) seulement pour §§ 20 et 22 ; ferme et forêt à trois quarts de la valeur (skatteloven § 9-7 (5)).
+- DK : tillægsboafgift des frères, sœurs, neveux et nièces supprimée pour les arv « afgiftspligtige i 2027 eller senere »
+  (lov 1000 du 17.11.2026, § 4 et § 12 stk. 5, https://www.retsinformation.dk/eli/lta/2026/1000) ; l'outil dødsbo donnait
+  « uskiftet bo » à un couple sans enfant ; il appliquait le seuil 2026 à un décès de 2022-2025 (lignes 2022-2025 lues et ajoutées).
+- FI : le barème 2026 de perintövero était appliqué à tout décès ; la loi 1349/2025 garde l'ancien barème (seuil 20 000 €) pour les
+  décès d'avant le 1.1.2026 : deux barèmes datés, l'outil demande la date ; prescription de l'avio-oikeus (AL 103 c §, 1.6.2026) ;
+  bien de remplacement et avioehto (AL 35 § 2 mom.) ; frais d'avioero : décret OM 1021/2024, valable du 1.1.2025 au 31.12.2027.
+
+### Phrases de procédure sans texte lu : retirées ou remplacées par une page officielle
+- SE : une dizaine de conseils retirés (banques, mäklare, « betala inga räkningar »…) ; remplacés par Skatteverket (« dödsboets
+  legitimationshandling … behövs ofta för att banker ska tillåta uttag »), domstol.se, lantmateriet.se.
+- NO : « uskifteattest que demandent les banques » et « stadfesting souvent exigée » retirés ; remplacés par vergemal.no
+  (« Enkelte aktører krever at fremtidsfullmakter stadfestes ») ; statsforvalteren.no illisible (404).
+- DK : « skifteretten contacte le proche » remplacé par dødsboskifteloven §§ 4 et 7 (« Skifteretten indkalder snarest muligt … den
+  afdødes nærmeste pårørende til et møde ») ; comptes bloqués : borger.dk ; domstol.dk illisible (403), tinglysningsretten.dk injoignable.
+- FI : conseils du perunkirjoitus confirmés par vero.fi et suomi.fi ou retirés ; liste des mentions de la valtakirja et
+  « exigences des banques » retirées ; l'outil valtakirja ne rédige plus rien et ne promet rien sur l'acceptation par une banque.
+
+### Montants 2027 (vérifiés le 2026-11-26)
+- Parus et en paramètres : prisbasbelopp SE 59 600 kr ; bundfradrag DK 403 700 kr, gave 83 000 kr ; gebyrs Familieretshuset 915 / 2 300 kr.
+- NON parus : DK seuils de l'arvelov et de la dødsboskiftelov (Lovtidende lu jusqu'au n° 1052 du 25.11 ; ils paraissent début
+  décembre) ; G norvégien au 1.5.2027 ; tinglysing ektepakt NO (1 417 kr, « gebyrene for 2026 ») ; avioehto DVV (87 €, « Vuonna 2026 »).
+- L'écran dit jusqu'à quand le chiffre vaut : `validite()` (`src/lib/engine/bareme.ts`), `valable()` (`_kit.ts`), `H.valable()` dans
+  les textes : « Beløpet gjelder til og med 30. april 2027 », « Beløbet gælder til og med 31. december 2026 » ; si la période est
+  finie sans montant suivant, la phrase le dit. Un décès ou une demande d'une année non publiée déclenche une alerte.
+  **À faire dès parution** : ajouter la ligne `from` dans `pays-dk.json` (décembre), `pays-no.json` (G : mai ; brreg : janvier), `pays-fi.json` (DVV).
+- Montants fixes sans année (SE 900 kr et 275 kr ; DK 1 475 kr depuis le 1.1.2025 ; FI 138 €) : l'écran dit « lu le 26.11.2026 ».
+- Le taux d'imposition norvégien des gains n'apparaît nulle part (non lu).
+
+### Langue, outils, charte, navigation
+- nb, da, fi relus phrase à phrase (sv aussi) : chapeaux « mot-clé : … » réécrits, « kr.. », rections finnoises, renvois de loi
+  calqués, registre. Pages de service et libellés communs relus (trois retouches).
+- Choix décisifs en boutons sans valeur d'avance (`ouiNon`) : 30 questions dans 16 outils. Restent réglés d'avance, et donc
+  signalés en avertissement par check-simulateurs : « marié » et le nombre d'enfants (personnage d'exemple annoncé), l'année du
+  décès ou de la demande (aujourd'hui), « décès depuis le 1.1.2026 » (fi-perinto).
+- Charte §10.5 refaite pour ne plus ressembler à nordicdebtcalc.com : **rouge nordique #BA0C2F** (en-tête, bandeau), **marine
+  #00205B** (titres, boutons, liens, chiffres), sombre #0A1633 (pied). AA par calcul : `node scripts/contraste-charte.mjs`
+  (blanc sur rouge 6,60:1 ; blanc sur marine 15,47:1 ; texte secondaire sur section teintée 6,26:1 ; pied 14,85:1). Favicon, logo,
+  icônes et images OG refaits. **À arbitrer par l'éditeur** : ce ne sont plus les couleurs de la Suède mais celles des drapeaux
+  norvégien et danois (le marine est aussi finlandais).
+- Défauts trouvés à la lecture du HTML : `logo.svg` était un mot-symbole 330 × 64 affiché en 32 × 32 dans l'en-tête (illisible) →
+  symbole carré ; les cinq images `og-<langue>.png` déclarées n'existaient pas → générées ; l'en-tête gardait les couleurs d'un
+  autre site (#14444A, #E8C547) ; quatre codes de langue (« SV NB DA FI ») dans l'en-tête mobile des accueils (débordement
+  probable à 390 px, sigles) → noms entiers en tête du menu ☰ ; « 4 G » non expliqué dans le tableau anglais.
+- Menu anglais : les 5 pages hors menu sont listées sur l'accueil anglais (cartes par pays) et dans le pied : vérifié dans `dist/en/index.html`.
+
+### À relire par un juriste humain
+- SE : garantie de 4 prisbasbelopp face aux särkullbarn (moteur) ; effet d'un testament sur la liste des délägare.
+- NO : base de la pliktdel quand il y a un conjoint ; point de départ de l'année de séparation ; § 26 modifié par la loi du
+  20.6.2025 nr. 40 (pas encore en vigueur) ; uskifte des samboere non traité.
+- DK : § 5 stk. 2 dit « arvelodden », l'outil dit « tvangsarv » ; traduction de « afgiftspligtig i 2027 » en date de décès ;
+  second gebyr après séparation ? ; skifteportal obligatoire depuis le 18.11.2026 (BEK 990 et 993/2026) non décrit.
+- FI : jour anniversaire inclus ou non dans le délai d'un an (AL 26 §) ; AL 103 b § 2 mom. points 1-3 non lus ; taux de la
+  classe II lus sur vero.fi seulement ; une loi de finances de décembre peut encore changer 2027.
+
+### Défauts de factory nouveaux
+- `typescript` absent des dépendances du gabarit : `npx tsc --noEmit` impossible.
+- `MiniSim` : les boutons de choix n'avaient aucun repère stable pour les gestes de capture (ajout local de `data-choix="<champ>-<valeur>"`).
+- `enBoutons` exige `choisir` : un choix court réglé d'avance (exemple annoncé) ne peut pas être rendu en boutons.
+- `check-simulateurs.py` : avertit aussi pour une liste d'années de 2 à 5 valeurs et n'affiche que 20 avertissements.
+- `generate-og-images.mjs` n'est appelé par aucun contrôle : des `og:image` absents du build passent `check:statique`.
+- `BaseLayout.astro` du gabarit : couleurs d'en-tête en dur (reste d'un autre site), `logo.svg` supposé carré sans le dire.
+- Le scratchpad commun est écrasé entre agents parallèles.
 
 ## Résultat
 - **99 pages** + 404 : 33 pages de contenu × 2 langues (langue du pays + anglais) = 66 ; 5 accueils ; 25 pages de service ; widget (en),
@@ -60,7 +153,7 @@ Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nord
 - Contenu à faire relire par un juriste nordique ; textes nb, da, fi écrits sans relecture d'un natif.
 
 ## Charte et identité
-- §10.5 : bloc CSS de la factory (repris d'anmeldekosten.de) aux couleurs de la Suède, pays principal : bleu #006AA7, jaune #FECC02,
+- (remplacé le 2026-11-26 par la charte rouge et marine, voir plus haut) §10.5 : bloc CSS de la factory (repris d'anmeldekosten.de) aux couleurs de la Suède, pays principal : bleu #006AA7, jaune #FECC02,
   sombre #0B2A40 ; échelle `accent` et `THEME_COLOR` alignées. **Non vérifié en navigateur** (contraste, 390 px, mode sombre).
   À arbitrer : nordicdebtcalc.com (même pays principal) est aussi en bleu.
 - §19.1 : favicon et logo redessinés (plein cadre, une tige qui se partage en deux = la succession), `gen-icons.mjs` lancé.

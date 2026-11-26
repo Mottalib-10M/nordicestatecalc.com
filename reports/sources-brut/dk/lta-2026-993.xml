@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id8ec6d03d-ed2d-495a-a301-0ef8392f25f2" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2025/08/19/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="iddf1b1d76-a997-4bf4-b059-42d30f6d8a67">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20260099305</AccessionNumber>
+    <DocumentId>AA015529</DocumentId>
+    <UniqueDocumentId>258660</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om anvendelse af domstolenes skifteportal</DocumentTitle>
+    <Year>2026</Year>
+    <DiesSigni>2026-11-11</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2026-11-13</StartDate>
+    <EndDate REFid="submit_1">2026-11-14</EndDate>
+    <Status>Valid</Status>
+    <Number>993</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2026-11-13</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20210180729</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_1">Bekendtgørelse af lov om skifte af dødsboer</Ref_Text>
+    <Concerns id="concerns_2" />
+    <Ref_Accn REFid="concerns_2">A20210180829</Ref_Accn>
+    <Ref_Af REFid="concerns_2">2021-09-03</Ref_Af>
+    <Ref_Text REFid="concerns_2">Bekendtgørelse af lov om ægtefælleskifte m.v.</Ref_Text>
+    <Concerns id="concerns_3" />
+    <Ref_Accn REFid="concerns_3">A20240116229</Ref_Accn>
+    <Ref_Af REFid="concerns_3">2024-11-09</Ref_Af>
+    <Ref_Text REFid="concerns_3">Bekendtgørelse af konkursloven</Ref_Text>
+    <Concerns id="concerns_4" />
+    <Ref_Accn REFid="concerns_4">A20250032129</Ref_Accn>
+    <Ref_Af REFid="concerns_4">2025-03-20</Ref_Af>
+    <Ref_Text REFid="concerns_4">Bekendtgørelse af lov om erhvervsdrivende fonde</Ref_Text>
+    <Concerns id="concerns_5" />
+    <Ref_Accn REFid="concerns_5">A20250033129</Ref_Accn>
+    <Ref_Af REFid="concerns_5">2025-03-20</Ref_Af>
+    <Ref_Text REFid="concerns_5">Bekendtgørelse af lov om aktie- og anpartsselskaber (selskabsloven)</Ref_Text>
+    <Concerns id="concerns_6" />
+    <Ref_Accn REFid="concerns_6">A20260063929</Ref_Accn>
+    <Ref_Af REFid="concerns_6">2026-07-02</Ref_Af>
+    <Ref_Text REFid="concerns_6">Bekendtgørelse af lov om visse erhvervsdrivende virksomheder (erhvervsvirksomhedsloven)</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Jacob Nielsen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Laila Lindemark</Signature>
+    <PlaceOfSignature>Domstolsstyrelsen</PlaceOfSignature>
+    <JournalNumber>Justitsmin.,\nDomstolsstyrelsen, j.nr. 26/20313</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+    <AdministrativeAuthority>Domstolsstyrelsen</AdministrativeAuthority>
+  </Meta>
+  <TitelGruppe id="idf643a640-be91-46e0-8653-7f4026c0fca6">
+    <Titel id="id00f263cc-ba55-4d66-aef0-93276a71bc42">
+      <Linea>
+        <Char>Bekendtgørelse om anvendelse af domstolenes skifteportal</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id9631ded6-e556-400f-8235-9902137cc8df">
+    <Indledning id="id5cefba87-78db-4f65-9f75-0259c89468f2">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 3 a, stk. 8-10  i lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, som ændret ved lov nr. 697 af 24. maj 2022, lov nr. 1464 af 10. december 2024 og lov nr. 1765 af 29. december 2025, § 8 d, stk. 10-12, i lov om aktie- og anpartsselskaber, jf. lovbekendtgørelse nr. 331 af 20. marts 2025, som ændret ved lov nr. 1765 af 29. december 2025, § 10 a i lov om erhvervsdrivende fonde, jf. lovbekendtgørelse nr. 321 af 20. marts 2025, som ændret ved lov nr. 1765 af 29. december 2025, § 5 d i lov om visse erhvervsdrivende virksomheder, jf. lovbekendtgørelse nr. 639 af 2. juli 2026, § 6 a, stk. 8-10 i konkursloven, jf. lovbekendtgørelse nr. 1162 af 9. november 2024, som ændret ved lov nr. 1765 af 29. december 2025, og § 8 a, stk. 8-10 i lov om ægtefælleskifte m.v., jf. lovbekendtgørelse nr. 1808 af 3. september 2021, som ændret ved lov nr. 1765 af 29. december 2025, fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id1677f299-f9db-40f5-8259-9ba9b2e7e3a6" localId="1">
+      <Kapitel id="id455731db-c7e3-497f-9656-59174d6b207f" localId="1">
+        <ParagrafGruppe>
+          <Rubrica id="id59d3c962-544c-470e-b2c0-0803d43cfd12">
+            <Linea>
+              <Char formaChar="Italic">Domstolenes skifteportal</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id0da61d63-c91c-48ac-9bab-9b58054bd5b6" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id2fd57de2-cbd7-4c1c-8f3a-65d243d097a2">
+              <Exitus>
+                <Linea>
+                  <Char>Domstolenes skifteportal er en digital selvbetjeningsløsning, som skal anvendes af alle aktører til behandling af sager om</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id269614cd-a167-4f14-89eb-8b4b2fac3824">
+                <Index>
+                  <Indentatio id="id5238977f-ccb8-4982-b9ff-b4982d197bae" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>skifte af dødsboer og skifte af en længstlevende ægtefælles del af fællesboet, herunder skifte af uskiftet bo, mens den længstlevende ægtefælle er i live,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id2764f243-970d-4ced-b83c-eecd39718e71" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>tvangsopløsning af kapitalselskaber, erhvervsdrivende fonde og virksomheder med begrænset ansvar, reassumption, udpegelse af vurderingsmænd og udnævnelse af granskningsmænd,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id8f1eb622-def7-4d2c-a52b-16d5e4223d6b" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id00470582-8742-459b-be1d-0606cedcb215" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>ægtefælleskifte m.v., jf. ægtefælleskiftelovens § 1.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="idfdc6451e-ad3c-410d-9c71-2ccab8cc1f83">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Enhver skriftlig meddelelse til skifteretten om sager nævnt i stk. 1, skal ske ved anvendelse af skifteportalen, medmindre skifteretten beslutter andet, jf. dødsboskiftelovens § 3 a, stk. 3-6, selskabslovens § 8 d, stk. 3-6, erhvervsvirksomhedslovens § 5 d, lov om erhvervsdrivende fonde § 10 a, konkurslovens § 6 a, stk. 3-6, ægtefælleskiftelovens § 8 a, stk. 3-6.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idaf18c72a-03d8-4b14-ba6e-8e4fce45e468">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Indgives en meddelelse eller et dokument til skifteretten ikke ved anvendelse af skifteportalen, anses meddelelsen eller dokumentet ikke for behørigt indgivet, medmindre skifteretten beslutter andet.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1acef9c7-ace8-472c-bb47-fcc506dbf62a">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For sager som nævnt i § 1, nr. 1, gælder, at fordringer eller krav mod afdøde, der gøres gældende over for boet, jf. dødsboskiftelovens § 10 a, stk. 1, 1. pkt., skal anmeldes på skifteportalen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det gælder også selvom fordringen eller kravet fremgår af en proformaopgørelse, der indgives på skifteportalen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id4ebdfc69-9d2a-42a5-905b-eb373940492e" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id574210cf-51b7-4732-8b6d-578b219caed0">
+              <Exitus>
+                <Linea>
+                  <Char>Domstolenes skifteportal tilgås på et websted, som Domstolsstyrelsen bestemmer.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Adgang til skifteportalen sker ved log-in med MitID eller tilsvarende elektronisk identifikationsordning eller via et API (Application Programming Interface), jf. stk. 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id38994856-3b43-403b-a85b-b1a80b17fead">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Domstolsstyrelsen kan tildele adgang til domstolenes skifteportal via API (Application Programming Interface) til en juridisk person, der ansøger om adgang.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Ansøgeren skal opfylde de vilkår, der er fastsat af Domstolsstyrelsen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd3172505-9827-4487-a47b-4bdbeb01562d">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Domstolsstyrelsen kan tilbagekalde API-adgangen, hvis ansøgeren ikke opfylder de vilkår, der er fastsat af Domstolsstyrelsen, jf. stk. 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="idd3096c20-2754-4a88-b3c7-61ebed504b52">
+            <Linea>
+              <Char formaChar="Italic">Teknisk nedbrud eller driftsforstyrrelse</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="idc03d0285-4920-4401-90ba-f81e93281962" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="id1055e1da-a591-4499-9d83-9b6736d2dd15">
+              <Exitus>
+                <Linea>
+                  <Char>Når der er teknisk nedbrud eller driftsforstyrrelser på domstolenes skifteportal, kan brugeren på anden vis sende en meddelelse eller et dokument til skifteretten, hvis</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id88d977ec-8a9f-4673-bd93-0df337ac2724">
+                <Index>
+                  <Indentatio id="id7bc6e0fd-facb-4479-8789-d09fe2d53607" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>brugeren har frist samme dag for at foretage den pågældende handling,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id900955b5-1d35-4d76-b6d2-1d09326eef58" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>klokken er mellem 15.00 og 23.59 på fristdagen, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id0404eab3-bf44-485d-b8dc-e88a1ed16405" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>det fremgår under driftsinfo på domstolenes hjemmeside, at der er identificeret et teknisk nedbrud eller driftsforstyrrelser, der endnu ikke er løst.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id4299631f-b0bb-491d-a092-eaecb2c3cd90">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Brugerens fremsendelse af meddelelsen eller dokumentet skal ske via sikker mail eller Digital Post.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Fremsendelsen skal ske til den skifteret, der behandler sagen.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Ved kære skal fremsendelse ske til den skifteret, hvis afgørelse kæres.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id7078b9f8-9e78-4ff6-9272-d66a55a194b8">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Skifteretten registrerer efterfølgende i relevant omfang meddelelsen eller dokumentet på domstolenes skifteportal.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="ida13bda77-78ef-4f78-afbb-243df9d9d936">
+            <Linea>
+              <Char formaChar="Italic">Behandling af personoplysninger</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id94eaa37b-cbcb-460d-ade9-19572f683f6b" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id814bce9a-c052-4812-a82b-377c10c68309">
+              <Exitus>
+                <Linea>
+                  <Char>En person, som skifteretten udnævner som likvidator, udpeger som bobestyrer, bobehandler eller kurator, beskikker som rekonstruktør eller tillidsmand eller antager som medhjælper,</Char>
+                </Linea>
+              </Exitus>
+              <Exitus>
+                <Linea>
+                  <Char>skal på domstolenes skifteportal have en profil med oplysninger om vedkommende og skal oplyse sit personnummer til skifteretten med henblik på entydig identifikation.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Profilerne indgår i et register.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idfea4f29a-0177-4c87-b9af-dd81fd38aeb8" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="id6c01a03c-fc4a-45ee-b835-57958869d9de">
+              <Exitus>
+                <Linea>
+                  <Char>I dødsboskiftesager udstiller skifteretten oplysninger om afdødes navn, adresse på tidspunktet for dødsfaldet samt fødsels- og dødsdato til en bruger, der foretager log-in og fremsøger boet efter en afdød på domstolenes skifteportal.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Hvis afdøde har registreret navne- og adressebeskyttelse i Det Centrale Personregister, udstilles adressen ikke, så længe beskyttelsen er gældende i Det Centrale Personregister.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1c42795b-24ed-4ed2-bf46-4204554edd05">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Efter at skifteretten har udleveret et bo efter en afdød, udstiller skifteretten oplysninger om navn, adresse, e-mailadresse og telefonnummer på boets kontaktperson eller bobestyrer til en bruger, der foretager log-in og fremsøger boet på domstolenes skifteportal, jf. dog stk. 3.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id1c1896c6-5f4c-473e-a483-77a7039305ba">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Har skifteretten udlagt et bo som boudlæg, udstiller skifteretten oplysninger om navn, adresse, e-mailadresse og telefonnummer på boets kontaktperson på domstolenes skifteportal til en bruger, der har givet oplysning om besiddelse af afdødes effekter, anmeldt tilgodehavender, der tilfalder boet, anmeldt en fordring eller et krav med pant eller anden sikkerhed eller anmeldt et krav vedrørende begravelsesudgifter.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id11cf829f-7754-4ebf-bbd5-ac8cac2e6ef5" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="idceaa1f79-d50a-4e61-af6b-587852029080">
+              <Exitus>
+                <Linea>
+                  <Char>I sager om forebyggende rekonstruktion, rekonstruktion, konkurs og gældssanering udstiller skifteretten skyldners navn til en bruger, der foretager log-in på domstolenes skifteportal og fremsøger sagen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id163e64fe-0620-42dc-80b4-0c4b013cd87c">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>I sager om tvangsopløsning, forebyggende rekonstruktion, rekonstruktion, konkurs og gældssanering udstiller skifteretten på domstolenes skifteportal oplysninger om likvidator, rekonstruktør, kurator eller medhjælper, når en bruger foretager log-in og fremsøger sagen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+        <ParagrafGruppe>
+          <Rubrica id="id5f26edc1-e1ac-4eb0-90fd-e61e30d981ef">
+            <Linea>
+              <Char formaChar="Italic">Ikrafttrædelse</Char>
+            </Linea>
+          </Rubrica>
+          <Paragraf id="id6ac09855-2ed1-4621-9353-2302115ac81d" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="idf52e687e-1570-4890-9395-9c3a93bce7f9">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 18. november 2026.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id273e594a-02cd-4c0d-a13d-694396526892">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Følgende bekendtgørelser ophæves:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id10534b02-14ab-46f0-b26d-e9d154ef89ef">
+                <Index>
+                  <Indentatio id="id7a1854d4-dd21-49d3-95f4-0dc1cf2e544a" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Bekendtgørelse nr. 1708 af 11. december 2023 om anvendelse af domstolenes skifteportal i sager om dødsboskifte.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id072a7068-1b5f-46f8-89b5-93377ffd4371" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Bekendtgørelse nr. 256 af 13. marts 2024 om anvendelse af domstolenes skifteportal i sager om tvangsopløsning af kapitalselskaber, erhvervsdrivende fonde og virksomheder med begrænset ansvar.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id3668c0b8-5832-4cad-8374-0880999bf3fb">
+    <UnderskriftStedDato />
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

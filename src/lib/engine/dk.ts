@@ -1,8 +1,12 @@
 /** Danmark : fonctions pures (arveloven, dødsboskifteloven, boafgiftsloven, lov om ægtefællers økonomiske forhold,
  *  ægteskabsloven). Montants en DKK, paramètres de data/pays-dk.json (lus le 2026-11-26). */
 import P from '../../data/pays-dk.json';
-import { enVigueur, plusMois } from './bareme';
-const v = (l: Array<{ from: string; v: number }>, jour: string) => enVigueur(l, jour).v;
+import { enVigueur, plusMois, validite } from './bareme';
+type Liste = Array<{ from: string; v: number }>;
+const v = (l: Liste, jour: string) => enVigueur(l, jour).v;
+/** Le montant de ce jour est-il dans les paramètres ? Faux avant la première ligne, ou après la fin de la dernière
+ *  période annuelle sans ligne suivante publiée : l'outil doit alors le dire au lieu de montrer un autre millésime. */
+export const connu = (l: Liste, jour: string) => jour >= l[0].from && !validite(l, jour).perime;
 export const tvangsarvLoft = (jour: string) => v(P.arv.tvangsarvLoft, jour);
 export const suppleringsarv = (jour: string) => v(P.arv.suppleringsarv, jour);
 export const bundfradrag = (jour: string) => v(P.boafgift.bundfradrag, jour);
@@ -49,7 +53,9 @@ export function ligedeling(a: { formue: number; gaeld: number; saereje: number }
   const halv = (na + nb) / 2;
   return { a: halv + a.saereje, b: halv + b.saereje, aBetalerB: na - halv };
 }
-/** Skilsmisse (ægteskabsloven §§ 29, 30, 32) : d'accord → tout de suite ; sinon séparation puis 6 mois ; gebyr daté. */
+/** Skilsmisse (ægteskabsloven §§ 29, 30, 32 ; § 42 a abrogé : plus de délai de réflexion) : d'accord → sans délai ;
+ *  sinon séparation, puis droit au divorce après 6 mois DE SÉPARATION (`dato` = jour de la séparation) ; gebyr daté
+ *  par le jour de la demande (BEK gebyrer, § 6, stk. 2). */
 export function skilsmisse(dato: string, enige: boolean, vilkaarsforhandling: boolean) {
   const s = P.skilsmisse;
   return { tidligst: enige ? dato : plusMois(dato, s.separationManeder), gebyr: v(s.gebyr, dato) + (vilkaarsforhandling ? v(s.vilkaarsforhandling, dato) : 0) };

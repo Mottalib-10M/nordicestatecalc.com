@@ -1,0 +1,3252 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="idb9857879-292b-4e50-b487-18733418bf7e" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2016/09/26/BEKH.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="idebef5ff0-98e0-46f7-a6a2-66097eea2ef4">
+    <DocumentType>BEK H#LOKDOK04</DocumentType>
+    <Rank>B</Rank>
+    <AccessionNumber>B20170101805</AccessionNumber>
+    <DocumentId>AA010267</DocumentId>
+    <UniqueDocumentId>192452</UniqueDocumentId>
+    <DocumentTitle>Bekendtgørelse om fremtidsfuldmagter</DocumentTitle>
+    <Year>2017</Year>
+    <DiesSigni>2017-08-23</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2017-08-31</StartDate>
+    <EndDate REFid="submit_1">2024-12-14</EndDate>
+    <Status>Valid</Status>
+    <Number>1018</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2017-08-31</DiesEdicti>
+    <Concerns id="concerns_1" />
+    <Ref_Accn REFid="concerns_1">A20160061830</Ref_Accn>
+    <Ref_Af REFid="concerns_1">2016-06-08</Ref_Af>
+    <Ref_Text REFid="concerns_1">Lov om fremtidsfuldmagter</Ref_Text>
+    <Change id="change_1" />
+    <Ref_Accn REFid="change_1">B20190032205</Ref_Accn>
+    <Ref_Af REFid="change_1">2019-03-26</Ref_Af>
+    <Ref_Text REFid="change_1">Bekendtgørelse om ændring af bekendtgørelse om fremtidsfuldmagter</Ref_Text>
+    <Change id="change_2" />
+    <Ref_Accn REFid="change_2">B20240154705</Ref_Accn>
+    <Ref_Af REFid="change_2">2024-12-09</Ref_Af>
+    <Ref_Text REFid="change_2">Bekendtgørelse om ændring af bekendtgørelse om fremtidsfuldmagter</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">Søren Pape Poulsen</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Helene Bendtsen</Signature>
+    <PlaceOfSignature>Justitsministeriet</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2016-709-0779</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="ide0232769-6dcc-4944-a61e-ea8b1f9d3140">
+    <Titel id="idb16ad0eb-533d-4902-b339-8a80e9bbded7">
+      <Linea>
+        <Char>Bekendtgørelse om fremtidsfuldmagter</Char>
+      </Linea>
+    </Titel>
+  </TitelGruppe>
+  <DokumentIndhold id="id0b011d45-2046-4fd9-a5ee-8337a1215d64">
+    <Indledning id="id862f803b-4b07-44b5-8b30-70622598ffea">
+      <Exitus>
+        <Linea>
+          <Char>I medfør af § 3, stk. 4, § 8, § 19, § 28 og § 30 i lov nr. 618 af 8. juni 2016 om fremtidsfuldmagter og efter forhandling med børne- og socialministeren fastsættes:</Char>
+        </Linea>
+      </Exitus>
+    </Indledning>
+    <Afsnit id="id4428de24-746b-49d3-bb16-ef3da19fff33" localId="1">
+      <Kapitel id="idc81edbfb-5152-467a-9e91-d319851b61e0" localId="1">
+        <Explicatus>Kapitel 1</Explicatus>
+        <Rubrica id="ida5e1fca0-8d54-43b6-9743-73e8f87ed8f2">
+          <Linea>
+            <Char>Oprettelse af fremtidsfuldmagt</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id066b6aaf-acd7-4a06-8e03-b15e412a92a8" localId="1">
+            <Explicatus>§ 1.</Explicatus>
+            <Stk id="id43d79946-d45f-4dfc-aef7-8870802091ab">
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmagt oprettes digitalt i Fremtidsfuldmagtsregisteret via Tinglysningsrettens internetportal, jf. dog §§ 3-5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ide139860c-9894-426f-bf71-3ce84a2f0c97">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved oprettelse i Fremtidsfuldmagtsregisteret skal følgende oplysninger registreres:</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="idb30b8a77-b0f6-4120-a2e1-d1437b050420">
+                <Index>
+                  <Indentatio id="id0d5d0c1e-3d51-480c-8a8c-18bfab9f8f9c" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Fuldmagtsgivers navn og personnummer.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="iddb7d9df7-3473-4037-b1d0-def7553d1c95" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Fremtidsfuldmægtigenes navne og personnumre.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idd9202c14-c11e-449c-af93-8596413e451b" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Eventuelle subsidiære fremtidsfuldmægtiges navne og personnumre.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id3098dccb-c9aa-49fc-bf73-6e6d90ea0cab" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>Fremtidsfuldmagtens indhold (tekst).</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id63df6b54-76a7-43b8-8949-e3b6eae97670">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>For hver fuldmagtsgiver kan der alene være oprettet én fremtidsfuldmagt i Fremtidsfuldmagtsregisteret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id0db04a2f-8182-480a-87c5-445eead4ef8f">
+              <Explicatus>Stk. 4.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Oprettelse af en fremtidsfuldmagt afvises, hvis betingelserne i stk. 1-3 ikke er opfyldt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="iddcda53e6-af5f-4521-bd44-c05239346b14" localId="2">
+            <Explicatus>§ 2.</Explicatus>
+            <Stk id="id7aa28be2-bd2a-4381-b7b5-81631215c313">
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmagt skal for at være gyldig være underskrevet digitalt og vedkendes for en notar, jf. dog §§ 3-5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ida294e2df-8e0b-454c-ba33-630def199d88">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Notarvedkendelsen skal ske inden 6 måneder fra fremtidsfuldmagtens oprettelse i Fremtidsfuldmagtsregistret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="ida22446a8-170a-44bd-aece-08aeb78080b6" localId="3">
+            <Explicatus>§ 3.</Explicatus>
+            <Stk id="idee629c7d-dcf0-46d6-bbf1-aff72a4be554">
+              <Exitus>
+                <Linea>
+                  <Char>Personer, der er fritaget for kravet om at modtage digital post fra det offentlige, jf. bekendtgørelse om fritagelse af fysiske personer fra tilslutning til Offentlig Digital Post m.v., kan oprette en papirbaseret fremtidsfuldmagt efter reglerne i §§ 4-5.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id88753832-cf4e-432e-b509-b5cfe29a2027" localId="4">
+            <Explicatus>§ 4.</Explicatus>
+            <Stk id="id1f0261c1-1c6b-414c-aa68-5d12eabc6f90">
+              <Exitus>
+                <Linea>
+                  <Char>En papirbaseret fremtidsfuldmagt skal indgives og underskrives ved personligt fremmøde hos Statsforvaltningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id9c098b14-9a95-4414-a618-e92e2d4a537a">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Ved indgivelse efter stk. 1 skal fuldmagtsgiveren til Statsforvaltningen, jf. den blanket, der er optrykt som bilag 3, skriftligt oplyse om</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id561dd6e4-e748-406a-83b8-60a68d1f8434">
+                <Index>
+                  <Indentatio id="idf81f2de3-4cd4-4b0c-9e94-a2c3877563db" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fuldmagtsgivers navn og personnummer,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idbd013cda-9451-45d1-920b-7ca5698d1bbe" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fremtidsfuldmægtigenes navne og personnumre,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id243f9f0e-2471-47ab-9cbd-740de6ea5738" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>eventuelle subsidiære fremtidsfuldmægtiges navne og personnumre, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id8cf691e8-c980-4925-937a-22d2ad5a40c2" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fuldmagtens indhold (tekst).</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id6ae0d9d8-d42a-498d-963e-8c959b2d9fb0" localId="5">
+            <Explicatus>§ 5.</Explicatus>
+            <Stk id="id2874f741-b007-40b2-b9e1-e606b3bafc33">
+              <Exitus>
+                <Linea>
+                  <Char>En papirbaseret fremtidsfuldmagt skal ved indgivelsen vedkendes for Statsforvaltningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idb8edd600-d41b-435f-9382-7b7d60f69037">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Statsforvaltningen påser fuldmagtsgiverens identitet, at fuldmagtsgiveren er i stand til fornuftmæssigt at oprette fremtidsfuldmagten, og at oprettelsen er udtryk for den pågældendes egen beslutning.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8dd97648-f519-4923-9079-5cbc43084322" localId="6">
+            <Explicatus>§ 6.</Explicatus>
+            <Stk id="id19d956bc-8c67-4c7e-b1c6-a2aa037666f4">
+              <Exitus>
+                <Linea>
+                  <Char>Ved manglende opfyldelse af §§ 4-5 afviser Statsforvaltningen fremtidsfuldmagten.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idea3ebe33-c88d-4c62-b9f4-4b8cabe924f9" localId="7">
+            <Explicatus>§ 7.</Explicatus>
+            <Stk id="ide3f71768-0813-4628-a95a-a9f294671f36">
+              <Exitus>
+                <Linea>
+                  <Char>Statsforvaltningen registrerer og påtegner fremtidsfuldmagter oprettet efter §§ 3-5 i Fremtidsfuldmagtsregisteret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id5996d749-cd9d-4319-b8c9-c41fe4e8cfe7" localId="8">
+            <Explicatus>§ 8.</Explicatus>
+            <Stk id="id3de2154b-f156-4abb-9ca4-cdda1fe89c01">
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmagt oprettet i overensstemmelse med §§ 3-7 er gyldigt oprettet på det tidspunkt, hvor den er registreret og påtegnet af Statsforvaltningen i Fremtidsfuldmagtsregisteret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id11bfb5d3-4d6a-4367-8ca5-d9b40fc86001" localId="2">
+        <Explicatus>Kapitel 2</Explicatus>
+        <Rubrica id="idde280f63-5ed9-4758-a3d5-27382c3cc964">
+          <Linea>
+            <Char>Adgang til Fremtidsfuldmagtsregisteret</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id8308d804-b72d-49c5-924b-e3b9749037ae" localId="9">
+            <Explicatus>§ 9.</Explicatus>
+            <Stk id="id286be137-afa2-44a8-9000-2621ae1122b6">
+              <Exitus>
+                <Linea>
+                  <Char>Fremtidsfuldmagter oprettet i Fremtidsfuldmagtsregisteret er ikke offentligt tilgængelige.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idfb454ae3-9461-4408-8ad3-5bc1af9b2bf0">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Fuldmagtsgiveren, Statsforvaltningen og domstolene har adgang til Fremtidsfuldmagtsregisteret.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="ida2278fd3-a449-4d23-9bca-38eadd75325e" localId="3">
+        <Explicatus>Kapitel 3</Explicatus>
+        <Rubrica id="idc81a9add-d4c8-4d7c-82cd-6e899b55bd66">
+          <Linea>
+            <Char>Ikraftsættelse af fremtidsfuldmagt</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id9c110481-5c66-4cb9-9240-f650e7004963" localId="10">
+            <Explicatus>§ 10.</Explicatus>
+            <Stk id="id09eea6a8-80a7-45ea-8c68-1cc737d9c645">
+              <Exitus>
+                <Linea>
+                  <Char>Anmodning om ikraftsættelse af en fremtidsfuldmagt indgives til Statsforvaltningen af fuldmagtsgiveren eller af fremtidsfuldmægtigen eller fremtidsfuldmægtigene i forening ved brug af den af Statsforvaltningen anviste blanket om ikraftsættelse af fremtidsfuldmagter, jf. den blanket, der er optrykt som bilag 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idec39f69d-42b9-41bb-a7d0-1e29310f500c" localId="11">
+            <Explicatus>§ 11.</Explicatus>
+            <Stk id="id6478e6a0-01db-4c55-8d41-eebc774d65df">
+              <Exitus>
+                <Linea>
+                  <Char>En anmodning om ikraftsættelse af en fremtidsfuldmagt skal indeholde oplysninger om</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id018482bb-0b0a-4515-abf1-8abd58b57dee">
+                <Index>
+                  <Indentatio id="idf3caba03-3d96-4615-9bcf-1e0742a317b6" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fuldmagtsgiverens navn og personnummer,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id1b12b9a9-a746-4490-b930-21ccc5f55ae7" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fremtidsfuldmægtigenes navne og personnumre,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="ided13a3f3-53c5-4fe8-88c1-99a4ba4e43f0" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>begrundelse for anmodning om ikraftsættelse, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id7862104a-65e1-4c3f-8fd3-8c70cc8219ce" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fuldmagtsgivers holdning til anmodningen.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+            <Stk id="id71e1e871-a7bd-46ec-866f-328b2b2b0a41">
+              <Explicatus>Stk. 2. </Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En anmodning som nævnt i stk. 1 skal vedlægges en erklæring på tro og love, jf. § 5, stk. 3, i lov om fremtidsfuldmagter.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="iddb4b57a9-d948-4b7f-bb5e-880325d8192d">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En anmodning som nævnt i stk. 1 skal vedlægges en lægeerklæring, når dette følger af reglerne i § 5, stk. 1 og 2, i lov om fremtidsfuldmagter.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id7ee80c89-d416-405a-83e6-c95f8c84deb6" localId="12">
+            <Explicatus>§ 12.</Explicatus>
+            <Stk id="id22f6103f-4d36-4fc7-888b-fcf644d11276">
+              <Exitus>
+                <Linea>
+                  <Char>Indgivelse af en anmodning om ikraftsættelse af en fremtidsfuldmagt skal ske efter reglerne i kapitel 6.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id46aac022-ad24-4c49-b7d3-31b9d8134fb0">
+              <Explicatus>Stk. 2. </Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Statsforvaltningen kan afvise at behandle anmodninger om ikraftsættelse af fremtidsfuldmagter, der ikke er indgivet i overensstemmelse med reglerne i kapitel 6.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idaa6717d1-f6e0-46c6-a9d5-f014339a2713" localId="13">
+            <Explicatus>§ 13.</Explicatus>
+            <Stk id="id012f8368-b427-420c-ada3-3f2bee452602">
+              <Exitus>
+                <Linea>
+                  <Char>Statsforvaltningen træffer afgørelse om at sætte en fremtidsfuldmagt i kraft.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id3ba9235e-8565-40d9-962d-1babc00f51da">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Afgørelse efter stk. 1 har virkning fra det tidspunkt, hvor afgørelsen tinglyses i Personbogen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id5b681394-5e1c-4334-a717-0f39c073c1a7" localId="4">
+        <Explicatus>Kapitel 4</Explicatus>
+        <Rubrica id="ida0f3041a-fa9f-4417-aa8f-63df8a726f7c">
+          <Linea>
+            <Char>Lægeerklæring</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="idb123ea5e-e346-4e8a-a1cf-dcbcf8457ecc" localId="14">
+            <Explicatus>§ 14.</Explicatus>
+            <Stk id="id3fdcb00d-53af-4fcd-b503-debb523563d1">
+              <Exitus>
+                <Linea>
+                  <Char>Til brug for indgivelse af anmodning om ikraftsættelse af en fremtidsfuldmagt kan den, der er udpeget som fremtidsfuldmægtig, sammen med fuldmagtsgiveren eller om nødvendigt fuldmagtsgiverens nærmeste pårørende anmode fuldmagtsgiverens læge om at udarbejde en lægeerklæring om, hvorvidt fuldmagtsgiveren som følge af sygdom, svækket mental funktion eller helbred el.lign ikke længere har evne til at varetage sine forhold inden for de områder, som er omfattet af fuldmagten.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id4c605578-7ad2-4ac9-b624-0093e24cc473">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Hvor flere personer er udpeget som fremtidsfuldmægtige, kan hver fremtidsfuldmægtig og om nødvendigt en subsidiær fremtidsfuldmægtig rekvirere lægeerklæringen efter bestemmelsen i stk. 1.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id1147ec1f-9549-4e6f-ba38-1a3f9fd4410e" localId="15">
+            <Explicatus>§ 15.</Explicatus>
+            <Stk id="id63e8d40b-30f5-4199-8601-22a87dd1bf26">
+              <Exitus>
+                <Linea>
+                  <Char>Lægeerklæringen, jf. den blanket, der er optrykt som bilag 1, skal så vidt muligt indeholde oplysninger om</Char>
+                </Linea>
+              </Exitus>
+              <Exitus id="id7b034026-f471-4df4-8498-2b5bce9bd072">
+                <Index>
+                  <Indentatio id="id6616f0b9-204f-4d33-86e3-8be3916b4107" formaInd="Nummer">
+                    <Explicatus>1)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>fuldmagtsgiverens helbredsmæssige tilstand, herunder diagnose,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id3b8ea38a-8692-4dc0-8943-33d71289bf2e" formaInd="Nummer">
+                    <Explicatus>2)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>forløbet af den forudgående helbredsmæssige svækkelse,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id716f736b-c6f7-4949-b55c-03f18a695782" formaInd="Nummer">
+                    <Explicatus>3)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>hvordan de helbredsmæssige forhold skønnes konkret at påvirke fuldmagtsgivers mulighed for at varetage sine forhold,</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="id6abe0d79-f6f2-4233-9512-dd012bbbe37b" formaInd="Nummer">
+                    <Explicatus>4)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>hvorvidt fuldmagtsgiveren ud fra en rent lægelig vurdering har evne til at varetage sine økonomiske og personlige forhold, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio id="idf8604201-c658-4d36-90ed-077c594dd59f" formaInd="Nummer">
+                    <Explicatus>5)</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>hvorvidt fuldmagtsgiveren som følge af sin helbredstilstand er i stand til at forstå betydningen af fremtidsfuldmagtens ikraftsættelse.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id97c66f3e-f0c7-4d22-accb-891a80a1972e" localId="16">
+            <Explicatus>§ 16.</Explicatus>
+            <Stk id="idffffbcd7-06cd-43a2-a0d6-2427148febf4">
+              <Exitus>
+                <Linea>
+                  <Char>Udgifter forbundet med rekvisition af lægeerklæring afholdes af den fremtidsfuldmægtig, der har rekvireret lægeerklæringen, jf. dog stk. 2.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id72a240cd-4557-4575-a7a8-184187b77128">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmægtig vil kunne få dækket udgifterne til rekvisition af lægeerklæring af fuldmagtsgiverens midler, når fremtidsfuldmagten er sat i kraft, jf. § 17 i lov om fremtidsfuldmagter.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="idad9efc19-6749-4e06-ad0a-da68ae9c5159" localId="5">
+        <Explicatus>Kapitel 5</Explicatus>
+        <Rubrica id="id0bb0d4fa-05e1-4b76-a887-593717821685">
+          <Linea>
+            <Char>Underretning</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id756d03d9-6dd0-4aab-8706-d7080b4a6ef8" localId="17">
+            <Explicatus>§ 17.</Explicatus>
+            <Stk id="id14577c29-ec0f-4ffd-ae07-e8dd185df1a7">
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmægtig, der frasiger sig hvervet som fremtidsfuldmægtig, efter at fremtidsfuldmagten er sat i kraft, har pligt til uden unødigt ophold at underrette Statsforvaltningen herom.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="id992d79dc-9785-40e9-ad5b-fb671d3a4877">
+              <Explicatus>Stk. 2.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En fremtidsfuldmægtig, herunder om nødvendigt en subsidiær fremtidsfuldmægtig, har pligt til uden unødigt ophold at underrette Statsforvaltningen, hvis fremtidsfuldmægtigen bliver bekendt med, at en af fuldmagtsgiverens øvrige fremtidsfuldmægtige enten er underlagt værgemål, har oprettet en fremtidsfuldmagt, som sættes i kraft, eller er afgået ved døden efter fremtidsfuldmagtens ikraftsættelse.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id8b53770d-7635-4eaa-ab76-a5a33af6ece5" localId="18">
+            <Explicatus>§ 18.</Explicatus>
+            <Stk id="idfb708e5a-c8a2-4fd4-8f24-ab14b7b77202">
+              <Exitus>
+                <Linea>
+                  <Char>Statsforvaltningen underretter fuldmagtsgiveren, fremtidsfuldmægtigene, herunder subsidiære fremtidsfuldmægtige, en eventuel tredje part, som fuldmagtgiveren har givet indseende efter § 2, stk. 3, i lov om fremtidsfuldmagter, og andre berørte parter, som er anført i anmodningen om ikraftsættelse, om afgørelser om ikraftsættelse af en fremtidsfuldmagt efter § 13, og om afgørelser om tilbagekaldelse, ændring eller ophør af en fremtidsfuldmagt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id77d2188c-7f47-4c54-83b3-8daf0815bd63" localId="19">
+            <Explicatus>§ 19.</Explicatus>
+            <Stk id="id7ae0d0d6-f7c3-4e70-918c-6307886e46c1">
+              <Exitus>
+                <Linea>
+                  <Char>Underretning i henhold til dette kapitel sker efter reglerne i kapitel 6.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id0f3c12e9-26d1-49e8-bf32-8d1ab0dabeee" localId="6">
+        <Explicatus>Kapitel 6</Explicatus>
+        <Rubrica id="idd36e2573-6161-414d-81db-662d9f811a77">
+          <Linea>
+            <Char>Digital kommunikation</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="idd572ee1c-bcd2-4c68-96c3-5e9df43e279a" localId="20">
+            <Explicatus>§ 20.</Explicatus>
+            <Stk id="id5ee99503-2f35-4a13-9c12-ef152489f16f">
+              <Exitus>
+                <Linea>
+                  <Char>Skriftlig kommunikation med Statsforvaltningen skal foregå digitalt, jf. dog § 22.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="idd3106c7a-0a14-4209-be62-c185d1764093" localId="21">
+            <Explicatus>§ 21.</Explicatus>
+            <Stk id="id5141de3f-5142-4966-809d-0bbd7d1df312">
+              <Exitus>
+                <Linea>
+                  <Char>En digital meddelelse til Statsforvaltningen anses for at være kommet frem, når den er tilgængelig for Statsforvaltningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id045d0a25-b772-4b42-9b01-eea0c576bbde" localId="22">
+            <Explicatus>§ 22.</Explicatus>
+            <Stk id="id071994ee-2807-4a1f-b225-967148fcea5a">
+              <Exitus>
+                <Linea>
+                  <Char>Personer, der er fritaget for kravet om at modtage digital post fra det offentlige, jf. bekendtgørelse om fritagelse af fysiske personer fra tilslutning til Offentlig Digital Post m.v., kan uanset § 20 gøre brug af almindelig (papirbaseret) post.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id5ea4c10a-21f9-42b3-987a-3fbd11d95b6b" localId="7">
+        <Explicatus>Kapitel 7</Explicatus>
+        <Rubrica id="id9fe5b0cc-53bd-4b59-acee-c9428c0d0a6f">
+          <Linea>
+            <Char>Gebyr</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="idc4bd7102-7f69-4c1b-ab62-484e377b99d7" localId="23">
+            <Explicatus>§ 23.</Explicatus>
+            <Stk id="ide4fc13a8-94c3-43d6-80a2-3c966e4ed190">
+              <Exitus>
+                <Linea>
+                  <Char>Ved indgivelse af en anmodning om ikraftsættelse efter kapitel 3 betales et gebyr på 900 kr. til Statsforvaltningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="idd2c20ca3-58f5-4c69-94f7-7a5667e71668">
+              <Explicatus>Stk. 2. </Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Der betales kun gebyr én gang for hver fremtidsfuldmagt.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Det påhviler fremtidsfuldmægtigene at dokumentere, at gebyret er betalt.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+            <Stk id="ide08753e1-fff7-4616-a7bd-9e2fb3d03054">
+              <Explicatus>Stk. 3.</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Det i stk. 1 nævnte beløb kan reguleres med den generelle pris- og lønudvikling.</Char>
+                </Linea>
+                <Linea>
+                  <Char>Beløbet offentliggøres på Statsforvaltningens hjemmeside.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+          <Paragraf id="id321724a4-82b0-45eb-96a5-f7ff8109396d" localId="24">
+            <Explicatus>§ 24.</Explicatus>
+            <Stk id="id46b9813b-44bd-46bb-84e1-22036f879582">
+              <Exitus>
+                <Linea>
+                  <Char>Ved manglende opfyldelse af § 23, stk. 1, afviser Statsforvaltningen anmodningen.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+      <Kapitel id="id7b41aa4c-55b8-43a4-a4c9-cfac9544062c" localId="8">
+        <Explicatus>Kapitel 8</Explicatus>
+        <Rubrica id="ide0036547-09ba-4bae-b230-66d92e0ead60">
+          <Linea>
+            <Char>Ikrafttræden</Char>
+          </Linea>
+        </Rubrica>
+        <ParagrafGruppe>
+          <Paragraf id="id55da8f1c-d05e-4a5d-880d-7c256b39c993" localId="25">
+            <Explicatus>§ 25.</Explicatus>
+            <Stk id="id2c32ce1f-88f9-4ad3-93e7-8afb6d8af68d">
+              <Exitus>
+                <Linea>
+                  <Char>Bekendtgørelsen træder i kraft den 1. september 2017.</Char>
+                </Linea>
+              </Exitus>
+            </Stk>
+          </Paragraf>
+        </ParagrafGruppe>
+      </Kapitel>
+    </Afsnit>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="idd9b5dca9-f4e8-412d-992c-2f511c7b4bb9">
+    <UnderskriftStedDato id="idf3603c57-2283-49a6-b1f6-51b4e41c7849" />
+    <Underskriver id="idb41bea2e-9e46-4af9-a3a9-d6401ec602d5" />
+  </UnderskriftGruppe>
+  <Bilag id="id122b45ca-1617-4820-87ee-a54cb58ec71d" localId="1">
+    <Explicatus>Bilag 1 </Explicatus>
+    <Rubrica id="idc4652955-a8f6-4140-bc96-d4ffca0e20f6">
+      <Linea>
+        <Char>Lægeerklæring vedrørende fremtidsfuldmagter</Char>
+      </Linea>
+    </Rubrica>
+    <BilagIndhold id="id9a6be2eb-e4be-4915-9c67-f033aba7055c">
+      <TekstGruppe id="id6cc302b7-7693-4535-8441-49b368f62770">
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Oplysninger om patienten/fremtidsfuldmagtsgiver</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="507" style="column-width: 99pt 281pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>-nummer</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr height="20">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Postnummer</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>By</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Relevant sygehistorie</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="507" style="column-width: 380pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Beskriv relevant sygehistorie, herunder forløbet af den forudgående helbredsmæssige svækkelse, og hvordan de helbredsmæssige forhold konkret påvirker den pågældendes muligheder for selv at varetage sine personlige og/eller økonomiske forhold.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr height="488">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Diagnose (bedes anført både på dansk og latin)</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="508" style="column-width: 381pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr height="104">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Lægens vurdering af patientens tilstand</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="509" style="column-width: 198pt 184pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Skønnes patienten som følge af sygdom, svækket mental funktion eller helbred el.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>lign.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>ikke længere at være i stand til at varetage sine </Char>
+                    <Char formaChar="Italic Underline">økonomiske</Char>
+                    <Char> forhold?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>JA [  ]     NEJ [  ]</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Skønnes patienten som følge af sygdom, svækket mental funktion eller helbred el.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>lign.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>ikke længere at være i stand til at varetage sine </Char>
+                    <Char formaChar="Italic Underline">personlige</Char>
+                    <Char> forhold?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>JA [  ]     NEJ [  ]</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="509" style="column-width: 198pt 184pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Skønnes patienten at være i stand til at forstå betydningen af fremtidsfuldmagtens ikraftsættelse?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>JA [  ]     NEJ [  ]</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Tilstandens varighed</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="509" style="column-width: 382pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Varig [  ]</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Forbigående [  ]</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis forbigående, hvor langt sygdomsforløb forventes så?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Grundlag for lægeerklæringen</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="510" style="column-width: 382pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Lægeerklæringen er udarbejdet af patientens egen praktiserende læge?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>JA    [  ]    Patientens læge siden (årstal) </Char>
+                    <Char formaChar="Italic">____________</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>NEJ  [  ]    Hvis nej, hvad er da relationen til patienten ______________________</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus>
+                  <Linea>
+                    <Char>_______________________________________________________________</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr height="160">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Har personlig undersøgelse fundet sted?</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>JA   [  ]     Dato </Char>
+                    <Char formaChar="Italic">____________</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>NEJ [  ]</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Eventuelle bemærkninger</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="511" style="column-width: 383pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr height="200">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Lægens kontaktoplysninger</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Table width="512" style="column-width: 196pt 187pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>For sygehuslæger angives desuden sygehusafdeling</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="513" style="column-width: 385pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr height="122">
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato og lægens underskrift</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center" />
+        <Exitus formaEx="Center">
+          <Linea>
+            <Char formaChar="Bold">Vejledning til lægeerklæring i forbindelse med fremtidsfuldmagter</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Underline">Om fremtidsfuldmagtsordningen</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Ved lov nr. 618 af 8. juni 2016 er der indført en ordning om fremtidsfuldmagter.</Char>
+          </Linea>
+          <Linea>
+            <Char>Ordningen er trådt i kraft den 1. september 2017.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>En fremtidsfuldmagt er et privatretligt alternativ til værgemål og giver borgerne mulighed for selv at udpege en eller flere fremtidige repræsentanter (fremtidsfuldmægtige) til at varetage økonomiske og/eller personlige forhold, hvis borgeren (fuldmagtsgiveren) på et eventuelt fremtidigt tidspunkt ikke længere selv har evne hertil som følge af sygdom, svækket mental funktion eller lignende.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fuldmagtsgiveren opretter selv – mens vedkommende fornuftsmæssigt er i stand til det – fremtidsfuldmagten.</Char>
+          </Linea>
+          <Linea>
+            <Char>Det sker som hovedregel direkte i Fremtidsfuldmagtsregistret via en digital selvbetjeningsløsning.</Char>
+          </Linea>
+          <Linea>
+            <Char>Fuldmagtsgiveren vedkender sig efterfølgende fremtidsfuldmagten for en notar.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Hvis fuldmagtsgiveren efterfølgende mister evnen til selv at varetage sine forhold, skal fremtidsfuldmagten for at blive virksom sættes i kraft af Statsforvaltningen.</Char>
+          </Linea>
+          <Linea>
+            <Char>Det sker som udgangspunkt efter anmodning fra den, der er udpeget som fremtidsfuldmægtig.</Char>
+          </Linea>
+          <Linea>
+            <Char>I nogle tilfælde vil fuldmagtsgiveren også selv kunne indlede ikraftsættelsessagen.</Char>
+          </Linea>
+          <Linea>
+            <Char>Afgørelser om ikraftsættelse vil herefter blive tinglyst i Personbogen, således at fremtidsfuldmægtigen over for tredjemand bliver klart legitimeret til at handle på fuldmagtsgiverens vegne.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Statsforvaltningens afgørelse om ikraftsættelse vil bl.a. være baseret på lægelige oplysninger om fuldmagtsgiverens helbredstilstand.</Char>
+          </Linea>
+          <Linea>
+            <Char>En anmodning om ikraftsættelse af en fremtidsfuldmagt skal derfor vedlægges en lægeerklæring.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Underline">Nærmere om lægeerklæringen</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Lægeerklæringen skal dokumentere, hvorvidt fuldmagtsgiveren pga.</Char>
+          </Linea>
+          <Linea>
+            <Char>sygdom, svækket mental funktion eller helbred eller lignende ikke længere har evne til selv at varetage sine forhold inden for fuldmagtens områder (personlige og/eller økonomiske forhold).</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>Lægeerklæringen forudsættes derfor at omfatte følgende elementer:</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Index>
+            <Indentatio formaInd="Pind">
+              <Explicatus>-</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En redegørelse for fuldmagtsgivers helbredsmæssige forhold, herunder</Char>
+                </Linea>
+              </Exitus>
+              <Exitus>
+                <Index>
+                  <Indentatio formaInd="Pind">
+                    <Explicatus>-</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>diagnosen, og</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                  <Indentatio formaInd="Pind">
+                    <Explicatus>-</Explicatus>
+                    <Exitus>
+                      <Linea>
+                        <Char>om fuldmagtsgiveren efter en lægelig vurdering har evne til at varetage sine økonomiske og personlige forhold.</Char>
+                      </Linea>
+                    </Exitus>
+                  </Indentatio>
+                </Index>
+              </Exitus>
+            </Indentatio>
+            <Indentatio formaInd="Pind">
+              <Explicatus>-</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>Om muligt oplysninger om forløbet af den forudgående helbredsmæssige svækkelse, og hvordan de helbredsmæssige forhold konkret påvirker pågældendes muligheder for selv at varetage sine forhold.</Char>
+                </Linea>
+              </Exitus>
+            </Indentatio>
+            <Indentatio formaInd="Pind">
+              <Explicatus>-</Explicatus>
+              <Exitus>
+                <Linea>
+                  <Char>En vurdering af om fuldmagtsgiveren er i stand til at forstå betydningen af fremtidsfuldmagtens ikraftsættelse.</Char>
+                </Linea>
+              </Exitus>
+            </Indentatio>
+          </Index>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Hvem udarbejder lægeerklæringen</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Lægeerklæringen forudsættes som udgangspunkt at skulle udarbejdes af fuldmagtsgiverens praktiserende læge, der typisk vil have et godt og opdateret billede af vedkommendes aktuelle tilstand og sygdomshistorie.</Char>
+          </Linea>
+          <Linea>
+            <Char>Om nødvendigt vil erklæringen tillige kunne udarbejdes af f.eks. en speciallæge, en plejehjemslæge eller en læge på hospital eller andet behandlingssted.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Hvem indhenter lægeerklæringen</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Fremtidsfuldmægtigen kan sammen med fuldmagtsgiveren – eller om nødvendigt fuldmagtsgiverens nærmeste pårørende – indhente lægeerklæringen.</Char>
+          </Linea>
+          <Linea>
+            <Char>De nærmeste pårørende inddrages (dvs. medvirker til indhentelsen) efter reglerne i sundhedsloven om stedfortrædende samtykke ved patientens inhabilitet.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>Fremtidsfuldmægtigen rekvirerer som udgangspunkt lægeerklæring med inddragelse af fuldmagtsgiveren (patienten).</Char>
+          </Linea>
+          <Linea>
+            <Char>Det kan f.eks. ske ved, at fuldmagtsgiveren giver fremtidsfuldmægtigen særskilt fuldmagt til eller på anden måde skriftligt eller mundtligt samtykker til at fuldmægtigen indhenter lægeerklæringen, at fremtidsfuldmægtigen og fuldmagtsgiver sammen underskriver en erklæring på, at de ønsker en lægeerklæring, eller at fremtidsfuldmægtigen og fuldmagtsgiveren sammen møder op hos lægen til en konsultation etc.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Når patienten eller en stedfortrædende pårørende rekvirerer lægeerklæring</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Fuldmagtsgiveren (patienten) selv eller dennes nærmeste pårørende vil desuden i nogle tilfælde rekvirere lægeerklæring uden at andre medvirker hertil.</Char>
+          </Linea>
+          <Linea>
+            <Char>I så fald udarbejdes lægeerklæringen efter de almindelige regler i sundhedslovgivningen.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Hvem udleveres lægeerklæringen til</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Lægeerklæringen udleveres til fuldmagtsgiveren eller den stedfortrædende pårørende.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>Fuldmagtsgiveren kan bestemme, at fremtidsfuldmægtigen skal have erklæringen udleveret.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Hvem betaler lægeerklæring</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Lægeerklæringen betales af den fremtidsfuldmægtig, der har rekvireret den.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>Hvis fuldmagtsgiveren selv eller en stedfortrædende pårørende rekvirerer erklæringen alene, betaler vedkommende for erklæringen.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Underline">Hvor findes lægeerklæringsblanketten</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Lægeforeningen og Justitsministeriet har aftalt, at vedlagte blanket kan bruges til at afgive lægeerklæringen.</Char>
+          </Linea>
+          <Linea>
+            <Char>Blanketten findes på Statsforvaltningens hjemmeside www.statsforvaltningen.dk samt på Lægeforeningens hjemmeside </Char>
+            <Char formaChar="Underline">www.laeger.dk</Char>
+            <Char> under attester.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>ID-nr. 03.08.70.01</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+      </TekstGruppe>
+    </BilagIndhold>
+  </Bilag>
+  <Bilag id="idc61ded59-c093-4415-8fd1-295c3e3c2f99" localId="2">
+    <Explicatus>Bilag 2 </Explicatus>
+    <Rubrica id="id76ce7e2c-2a81-4ec0-949b-aa7d9ad2cd62">
+      <Linea>
+        <Char>Anmodning om ikraftsættelse af fremtidsfuldmagt</Char>
+      </Linea>
+    </Rubrica>
+    <BilagIndhold id="id4baf9f02-73ee-4908-8e41-663b8444bd85">
+      <TekstGruppe id="id0272f7df-1fb8-4893-8d8c-7c18d07864d9">
+        <Exitus />
+        <Exitus>
+          <Table width="680" cellpadding="0.2cm,0.2cm,0.2cm,0.2cm" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">OBS: Hvis anmodningen indgives af fuldmagtsgiveren selv, skal alene punkt 1, 4 og 8 udfyldes.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">1.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Oplysninger om fuldmagtsgiveren (den, der har oprettet fremtidsfuldmagten)</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.nr.:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">2.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Oplysninger om fuldmagtsgiverens civilstand</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Civilstand (sæt kryds)</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Gift [  ]    Samlevende [  ]    Separeret [  ]    Ugift/skilt [  ]</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Ægtefælle/ samlevers navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>CPR-nummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Telefonnummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn, adresse og telefonnummer på øvrige nære pårørende, f.eks. forældre eller voksne børn (forhold skal oplyses):</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">3.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Oplysninger om personer, som fuldmagtsgiver har udpeget som fremtidsfuldmægtig</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Fremtidsfuldmægtig nr. 1</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.nr:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Telefonnummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Fremtidsfuldmægtig nr. 2</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.nr:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Telefonnummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Fremtidsfuldmægtig nr. 3</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.nr:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Telefonnummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Fremtidsfuldmægtig nr. 4</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Cpr.nr:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Adresse:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Telefonnummer:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">4.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Underretning om ikraftsættelse af fremtidsfuldmagt</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Herunder kan du angive e-mailadresser på de myndigheder, organisationer og personer, som skal gives besked herom, når fremtidsfuldmagten er sat i kraft og offentliggjort (tinglyst) i Personbogen.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char formaChar="Bold">Relevant kan eksempelvis være fuldmagtsgiverens bopælskommune eller bank.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char formaChar="Bold">E-mail vil blive sendt til de pågældende fra Tinglysningsretten.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>E-mail:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">5.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Fuldmagtsgiverens egen holdning til ikraftsættelse af fremtidsfuldmagten</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" cellpadding="0.2cm,0.2cm,0.2cm,0.2cm" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Det følger af § 4, stk. 2, i lov om fremtidsfuldmagter, at fremtidsfuldmægtigen(e) har pligt til at drøfte anmodningens indgivelse med fuldmagtsgiveren.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Drøftelsen kan dog undlades, hvis fuldmagtsgiver ikke er i stand til at forstå betydningen heraf.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Hvis fuldmagtsgiver i tilknytning til drøftelsen udtaler sig imod anmodningen, kan denne ikke behandles.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Hvis anmodningen om ikraftsættelse af fremtidsfuldmagten er drøftet med fuldmagtsgiveren, oplyses fuldmagtsgiverens holdning til hertil:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">[  ] Indforstået</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">[  ] Protesterer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Hvis anmodningen om ikraftsættelse af fremtidsfuldmagten ikke er drøftet med fuldmagtsgiveren, redegøres her for baggrunden herfor:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">6.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Erklæring på tro og love om inddragelse af fuldmagtsgiveren</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" cellpadding="0.2cm,0.2cm,0.2cm,0.2cm" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis drøftelser med fuldmagtsgiver som nævnt ovenfor under punkt 5 har fundet sted, skal </Char>
+                    <Char formaChar="Underline">samtlige </Char>
+                    <Char>fremtidsfuldmægtige underskrive en erklæring herom på tro og love.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at denne anmodning om ikraftsættelse af fremtidsfuldmagten er drøftet med fuldmagtsgiveren.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at denne anmodning om ikraftsættelse af fremtidsfuldmagten er drøftet med fuldmagtsgiveren.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at denne anmodning om ikraftsættelse af fremtidsfuldmagten er drøftet med fuldmagtsgiveren.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at denne anmodning om ikraftsættelse af fremtidsfuldmagten er drøftet med fuldmagtsgiveren.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Straffelovens § 161</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med bøde eller fængsel indtil 2 år straffes den, som uden for det i § 158 nævnte tilfælde for eller til en offentlig myndighed afgiver en falsk erklæring på tro og love eller på lignende højtidelig måde, hvor sådan form er påbudt eller tilstedt.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">7.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Erklæring på tro og love om underretning af nærmeste pårørende</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" cellpadding="0.2cm,0.2cm,0.2cm,0.2cm" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Ifølge § 4, stk. 3, i lov om fremtidsfuldmagter er det en betingelse for ikraftsættelse af fremtidsfuldmagten, at fremtidsfuldmægtigen(e) underretter fuldmagtsgiverens nærmeste pårørende om indgivelse af ikraftsættelsesanmodningen og om muligheden for – over for Statsforvaltningen – at gøre indsigelse imod ikraftsættelsen.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det er herudover en betingelse, at </Char>
+                    <Char formaChar="Underline">samtlige</Char>
+                    <Char> fremtidsfuldmægtige afgiver erklæring på tro og love herom, jf. lovens § 5, stk. 3.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at fuldmagtsgiverens nærmeste pårørende er underrettet om denne anmodning om ikraftsættelse af fremtidsfuldmagten, og at de er gjort bekendt med deres mulighed for at gøre indsigelse over for Statsforvaltningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at fuldmagtsgiverens nærmeste pårørende er underrettet om denne anmodning om ikraftsættelse af fremtidsfuldmagten, og at de er gjort bekendt med deres mulighed for at gøre indsigelse over for Statsforvaltningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at fuldmagtsgiverens nærmeste pårørende er underrettet om denne anmodning om ikraftsættelse af fremtidsfuldmagten, og at de er gjort bekendt med deres mulighed for at gøre indsigelse over for Statsforvaltningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med min underskrift erklærer jeg på tro og love, </Char>
+                    <Char>at fuldmagtsgiverens nærmeste pårørende er underrettet om denne anmodning om ikraftsættelse af fremtidsfuldmagten, og at de er gjort bekendt med deres mulighed for at gøre indsigelse over for Statsforvaltningen.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 510pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Straffelovens § 161</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Med bøde eller fængsel indtil 2 år straffes den, som uden for det i § 158 nævnte tilfælde for eller til en offentlig myndighed afgiver en falsk erklæring på tro og love eller på lignende højtidelig måde, hvor sådan form er påbudt eller tilstedt.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">8.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold">Underskrift</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Anmodning </Char>
+                    <Char formaChar="Bold Underline">indgivet af fuldmagtsgiveren selv</Char>
+                    <Char formaChar="Bold">:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis denne anmodning om ikraftsættelse af fremtidsfuldmagt indgives af fuldmagtsgiveren, underskiver fuldmagtsgiveren her.</Char>
+                  </Linea>
+                </Exitus>
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td bgcolor="#EEECE1" valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char formaChar="Bold">Anmodning </Char>
+                    <Char formaChar="Bold Underline">indgivet af fremtidsfuldmægtigen(e)</Char>
+                    <Char formaChar="Bold">:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus>
+                  <Linea>
+                    <Char>Hvis denne anmodning om ikraftsættelse af fremtidsfuldmagt indgives af fremtidsfuldmægtigen(e), underskiver fremtidsfuldmægtigen(e) her.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Det er en betingelse for ikraftsættelse af fremtidsfuldmagten, at </Char>
+                    <Char formaChar="Underline">samtlige </Char>
+                    <Char>fremtidsfuldmægtige underskriver anmodningen.</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 355pt 155pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" colspan="2" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Fremtidsfuldmægtigens navn:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Underskrift:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Dato:</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus formaEx="Center">
+          <Linea>
+            <Char formaChar="Bold">Vejledning</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Hvornår kan en fremtidsfuldmagt sættes i kraft?</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fremtidsfuldmagten kan sættes i kraft, når fuldmagtsgiveren som følge af sygdom, svækket mental funktion eller lignende ikke længere har evne til at varetage sine forhold inden for de områder, som er omfattet af fuldmagten.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Hvem kan anmode om ikraftsættelse af en fremtidsfuldmagt?</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>For at sætte fremtidsfuldmagten i kraft, skal fuldmagtsgiveren eller fremtidsfuldmægtigen(e) indgive en anmodning herom til Statsforvaltningen.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis der er flere fremtidsfuldmægtige, skal de indgive anmodningen i forening.</Char>
+          </Linea>
+          <Linea>
+            <Char>Det betyder, at </Char>
+            <Char formaChar="Underline">samtlige</Char>
+            <Char> fremtidsfuldmægtige skal underskrive ikraftsættelsesblanketten og de i blanketten indeholdte tro- og love-erklæringer.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Lægeerklæring</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Da ikraftsættelse er betinget af fuldmagtsgiverens helbredsforhold, skal anmodningen som udgangspunkt vedlægges en lægeerklæring vedrørende fuldmagtsgiverens aktuelle helbredstilstand.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Lægeerklæringen indhentes ved, at en fremtidsfuldmægtig sammen med fuldmagtsgiveren skriftligt eller personligt retter henvendelse til fuldmagtsgiverens privatpraktiserede læge, speciallæge, hospitalslæge eller plejehjemslæge.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>I ganske særlige tilfælde kan Statsforvaltningen bestemme, at ikraftsættelsesanmodningen ikke skal vedlægges en lægeerklæring.</Char>
+          </Linea>
+          <Linea>
+            <Char>Det kan f.eks. være i tilfælde, hvor det på anden måde er godtgjort, at den relevante tilstand er indtrådt, eller hvor det ikke er muligt at fremlægge en lægeerklæring.</Char>
+          </Linea>
+          <Linea>
+            <Char>Det kan også være i tilfælde, hvor fuldmagtsgiveren selv indgiver anmodningen og vurderes i stand til at forstå betydningen heraf.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Forudgående drøftelse med fuldmagtsgiver og underretning af nærmeste pårørende</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fremtidsfuldmægtigen(e) har pligt til at drøfte anmodningens indgivelse med fuldmagtsgiveren.</Char>
+          </Linea>
+          <Linea>
+            <Char>Drøftelsen kan dog undlades, hvis fuldmagtsgiver ikke er i stand til at forstå betydningen heraf.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis fuldmagtsgiveren er i stand til at forstå betydningen af sagen og udtaler sig imod fuldmagtens ikraftsættelse, kan anmodningen ikke indgives.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Herudover har fremtidsfuldmægtigen(e) pligt til at underrette fuldmagtsgiverens nærmeste pårørende om indgivelse af anmodningen, således at de pågældende over for Statsforvaltningen får mulighed at gøre indsigelse imod fremtidsfuldmagtens ikraftsættelse.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Gebyr</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>I forbindelse med indgivelse af en anmodning om ikraftsættelse af en fremtidsfuldmagt betales et gebyr til Statsforvaltningen.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis Statsforvaltningen vurderer, at betingelserne for at sætte fremtidsfuldmagten i kraft ikke er til stede, tilbagebetales gebyret ikke.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Offentliggørelse af fremtidsfuldmagten</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Når Statsforvaltningen har truffet afgørelse om, at fremtidsfuldmagten kan sættes i kraft, sørger Statsforvaltningen for, at fuldmagten tinglyses i Personbogen, som er offentlig tilgængelig.</Char>
+          </Linea>
+          <Linea>
+            <Char>Herved kan både offentlige myndigheder og private aftaleparter enkelt og hurtigt kan foretage opslag i Personbogen og sikre sig, at den fornødne fuldmagt er til stede, når fremtidsfuldmægtigen(e) henvender sig.</Char>
+          </Linea>
+        </Exitus>
+      </TekstGruppe>
+    </BilagIndhold>
+  </Bilag>
+  <Bilag id="ide62e4551-0330-45e2-8dbc-aefefaf7cbeb" localId="3">
+    <Explicatus>Bilag 3</Explicatus>
+    <Rubrica id="idc9ae7dea-f346-45c0-90c1-d1108e63c757">
+      <Linea>
+        <Char>Blanket til brug for indgivelse af papirbaseret fremtidsfuldmagt</Char>
+      </Linea>
+    </Rubrica>
+    <BilagIndhold id="idd9d834f5-9838-4ce7-bbc2-149b4dd9f222">
+      <TekstGruppe id="ided91cc50-ba90-4cd5-8dac-08b993f69c9f">
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Stamoplysninger om fuldmagtsgiver:</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Stamoplysninger om fremtidsfuldmægtigene og </Char>
+            <Char formaChar="Bold Underline">eventuelle</Char>
+            <Char formaChar="Bold"> subsidiære fremtidsfuldmægtige:</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">Stamoplysninger om </Char>
+            <Char formaChar="Bold Underline">eventuelt</Char>
+            <Char formaChar="Bold"> privat tilsyn:</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Table width="680" style="column-width: 85pt 425pt;border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000; grid-H: 1pt solid #000000; grid-V: 1pt solid #000000;">
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Navn</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+            <Tr>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;">
+                <Exitus>
+                  <Linea>
+                    <Char>Personnummer/</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus>
+                  <Linea>
+                    <Char>CVR</Char>
+                  </Linea>
+                </Exitus>
+                <Exitus />
+              </Td>
+              <Td valign="top" style="border-top: 1pt solid #000000; border-left: 1pt solid #000000; border-bottom: 1pt solid #000000; border-right: 1pt solid #000000;" />
+            </Tr>
+          </Table>
+        </Exitus>
+        <Exitus />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">Bilag: Koncepter for fremtidsfuldmagter</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Italic">Du kan tage udgangspunkt i de følgende koncepter for fremtidsfuldmagter, når du skal udforme din fremtidsfuldmagt.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold Italic Underline">A.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold Italic Underline">Fuldmagt til alle personlige og økonomiske forhold</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Denne fremtidsfuldmagt omfatter alle mine personlige og økonomiske forhold og giver min(e) fremtidsfuldmægtig(e) ret til på mine vegne at træffe alle beslutninger om mine personlige forhold og mine økonomiske forhold og formue.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fremtidsfuldmægtigen(e) er bl.a. berettiget – men ikke begrænset – til på mine vegne at indgå retshandler og kontrakter af enhver art, gennemføre bankforretninger af enhver art, inddrive mine udestående fordringer, anlægge retssager og indgå forlig, pantsætte og sælge min faste ejendom, ansøge om offentlige ydelser, sørge for belåning af mine aktiver, herunder omprioritering vedrørende fast ejendom, mv.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fremtidsfuldmægtigen(e) er endvidere berettiget til på mine vegne at træffe alle beslutninger om mine personlige forhold og varetage mine forhold over for offentlige myndigheder, herunder ansøge om offentlige hjælpeforanstaltninger, påklage afgørelser, anmode om aktindsigt i alle oplysninger vedrørende min person, herunder mine helbredsforhold, mv.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus>
+          <Linea>
+            <Char>Fremtidsfuldmægtigen(e) kan handle hver for sig i alle forhold.</Char>
+          </Linea>
+          <Linea>
+            <Char>[Hvis du ønsker, at fremtidsfuldmægtigene kun skal kunne handle alle sammen i forening, skal du skrive det her i stedet.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om fordele og ulemper herved i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>[Hvis du ønsker, at en eller flere af dine fuldmægtige skal fungere som subsidiære fuldmægtige, skal du med navns nævnelse angive det her.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char>Eksempel: </Char>
+            <Char formaChar="Italic">Hans Hansen skal være subsidiær fuldmægtig og således kun træde i funktion som fremtidsfuldmægtig, hvis Peter Petersen, bliver forhindret i at varetage opgaven.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus>
+          <Linea>
+            <Char formaChar="Bold">OBS:</Char>
+            <Char> Det er vigtigt, at din subsidiære fremtidsfuldmægtigs stamoplysninger fremgår af blanketten til brug for indgivelse af papirbaseret fremtidsfuldmagt (se side 1).</Char>
+          </Linea>
+          <Linea>
+            <Char>]</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus>
+          <Linea>
+            <Char>[Hvis du ønsker et privat tilsyn, skal du her angive den tilsynsførendes navn og fødselsdato eller CVR-nr. Du skal endvidere beskrive tilsynets omfang og opgaver, og om det er en betingelse for ikraftsættelse af fremtidsfuldmagten, at tilsynet kan fungere.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis du ønsker at tilsynet skal kunne tilbagekalde fremtidsfuldmagten, skal du angive det her samt betingelserne herfor.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om det private tilsyn i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold Italic Underline">B.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold Italic Underline">Fuldmagt til alle personlige forhold</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Denne fremtidsfuldmagt omfatter alle mine personlige forhold og bemyndiger fremtidsfuldmægtigen(e) til på mine vegne at træffe alle beslutninger om mine personlige forhold og varetage mine forhold over for offentlige myndigheder, herunder bl.a. – men ikke begrænset – til at ansøge om offentlige hjælpeforanstaltninger, påklage afgørelser, anmode om aktindsigt i alle oplysninger vedrørende min person, herunder mine helbredsforhold, mv.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Fremtidsfuldmægtigen(e) kan handle hver for sig i alle forhold.</Char>
+          </Linea>
+          <Linea>
+            <Char>[Hvis du ønsker, at fremtidsfuldmægtigene kun skal kunne handle alle sammen i forening, skal du skrive det her i stedet.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om fordele og ulemper herved i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker, at en eller flere af dine fuldmægtige skal fungere som subsidiære fuldmægtige, skal du med navns nævnelse angive det her.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Eksempel: </Char>
+            <Char formaChar="Italic">Hans Hansen skal være subsidiær fuldmægtig og således kun træde i funktion som fremtidsfuldmægtig, hvis Peter Petersen, bliver forhindret i at varetage opgaven.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">OBS:</Char>
+            <Char> Det er vigtigt, at din subsidiære fremtidsfuldmægtigs stamoplysninger fremgår af blanketten til brug for indgivelse af papirbaseret fremtidsfuldmagt (se side 1).</Char>
+          </Linea>
+          <Linea>
+            <Char>]</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker et privat tilsyn, skal du her angive den tilsynsførendes navn og fødselsdato eller CVR-nr. Du skal endvidere beskrive tilsynets omfang og opgaver, og om til det er en betingelse for ikraftsættelse af fremtidsfuldmagten, at tilsynet kan fungere.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis du ønsker at tilsynet skal kunne tilbagekalde fremtidsfuldmagten, skal du angive det her samt betingelserne herfor.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om det private tilsyn i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold Italic Underline">C.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold Italic Underline">Fuldmagt til alle økonomiske forhold</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Denne fremtidsfuldmagt omfatter alle mine økonomiske forhold og bemyndiger fremtidsfuldmægtigen(e) til på mine vegne at træffe alle beslutninger om mine økonomiske forhold og formue, herunder bl.a. – men ikke begrænset til – at indgå retshandler og kontrakter af enhver art, gennemføre bankforretninger af enhver art, inddrive mine udestående fordringer, anlægge retssager og indgå forlig, pantsætte og sælge min faste ejendom, ansøge om offentlige ydelser, sørge for belåning af mine aktiver, herunder omprioritering vedrørende fast ejendom, mv.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Fremtidsfuldmægtigen(e) kan handle hver for sig i alle forhold.</Char>
+          </Linea>
+          <Linea>
+            <Char>[Hvis du ønsker, at fremtidsfuldmægtigene kun skal kunne handle alle sammen i forening, skal du skrive det her i stedet.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om fordele og ulemper herved i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker, at en eller flere af dine fuldmægtige skal fungere som subsidiære fuldmægtige, skal du med navns nævnelse angive det her.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Eksempel: </Char>
+            <Char formaChar="Italic">Hans Hansen skal være subsidiær fuldmægtig og således kun træde i funktion som fremtidsfuldmægtig, hvis Peter Petersen, bliver forhindret i at varetage opgaven.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">OBS:</Char>
+            <Char> Det er vigtigt, at din subsidiære fremtidsfuldmægtigs stamoplysninger fremgår af blanketten til brug for indgivelse af papirbaseret fremtidsfuldmagt (se side 1).</Char>
+          </Linea>
+          <Linea>
+            <Char>]</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker et privat tilsyn, skal du her angive den tilsynsførendes navn og fødselsdato eller CVR-nr. Du skal endvidere beskrive tilsynets omfang og opgaver, og om til det er en betingelse for ikraftsættelse af fremtidsfuldmagten, at tilsynet kan fungere.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis du ønsker at tilsynet skal kunne tilbagekalde fremtidsfuldmagten, skal du angive det her samt betingelserne herfor.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om det private tilsyn i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold Italic Underline">D.</Char>
+          </Linea>
+          <Linea>
+            <Char formaChar="Bold Italic Underline">Fuldmagt til ét eller flere specifikke forhold</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Denne fremtidsfuldmagt bemyndiger fremtidsfuldmægtigen(e) til på mine vegne at [beskriv forholdene præcist].</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Fremtidsfuldmægtigen(e) kan handle hver for sig i alle forhold.</Char>
+          </Linea>
+          <Linea>
+            <Char>[Hvis du ønsker, at fremtidsfuldmægtigene kun skal kunne handle alle sammen i forening, skal du skrive det her i stedet.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om fordele og ulemper herved i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker, at en eller flere af dine fuldmægtige skal fungere som subsidiære fuldmægtige, skal du med navns nævnelse angive det her.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>Eksempel: </Char>
+            <Char formaChar="Italic">Hans Hansen skal være subsidiær fuldmægtig og således kun træde i funktion som fremtidsfuldmægtig, hvis Peter Petersen, bliver forhindret i at varetage opgaven.</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char formaChar="Bold">OBS:</Char>
+            <Char> Det er vigtigt, at din subsidiære fremtidsfuldmægtigs stamoplysninger fremgår af blanketten til brug for indgivelse af papirbaseret fremtidsfuldmagt (se side 1).</Char>
+          </Linea>
+          <Linea>
+            <Char>]</Char>
+          </Linea>
+        </Exitus>
+        <Exitus formaEx="Align" />
+        <Exitus formaEx="Align">
+          <Linea>
+            <Char>[Hvis du ønsker et privat tilsyn, skal du her angive den tilsynsførendes navn og fødselsdato eller CVR-nr. Du skal endvidere beskrive tilsynets omfang og opgaver, og om til det er en betingelse for ikraftsættelse af fremtidsfuldmagten, at tilsynet kan fungere.</Char>
+          </Linea>
+          <Linea>
+            <Char>Hvis du ønsker at tilsynet skal kunne tilbagekalde fremtidsfuldmagten, skal du angive det her samt betingelserne herfor.</Char>
+          </Linea>
+          <Linea>
+            <Char>Du kan finde vejledning om det private tilsyn i Justitsministeriets vejledning om fremtidsfuldmagter, som du bl.a. kan finde på Statsforvaltningens hjemmeside.</Char>
+          </Linea>
+        </Exitus>
+      </TekstGruppe>
+    </BilagIndhold>
+  </Bilag>
+</Dokument>

@@ -1,0 +1,118 @@
+
+Fremtidsfuldmagt
+ indhold
+ GENERERET FIL – ret ikke her. Ret i modulmappen og kør:
+ node globalkode/_samlet-globalkode/byg-globalkode.mjs
+ Felt: indhold
+ Samlet af modulerne:
+ playground-noindex
+ raffle-sticky-modal-afstand
+ global-banner-streg
+ ═══════════════════════════════════════════════════════════════════════ -->
+ indhold
+ Site: Familieretshuset.dk (dansk)
+ Oprettet: 21-09-2026
+ FORMÅL
+ Temaet renderer seoRobotNoIndex/seoRobotNoFollow som
+ . Søgemaskiner læser kun name="robots",
+ så flaget har reelt ingen effekt. Samtidig arver flaget ikke ned i
+ grenen. Denne kode sætter selv et korrekt name="robots" på
+ playground-området, indtil leverandøren (Statens IT / Publify)
+ retter temaet.
+ KAN FJERNES når temaet både renderer name="robots" og arver flaget
+ ned i grenen. Det eksisterende property="robots" røres ikke – det er
+ kvitteringen for, at rettelsen er landet.
+ ========================================================================== -->
+ indhold
+ Site: Familieretshuset.dk (dansk)
+ Oprettet: 28-10-2026
+ FORMÅL
+ Temaets main-CSS løfter den faste modal-teaser (.modal-trigger-wrapper--sticky),
+ når Raffles chat-knap findes på siden:
+ body:has(button[class*=raffle__LauncherButton]) ...
+ Efter Raffles opdatering (oktober 2026) ligger chat-knappen i en iframe,
+ så reglen rammer ikke længere, og knappen dækker teaseren.
+ Denne regel gør det samme ud fra Raffles nye iframe.
+ KAN FJERNES når leverandøren har rettet reglen i main-CSS.
+ ========================================================================== -->
+ indhold
+ Site: Familieretshuset.dk (dansk, engelsk, tysk)
+ Oprettet: 16-11-2026
+ FORMÅL
+ Temaets main-CSS tegner skillelinjen under servicemenuen som
+ body:after { position:absolute; top:var(--spacing-40); ... }
+ altså 40 px fra toppen af siden. Når .global-banner ligger over headeren,
+ skubbes headeren ned, men stregen bliver stående og skærer gennem banneret.
+ Denne kode skjuler temaets streg, når der er et banner, og tegner den i
+ stedet på .main-header, så den følger med, uanset bannerets højde.
+ Uden banner er temaets streg uændret.
+ KAN FJERNES når leverandøren har rettet reglen i main-CSS.
+ ========================================================================== -->
+ Gå til indhold
+ Skift cookie indstillinger
+ Fremtidsfuldmagt
+ Hvis du vil oprette en fremtidsfuldmagt. Om ikraftsættelse. Hvis du vil fritages for at være fremtidsfuldmægtig. Hvis du vil klage over en fremtidsfuldmægtig.
+ indhold
+ GENERERET FIL – ret ikke her. Ret i modulmappen og kør:
+ node globalkode/_samlet-globalkode/byg-globalkode.mjs
+ Felt: indhold
+ Samlet af modulerne:
+ video-playknap-modal
+ hover-dropdown-hovedmenu
+ orddeling-shy
+ tringuide-direkte
+ ═══════════════════════════════════════════════════════════════════════ -->
+ indhold
+ Formål: Hover på et menupunkt åbner den tilhørende dropdown.
+ Musen ned i panelet holder den åben. Musen væk – eller over
+ på et andet menupunkt/element i headeren – lukker den igen.
+ Virker på: eksisterende markup (.main-nav__list-item +
+ .js-main-nav-dropdown-toggle). Koden sætter IKKE klasser selv,
+ men klikker sitets egen toggle, så aria-expanded og .open
+ håndteres af sitets egen JS.
+ Mobil: Slår sig selv fra når hamburger-menuen er synlig (under 992 px)
+ og på touch-enheder uden rigtig mus.
+ RETTEPUNKTER:
+ ① Forsinkelser ved åbning/lukning
+ ② Straks-skift mellem menupunkter
+ ③ Luk med Escape
+ ④ Fallback-breakpoint (bruges kun hvis hamburger-knappen ikke findes)
+ ═══════════════════════════════════════════════════════════════════════ -->
+ indhold (nederst)
+ Formål: Sætter usynlige brydepunkter ind i lange sammensatte ord,
+ så browseren deler dem korrekt i stedet for at presse dem ud over
+ kanten eller lave et grimt hul i teksten. Bindestregen vises KUN,
+ hvis ordet faktisk skal brydes – ellers er den usynlig.
+ RETTEPUNKTER:
+ ① ORDLISTE – tilføj/fjern ord. Lodret streg | = tilladt brydepunkt.
+ ② SPRING_OVER – elementer koden aldrig må røre.
+ ══════════════════════════════════════════════════════════════════ -->
+ indhold
+ Site: Familieretshuset.dk (dansk)
+ Oprettet: 28-09-2026 (HJEM-632) · v2.2: 26-10-2026 (scroll til resultat)
+ FORMÅL
+ Når brugeren trykker "Fortsæt" på sidste spørgsmål i en tringuide
+ (WizardModule), og resultatsættet har præcis ét kort med link, der
+ åbner i samme vindue, sendes brugeren direkte til linket i stedet
+ for at skulle klikke på kortet. Flere kort, kort uden link eller
+ links i nyt vindue: kortene vises som i dag.
+ Vises to eller flere kort, scroller siden ned til resultaterne,
+ så de ikke overses.
+ Går brugeren tilbage til siden, starter guiden forfra.
+ AKTIV PÅ ALLE TRINGUIDER på familieretshuset.dk (dansk).
+ Fra på én side for dig selv: tilføj ?tringuide-direkte=0 til adressen
+ (viser den oprindelige adfærd, fx til fejlsøgning med Kruso).
+ RETTEPUNKTER
+ ① aktiv: false = slukket overalt
+ ② slaaFraFlag – query-parameter der slår koden fra på den side
+ ③ optOutId – Element ID der slår koden fra på ét modul.
+ Redaktøren skriver "vis-resultat" i modulets Indstillinger-fane.
+ ④ nulstilVedTilbage: false = guiden husker valg ved tilbage-knap
+ ⑤ scrollTilResultat: false = ingen scroll, kortene vises som før
+ ⑥ scrollMinKort – antal kort før der scrolles (2 = to eller flere)
+ AFHÆNGER AF KRUSOS MARKUP (tjek efter hver Fælles Web-release):
+ .js-wizard-module, .wizard-module__continue-button,
+ .wizard-results, .wizard-results__item, a.wizard-results-card__full-link
+ Ændres de, stopper viderestilling og scroll, og guiden virker som før.
+ ========================================================================== -->
+

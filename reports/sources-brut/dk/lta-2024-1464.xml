@@ -1,0 +1,1538 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Dokument id="id3bb5df2b-7f18-4ab8-986d-8869c109d8f9" SchemaLocation="http://www.retsinformation.dk/offentlig/xml/schemas/2022/05/17/LOVC.Retsinfo.LexDania_2.1.xsd">
+  <Meta id="id1742835a-8e10-4087-ba3c-be44f13773ed">
+    <DocumentType>LOV Æ#LOKDOK02</DocumentType>
+    <Rank>A</Rank>
+    <AccessionNumber>A20240146430</AccessionNumber>
+    <DocumentId>AA014521</DocumentId>
+    <UniqueDocumentId>246719</UniqueDocumentId>
+    <DocumentTitle>Lov om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven (Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer)</DocumentTitle>
+    <Year>2024</Year>
+    <DiesSigni>2024-12-10</DiesSigni>
+    <DateOfSubmit id="submit_1" />
+    <StartDate REFid="submit_1">2024-12-10</StartDate>
+    <EndDate REFid="submit_1">2026-11-26</EndDate>
+    <Status>Valid</Status>
+    <Number>1464</Number>
+    <AnnouncedIn>Lovtidende A</AnnouncedIn>
+    <DiesEdicti>2024-12-10</DiesEdicti>
+    <Change id="change_1" />
+    <Ref_Accn REFid="change_1">A20250176530</Ref_Accn>
+    <Ref_Af REFid="change_1">2025-12-29</Ref_Af>
+    <Ref_Text REFid="change_1">Lov om ændring af retsplejeloven, konkursloven, lov om ægtefælleskifte m.v. og forskellige andre love (Forhøjelse af antallet af dommere og digital behandling af straffesager og sager om forebyggende rekonstruktion, rekonstruktion, konkurs, gældssanering og ægtefælleskifte m.v.)</Ref_Text>
+    <Republished>Nej</Republished>
+    <Sign id="sign" />
+    <Signature REFid="sign">FREDERIK R.</Signature>
+    <Sub-Sign id="subsign" />
+    <Signature REFid="subsign">Peter Hummelgaard</Signature>
+    <PlaceOfSignature>Givet på Christiansborg Slot</PlaceOfSignature>
+    <JournalNumber>Justitsmin., j.nr. 2024-07872</JournalNumber>
+    <Ministry>Justitsministeriet</Ministry>
+  </Meta>
+  <TitelGruppe id="idfb6b963e-bf9e-4e1d-8ce4-3def2534b11b">
+    <Titel id="id629436f3-a00b-4a30-9267-b4cb2969270c">
+      <Linea>
+        <Char>Lov om ændring af retsplejeloven, lov om skifte af dødsboer og arveloven</Char>
+      </Linea>
+    </Titel>
+    <UnderTitel id="id623728a9-ed6b-4587-8ab6-ce295868a043">
+      <Linea>
+        <Char>(Revision af reglerne om Advokatsamfundets organer, udvidelse af adgangen til at opnå møderet for landsret, værgers betaling af sagsomkostninger og digital behandling af sager om skifte af dødsboer)</Char>
+      </Linea>
+    </UnderTitel>
+  </TitelGruppe>
+  <DokumentIndhold id="id0fd73a9a-d4af-4f85-b587-69cbea72f637">
+    <Hymne id="id360549a1-c24c-4bd4-9c2d-c32fa6dcf382">
+      <Exitus>
+        <Linea>
+          <Char>VI FREDERIK DEN TIENDE, af Guds Nåde Danmarks Konge, gør vitterligt:</Char>
+        </Linea>
+      </Exitus>
+      <Exitus>
+        <Linea>
+          <Char>Folketinget har vedtaget og Vi ved Vort samtykke stadfæstet følgende lov:</Char>
+        </Linea>
+      </Exitus>
+    </Hymne>
+    <AendringCentreretParagraf id="idf96c793f-9a84-48c9-9b5c-d0824899d4ae" localId="1">
+      <Explicatus>§ 1</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I retsplejeloven, jf. lovbekendtgørelse nr. 1160 af 5. november 2024, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id919028ea-e812-47b5-b38e-9de4ddab9563">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id8724652e-96e3-4c02-9993-7bc6a212a13b">
+          <AendringDefinition id="id81659980-d485-43e2-adab-67b59fc5c740">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 127 a, stk. 1,</Char>
+                <Char> indsættes efter »gælder også for«: »fællesskaber af advokater og«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idc04188a1-9681-4960-9080-78767de34c35">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id769a96ad-b0a8-4825-b0f8-60db5e9dd5e0">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id64f76b31-8daa-4d8b-92b0-6dae50f7e606">
+          <AendringDefinition id="id2592fcb4-6e82-4e96-bd3e-3bf703cd1126">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 133, stk. 4, 1. pkt.,</Char>
+                <Char> indsættes efter »§ 119, stk. 2, nr. 5«: », eller en sag for Arbejdsretten«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idfcf30838-ba58-40f5-b70e-ff94a6e31337">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idf1c6644b-fd81-4581-8875-0884c1c3b505">
+        <Explicatus>3.</Explicatus>
+        <Aendring id="ide8e612b8-ae0d-405a-bbea-a7eebe6d01c6">
+          <AendringDefinition id="id5dd7f348-2763-4211-a5d8-bbd89493ab73">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 133, stk. 4, 2. pkt.,</Char>
+                <Char> ændres »I så fald skal dette være« til: »Byretssagen, herunder den praktiske prøve, der er omhandlet i § 119, stk. 1, nr. 5, skal være«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id1a306fc0-57b5-455f-b955-bfde9b8d96a9">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idbd1af53b-29b3-48b9-b8c6-54627f637c71">
+        <Explicatus>4.</Explicatus>
+        <Aendring id="id6aef0204-b0fd-4ae6-bcac-9b36cd0de717">
+          <AendringDefinition id="id284ce70d-e9cc-4356-8255-4f2aa3bcf282">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 133, stk. 4,</Char>
+                <Char> indsættes efter 2. pkt. som nyt punktum:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id3af9b28e-d382-4487-9731-0dc140f2abf1">
+            <AendringNyTekst>
+              <Exitus>
+                <Linea>
+                  <Char>Sagen for Arbejdsretten skal indeholde en hovedforhandling.</Char>
+                </Linea>
+              </Exitus>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idfdfe9b19-9884-47b8-bfd3-aefd3304db50">
+        <Explicatus>5.</Explicatus>
+        <Aendring id="idb96a4656-61fd-44e4-9fed-880dc08340ca">
+          <AendringDefinition id="ide73ebdff-909e-47d0-8738-2668754ff74b">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 142</Char>
+                <Char> affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idb9363d10-55d1-47db-a36d-51531e4676a5">
+            <AendringNyTekst>
+              <Paragraf id="id9be0f1f0-9b5d-46d4-9846-4fecf02120ab" localId="142">
+                <Explicatus>§ 142.</Explicatus>
+                <Stk id="iddf12caf8-6576-47fb-91e3-77f41c53d779">
+                  <Exitus>
+                    <Linea>
+                      <Char>De regler, der er fastsat i medfør af § 127 om behandlingen af betroede midler, gælder for personer,</Char>
+                    </Linea>
+                  </Exitus>
+                  <Exitus id="id99046c74-2f09-4d37-a7e2-2debad4975fa">
+                    <Index>
+                      <Indentatio id="ide0e6c2a2-2c9f-4570-bf17-9afbe441b1e2" formaInd="Nummer">
+                        <Explicatus>1)</Explicatus>
+                        <Exitus>
+                          <Linea>
+                            <Char>hvis ret til at udøve advokatvirksomhed er ophørt i medfør af §§ 137-139,</Char>
+                          </Linea>
+                        </Exitus>
+                      </Indentatio>
+                      <Indentatio id="idd21a1436-78c2-4d81-bab2-356096cbc3f3" formaInd="Nummer">
+                        <Explicatus>2)</Explicatus>
+                        <Exitus>
+                          <Linea>
+                            <Char>der har deponeret sin beskikkelse i Justitsministeriet i medfør af § 141, eller</Char>
+                          </Linea>
+                        </Exitus>
+                      </Indentatio>
+                      <Indentatio id="id9590c238-c8ed-4f7f-8af4-929beb221d81" formaInd="Nummer">
+                        <Explicatus>3)</Explicatus>
+                        <Exitus>
+                          <Linea>
+                            <Char>der er frakendt retten til at udøve advokatvirksomhed i medfør af § 147 c, stk. 5 eller 8.</Char>
+                          </Linea>
+                        </Exitus>
+                      </Indentatio>
+                    </Index>
+                  </Exitus>
+                </Stk>
+                <Stk id="id7c2bf05e-a2a4-4759-bc67-ef35660117cf">
+                  <Explicatus>Stk. 2.</Explicatus>
+                  <Exitus>
+                    <Linea>
+                      <Char>Advokatrådet fører tilsyn med, at de personer, der er nævnt i stk. 1, overholder reglerne, som er fastsat i medfør af § 127.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+                <Stk id="id9696230a-89fe-4143-a512-05e2c90d4903">
+                  <Explicatus>Stk. 3.</Explicatus>
+                  <Exitus>
+                    <Linea>
+                      <Char>Reglerne gælder, indtil Advokatrådet bestemmer, at de skal ophøre hermed, dog højst i 12 måneder fra tidspunktet, hvor Advokatrådet er blevet bekendt med det forhold, som begrunder tilsynet efter stk. 2.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>Advokatrådet kan underrette den pågældendes klienter om det forhold, som begrunder tilsynet efter stk. 2 og om betydningen heraf.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+                <Stk id="idc5d05c9e-9980-48be-8dc4-b654ee81fac2">
+                  <Explicatus>Stk. 4.</Explicatus>
+                  <Exitus>
+                    <Linea>
+                      <Char>Stk. 2 og 3 finder tilsvarende anvendelse for et advokatselskab, jf. § 124, eller et fællesskab af advokater, der omdannes eller ændrer formål.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+                <Stk id="id43814bd6-cd8a-4611-8226-e1a458471704">
+                  <Explicatus>Stk. 5.</Explicatus>
+                  <Exitus>
+                    <Linea>
+                      <Char>De personer og selskaber, der er nævnt i stk. 1 og 4, kan indklages til Advokatnævnet for overtrædelse af de regler, som er fastsat i medfør af § 127, jf. stk. 1.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>For sagens behandling i Advokatnævnet finder reglerne i kapitel 15 b tilsvarende anvendelse.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idba90454f-1e57-482c-bfa2-477ce48d079e">
+        <Explicatus>6.</Explicatus>
+        <Aendring id="id5a7ccce6-1a6b-4bed-b7ee-e8031ac5ebae">
+          <AendringDefinition id="id347d754c-f4d5-4295-92c3-03846d0cb940">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143, stk. 2, 3. pkt., </Char>
+                <Char>og</Char>
+                <Char formaChar="Italic"> stk. 3, 2. pkt., </Char>
+                <Char>indsættes efter »for så vidt angår advokatselskaber, jf. § 124«: », og fællesskaber af advokater«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idd849f19b-64f1-4765-bcc6-b8d9bc9ad613">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id41eed4da-5269-4f52-890c-dab690353cfd">
+        <Explicatus>7.</Explicatus>
+        <Aendring id="id78b7e2ae-63dd-4956-9d08-e64c5a1e30d0">
+          <AendringDefinition id="id7c8843bb-5e2f-4bf3-b4eb-32054b0b8eb7">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143, stk. 7, 1. </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">2. pkt., </Char>
+                <Char>indsættes efter »en advokats autoriserede fuldmægtige«: », et fællesskab af advokater«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id882def68-40e5-4ad0-8333-8c0042e2de74">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id0bf3da52-2dfc-40d7-bd3c-b1d4d93bd1db">
+        <Explicatus>8.</Explicatus>
+        <Aendring id="id7c1b4979-d162-4a7f-8708-b29dd2d0e892">
+          <AendringDefinition id="id19246e64-6497-47c1-9aef-d7bf614ae5e5">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143, stk. 8, 1. pkt.,</Char>
+                <Char> ændres »skal indkaldes til en samtale med kredsbestyrelsen i en anden kreds end den« til: »skal indkaldes til en kollegial samtale med mindst to af Advokatrådets kontaktpersoner fra en anden retskreds end den«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id8c9035bf-fae4-4447-ab7b-75c48a2e3e55">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id5f4eaaa9-d6af-4cce-b9e1-aaa23c7fc736">
+        <Explicatus>9.</Explicatus>
+        <Aendring id="id4561ca82-a02a-49fc-9e42-645d6d962aff">
+          <AendringDefinition id="id4aa92438-fe42-416f-aefd-da745b0cc566">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143, stk. 8, 2. pkt.,</Char>
+                <Char> affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id0df6a0e7-86fe-4d11-9905-0ee95acc3181">
+            <AendringNyTekst>
+              <Exitus formaEx="Left">
+                <Linea>
+                  <Char>Justitsministeren fastsætter nærmere regler om kontaktpersonernes afholdelse af kollegiale samtaler.</Char>
+                </Linea>
+              </Exitus>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idc7ef8555-3aec-4463-a01d-a12b2461c5dd">
+        <Explicatus>10.</Explicatus>
+        <Aendring id="id0e501b75-f01b-4354-a5ec-a02b0b7afdef">
+          <AendringDefinition id="id9b8b9cec-ee13-4576-8d82-9a832a12e0a2">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143, stk. 9, 2. pkt., </Char>
+                <Char>affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idc12130f5-e122-436a-8a11-1871ad813e20">
+            <AendringNyTekst>
+              <Exitus formaEx="Left">
+                <Linea>
+                  <Char>Advokatrådet udpeger et antal kontaktpersoner, som bistår Advokatrådet.</Char>
+                </Linea>
+              </Exitus>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idf499b75f-9217-43ba-b530-d6843314ff54">
+        <Explicatus>11.</Explicatus>
+        <Aendring id="idcaae178c-907c-4557-889e-ea45720e4a70">
+          <AendringDefinition id="idadc82dd5-3e40-4053-8e6d-b5b1fe6c1595">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143 a, stk. 4, </Char>
+                <Char>indsættes efter »oplysninger om autoriserede fuldmægtige,«: »fællesskaber af advokater,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idad07f449-1a90-432a-9b49-ba9dc1024df8">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id9ec51c34-4778-412d-87da-81342754edb0">
+        <Explicatus>12.</Explicatus>
+        <Aendring id="id27ff1fad-fe72-440c-a405-5f62181abb4f">
+          <AendringDefinition id="idfda37780-cb34-4fbc-a531-df9e0aa131cd">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 143 b, stk. 1, 1. pkt., </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 2 </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">3, </Char>
+                <Char>ændres »kredsbestyrelsernes medlemmer« til: »Advokatrådets kontaktpersoner«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idcb177d55-fb99-4797-8310-1ac685d96fc4">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id0d6c03ec-23f2-429a-bb4d-7f564af124e3">
+        <Explicatus>13.</Explicatus>
+        <Aendring id="id7120ba1d-ba2b-4bbb-a3c6-c27d4bf050af">
+          <AendringDefinition id="id7a38d362-5367-49c0-bb99-402c21e3fd94">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 144, stk. 1, 6. pkt., </Char>
+                <Char>ændres »for en periode af 6 år« til: »for en periode af 4 år og har ret til at blive genudpeget for en periode på yderligere 2 år«, og i </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">7. pkt.</Char>
+                <Char> indsættes efter »Der er«: »herefter«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idbe11fdb0-f46e-4599-9765-8732f382d0c5">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idf94f2614-816c-4413-bf5a-daaa66d46cee">
+        <Explicatus>14.</Explicatus>
+        <Aendring id="idb31014c3-946a-46f4-a795-000fb97cc4fb">
+          <AendringDefinition id="ida6434da8-557a-432e-be8b-0d23474601b8">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 144, stk. 3,</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ide8c5d0f0-2c06-4c7b-adaa-232342e95473">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="id2c304e58-1c11-458d-b651-e346e5f76988">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 4 bliver herefter stk. 3.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="id0f6cac7d-ac13-4101-844b-28a015a949ef">
+        <Explicatus>15.</Explicatus>
+        <Aendring id="idcf1508c8-96ae-4c35-90dc-d8e99860681c">
+          <AendringDefinition id="ida4319e89-8372-4f6e-81f5-b59768a4197b">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 145</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id96b1b232-bddb-4a43-9206-cfc1ee315726">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ida0b376d9-6b45-405c-95ec-42719bf85fba">
+        <Explicatus>16.</Explicatus>
+        <Aendring id="idd69dba6e-1281-42dc-b91b-c9aed7c546e6">
+          <AendringDefinition id="id40a0f8f4-7792-4962-b2a5-58d0f13baaec">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 145 a, 2. pkt.,</Char>
+                <Char> udgår »trykkes og«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4193669e-3593-462e-928f-0b9f54d14ca4">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id869e8f4f-017b-499d-87c2-e88a0a98ac51">
+        <Explicatus>17.</Explicatus>
+        <Aendring id="idbbaba15a-19f3-4615-8e45-29a64f31a9aa">
+          <AendringDefinition id="id054afbf4-895e-490a-a0e4-af61b9a2ec96">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 146, stk. 1, 1. pkt., § 147 b, stk. 1, </Char>
+                <Char>og</Char>
+                <Char formaChar="Italic"> § 147 c, stk. 1, 1. pkt., </Char>
+                <Char>og</Char>
+                <Char formaChar="Italic"> stk. 2, 1. pkt., </Char>
+                <Char>indsættes efter »en advokat,«: »et fællesskab af advokater,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id48904a1e-1be5-4c85-94b2-236c1a475fb3">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ida321f9a3-3664-4885-aed1-966a8b464f2f">
+        <Explicatus>18.</Explicatus>
+        <Aendring id="id97228780-444f-4188-bee3-1d9d9630a538">
+          <AendringDefinition id="id2e95f8b3-d608-4991-9c30-bcef429336e4">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 146 </Char>
+                <Char>indsættes efter stk. 2 som nye stykker:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id9472b76f-2bf3-494e-9a45-cc17d8315c91">
+            <AendringNyTekst>
+              <Stk id="id00d8d11f-03a8-412c-b076-1697a9c122b0">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Advokatnævnet kan af egen drift eller på begæring beslutte at genoptage behandlingen af en klage, hvis særlige grunde taler herfor, herunder særlig hvis der fremkommer nye, væsentlige oplysninger, der forventes at kunne føre til et andet resultat.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id1efaf6ad-be2b-441f-a3b3-7dff1cfa7aa2">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>En begæring om genoptagelse af en klage skal indgives, inden 1 år efter at parten er blevet meddelt nævnets afgørelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnet kan behandle en begæring om genoptagelse, der er indgivet senere, når fristoverskridelsen er rimeligt begrundet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="id2195c8ac-42ac-40e9-8579-126d56dc1aa3">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 3 bliver herefter stk. 5.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="id92765af0-ad0f-4491-b315-b34f097f1c38">
+        <Explicatus>19.</Explicatus>
+        <Aendring id="id6af810a6-92e1-44ee-afcc-2648e9e07e2b">
+          <AendringDefinition id="idf14a1bfc-a8e7-40a9-b607-092045bb4e3d">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 147 b</Char>
+                <Char> indsættes efter stk. 3 som nye stykker:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idab7d2ce1-f3e9-452a-bf97-51d4d920a4f8">
+            <AendringNyTekst>
+              <Stk id="id17d9468b-5a95-4be4-a13e-84527280447e">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Advokatnævnet kan af egen drift eller på begæring beslutte at genoptage behandlingen af en klage, hvis særlige grunde taler herfor, herunder særlig hvis der fremkommer nye, væsentlige oplysninger, der forventes at kunne føre til et andet resultat.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id777522af-aa42-408a-b68e-f6981a60fe52">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>En begæring om genoptagelse af en klage skal indgives, inden 1 år efter at parten er blevet meddelt nævnets afgørelse.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Nævnet kan behandle en begæring om genoptagelse, der er indgivet senere, når fristoverskridelsen er rimeligt begrundet.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="id0ae426af-59b0-4303-b5bb-f19c015da1aa">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 4 bliver herefter stk. 6.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="id7012663e-df01-4552-b048-3fffe9eb7043">
+        <Explicatus>20.</Explicatus>
+        <Aendring id="id72509343-2a98-41b1-b9b0-a63552f8bb02">
+          <AendringDefinition id="idc342c663-a7ce-445b-b5af-cdef2812cbc3">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 147 c, stk. 1, 1. pkt.,</Char>
+                <Char> indsættes</Char>
+                <Char formaChar="Italic"></Char>
+                <Char>efter »kan nævnet tildele advokaten,«: »fællesskabet af advokater,«, og efter</Char>
+                <Char formaChar="Bold"></Char>
+                <Char>»pålægge vedkommende« indsættes: », fællesskabet«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id80ec1474-a9d9-4c31-8dec-9e38d67830a1">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idb78847b9-d387-4144-ac7f-90e84a1154da">
+        <Explicatus>21.</Explicatus>
+        <Aendring id="id93c551c1-8e2c-4f1b-9986-5bdd366324ae">
+          <AendringDefinition id="id09084af3-38c4-48c2-80d0-bbb1bcee7cee">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 147 c, stk. 8, 3. pkt.,</Char>
+                <Char> ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idfb4391ed-348e-4b00-ae13-8c3c2aa3594a">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id132c377e-3d0e-411d-badb-237c965ef61d">
+        <Explicatus>22.</Explicatus>
+        <Aendring id="idb17ee395-c0f3-417d-9795-ef39496364fe">
+          <AendringDefinition id="idb6907dbb-8adb-4aae-802c-000dd64e020c">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 147 c, stk. 11, 1. pkt.,</Char>
+                <Char> indsættes</Char>
+                <Char formaChar="Italic"></Char>
+                <Char>efter »klageren, advokaten,«: »fællesskabet af advokater,«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id3979e716-af40-4264-966d-258502b937e1">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idd623b076-deb0-4e8e-b6fc-fa061d57544e">
+        <Explicatus>23.</Explicatus>
+        <Aendring id="id3ed6c907-e554-47b9-a002-f7f78516bb75">
+          <AendringDefinition id="id5700a294-e0d9-4e12-a793-0afd65b5134a">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 147 d, stk. 1, 1 pkt., </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 3, 1. pkt., </Char>
+                <Char>indsættes</Char>
+                <Char formaChar="Italic"></Char>
+                <Char>efter »advokaten,«: »fællesskabet af advokater,«, og i </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 3, 2. pkt.,</Char>
+                <Char> indsættes efter</Char>
+                <Char formaChar="Bold"></Char>
+                <Char>»advokaten«: », fællesskabet af advokater«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idf369ed55-dcb6-49de-a155-5ca2c49389fd">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id5d6fbac0-4daa-4b2c-8b4a-abf54f163272">
+        <Explicatus>24.</Explicatus>
+        <Aendring id="idd1aaf08c-a343-4392-ad8b-306cd8062534">
+          <AendringDefinition id="id35f1e930-8f49-4642-9a8b-33fe51d89d20">
+            <Exitus>
+              <Linea>
+                <Char>Efter kapitel 15 b indsættes i </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">første bog, syvende afsnit:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id14091524-d7c1-4ac3-aa39-fd294de0ecee">
+            <AendringNyTekst>
+              <Kapitel id="idcd05e20c-8972-4f09-bef9-699288f90bcf" localId="15c">
+                <Explicatus>Kapitel 15 c</Explicatus>
+                <Rubrica id="id55e87d35-74b4-4373-a340-3dc557a7f187">
+                  <Linea>
+                    <Char formaChar="Italic">Sager om valgbarhed</Char>
+                  </Linea>
+                </Rubrica>
+                <ParagrafGruppe>
+                  <Paragraf id="idc040f699-453c-4d06-93f5-0a0e16b9161a" localId="147h">
+                    <Explicatus>§ 147 h.</Explicatus>
+                    <Stk id="id7d523d42-7ad6-4590-8c6c-3b4e0d5bb5df">
+                      <Exitus>
+                        <Linea>
+                          <Char>Sager om en advokats valgbarhed til Advokatrådet og Advokatnævnet kan af Advokatrådet indbringes for Advokatnævnet.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="ide908cf93-4809-4ca3-8d44-4ce7401536da">
+                      <Explicatus>Stk. 2.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Er en advokat ved kendelse inden for de seneste 5 år blevet pålagt en bøde på over 20.000 kr., men under 60.000 kr., jf. § 147 c, stk. 1, kan Advokatnævnet fratage advokaten valgbarheden, hvis de udviste forhold i almindeligt omdømme gør den pågældende uværdig til at være medlem af Advokatrådet eller Advokatnævnet.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id5dcbc5a9-be00-420a-b731-f707e44abbf6">
+                      <Explicatus>Stk. 3.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Frakendelse af valgbarheden gælder for den aktuelle valgperiode for henholdsvis Advokatrådet og Advokatnævnet.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id1ceea2bb-148f-444b-b3ff-e3a24dcaf868">
+                      <Explicatus>Stk. 4.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Justitsministeren kan fastsætte nærmere regler om Advokatnævnets behandling af sager om valgbarhed.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                  </Paragraf>
+                  <Paragraf id="idcdfa6f75-8191-4413-be2d-f588707ff8f9" localId="147i">
+                    <Explicatus>§ 147 i.</Explicatus>
+                    <Stk id="id2118b0be-848d-41ad-9026-36af812acdd7">
+                      <Exitus>
+                        <Linea>
+                          <Char>Advokatnævnets afgørelse efter § 147 h, stk. 2, kan indbringes for retten af advokaten.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Retten kan stadfæste eller ophæve afgørelsen.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id723912d0-428a-4e95-be8c-ab541c8940d0">
+                      <Explicatus>Stk. 2.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Indbringelse skal ske, inden 4 uger efter at afgørelsen er meddelt den pågældende.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id6e6c9f4d-aec0-41f5-8cad-8f254ed8eab9">
+                      <Explicatus>Stk. 3.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Afgørelsen indbringes, ved at advokaten anlægger sag mod Advokatnævnet i den borgerlige retsplejes former.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Sagen anlægges ved den ret, i hvis kreds advokaten har kontor.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id0f8bb28e-48c5-4f6e-b978-c0467c5108f6">
+                      <Explicatus>Stk. 4.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Anmodning om sagsanlæg har ikke opsættende virkning, medmindre retten undtagelsesvis beslutter dette.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Anke har ikke opsættende virkning.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                  </Paragraf>
+                </ParagrafGruppe>
+              </Kapitel>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id1003812d-865b-4cec-912b-0f76cba05916">
+        <Explicatus>25.</Explicatus>
+        <Aendring id="id091072f8-780c-4799-b5a3-42f3d4404747">
+          <AendringDefinition id="ida78bc771-7880-41ff-934e-10dfe293f7cf">
+            <Exitus>
+              <Linea>
+                <Char>Efter § 319 indsættes:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id8800e82f-bb00-4ab6-960a-bad253b4b39b">
+            <AendringNyTekst>
+              <Paragraf id="ide8fe7af5-9305-4434-8c4c-7489daa6829d" localId="319a">
+                <Explicatus>§ 319 a.</Explicatus>
+                <Stk id="id71f99669-60ce-49ba-b76b-7178c3ace46f">
+                  <Exitus>
+                    <Linea>
+                      <Char>Retten kan beslutte, at den, der som værge for en mindreårig part har anlagt eller appelleret en sag, helt eller delvis skal betale de sagsomkostninger, som det ellers ville påhvile den mindreårige part at betale.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id87aab7a8-6709-4ea3-9a1c-3a73cb07b54d">
+        <Explicatus>26.</Explicatus>
+        <Aendring id="ide9ae6ca5-4dd4-4cb8-89e1-64999a812b2f">
+          <AendringDefinition id="id2221fc5f-c9ab-41f5-b866-598f5ea91bb7">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 353 a</Char>
+                <Char> indsættes efter »heri,«: »eller hvis«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id80773d43-590f-4b55-8d36-3e10c4de0b78">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id1f723920-8891-4a20-8b58-cf187dab3cdf">
+        <Explicatus>27.</Explicatus>
+        <Aendring id="id3ae6be21-cf12-4f8a-b5bb-61d1cc09538b">
+          <AendringDefinition id="id838c7525-cdb6-4b62-8832-a9da0c7ea8cc">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 380, stk. 1, 1. </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">2. pkt.,</Char>
+                <Char> ændres »2 uger« til: »8 uger«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id4550d49d-eea3-4fb3-bd1f-d9f00da1f1a6">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idc7250cdb-98be-414a-b023-aedbdd5e6700">
+        <Explicatus>28.</Explicatus>
+        <Aendring id="id29051b7a-c37e-4cdf-8659-9f0f8a5a01d1">
+          <AendringDefinition id="idd2649994-68be-49d0-90e9-799219d45241">
+            <Exitus>
+              <Linea>
+                <Char>Efter § 430 indsættes i </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">kapitel 40:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id336b0fcb-193e-4ec7-a17f-31f22a80722c">
+            <AendringNyTekst>
+              <Paragraf id="id6e8981e4-effa-4010-8da2-fd4d1fc98aa9" localId="431">
+                <Explicatus>§ 431.</Explicatus>
+                <Stk id="id8a468a60-6c8c-426d-932b-2ec3fa293f0c">
+                  <Exitus>
+                    <Linea>
+                      <Char>Retten kan med parternes samtykke bestemme, at sagen afgøres uden mundtligt retsmøde, når særlige grunde taler derfor.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>Retten træffer i så fald bestemmelse om parternes udveksling af skriftlige procedureindlæg.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+                <Stk id="ide558ea87-b538-4ce3-b2c2-117d1b283a93">
+                  <Explicatus>Stk. 2.</Explicatus>
+                  <Exitus>
+                    <Linea>
+                      <Char>Indleverer en part ikke rettidigt sit første procedureindlæg, finder § 418, stk. 1 og 2, tilsvarende anvendelse.</Char>
+                    </Linea>
+                    <Linea>
+                      <Char>Indleverer en part ikke rettidigt et senere procedureindlæg, slutter retten den skriftlige procedure og optager sagen til afgørelse.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idbaa3f3b4-7b9b-47cd-a8e7-53585766b7b0" localId="2">
+      <Explicatus>§ 2</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I lov om skifte af dødsboer, jf. lovbekendtgørelse nr. 1807 af 3. september 2021, som ændret ved § 3 i lov nr. 697 af 24. maj 2022, § 44 i lov nr. 679 af 3. juni 2023 og § 4 i lov nr. 1553 af 12. december 2023, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="idca6662c1-1f2e-43bf-98a0-39f18450f067">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id4d43e42a-4996-4c73-96bf-d6550b0434bb">
+          <AendringDefinition id="id429c6baf-e4b1-4b2f-b24a-f62dac83d656">
+            <Exitus>
+              <Linea>
+                <Char>Efter kapitel 2 indsættes:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idcea0d16e-7d34-440c-af40-a87aa843aa05">
+            <AendringNyTekst>
+              <Kapitel id="id8149b6c1-587c-47b6-b302-00529d81e3d3" localId="2a">
+                <Explicatus>Kapitel 2 a</Explicatus>
+                <Rubrica id="idce3a9d27-4213-4f70-96eb-7dc9c92dda79">
+                  <Linea>
+                    <Char formaChar="Italic">Digital behandling</Char>
+                  </Linea>
+                </Rubrica>
+                <ParagrafGruppe>
+                  <Paragraf id="idbd54a240-faac-42c2-a5cb-07cb5832e6f3" localId="3a">
+                    <Explicatus>§ 3 a.</Explicatus>
+                    <Stk id="idb059d127-fc9b-4f28-a437-0bb6ab1669b2">
+                      <Exitus>
+                        <Linea>
+                          <Char>Sager om skifte af dødsboer og skifte af en længstlevende ægtefælles del af fællesboet, herunder skifte af uskiftet bo, mens den længstlevende ægtefælle er i live, behandles ved anvendelse af domstolenes skifteportal.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Enhver skriftlig meddelelse til skifteretten om dødsboskiftesager skal gives på skifteportalen, jf. dog stk. 3-6 og 9.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id13b726b1-a5a9-4e5d-b1b8-558a1821e06f">
+                      <Explicatus>Stk. 2.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>En digital meddelelse efter stk. 1 anses for at være kommet frem, når den er tilgængelig for skifteretten på domstolenes skifteportal.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id5854fd54-1934-4cc3-a942-f7b708bc9c0e">
+                      <Explicatus>Stk. 3.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Skifteretten kan beslutte at undtage en bruger fra at anvende domstolenes skifteportal, hvis der foreligger særlige forhold, som gør, at vedkommende må forventes ikke at kunne anvende skifteportalen.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Skifteretten kan endvidere beslutte at udelukke en bruger fra at anvende domstolenes skifteportal, hvis brugeren anvender skifteportalen til at fremsætte et stort antal ensartede anmodninger.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Skifteretten beslutter samtidig, hvordan sagen skal behandles, og hvordan meddelelser og dokumenter skal gives.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id2d420cfc-1d49-4b04-affe-6b66828719f5">
+                      <Explicatus>Stk. 4.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Skifteretten kan beslutte, at en sag ikke skal behandles, eller at en meddelelse eller et dokument ikke skal gives til skifteretten ved anvendelse af domstolenes skifteportal, hvis navnlig hensynet til statens sikkerhed, personers liv eller helbred eller dokumenternes format eller omfang taler for det.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Skifteretten beslutter samtidig, hvordan sagen skal behandles, og hvordan meddelelser og dokumenter skal gives.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id2df3e36d-7bd3-48d4-9135-2f870b3d97cd">
+                      <Explicatus>Stk. 5.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Vedkommende retspræsident kan i særlige situationer, herunder hvis brugerne ikke kan anvende domstolenes skifteportal på grund af lokale tekniske nedbrud eller driftsforstyrrelser, beslutte, at alle eller visse af skifterettens sager i en nærmere afgrænset periode ikke skal behandles på skifteportalen.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Retspræsidenten beslutter samtidig, hvordan de omhandlede sager skal behandles, og hvordan meddelelser og dokumenter skal gives.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id990fa0de-47aa-4997-bd61-1d272d937c63">
+                      <Explicatus>Stk. 6.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Skifteretten kan ved tekniske nedbrud eller driftsforstyrrelser, der gør, at en bruger ikke kan anvende domstolenes skifteportal, beslutte, hvordan sagen skal behandles, og hvordan meddelelser og dokumenter skal gives til skifteretten.</Char>
+                        </Linea>
+                        <Linea>
+                          <Char>Skifteretten kan beslutte, at en anmeldelse af en fordring eller andet krav mod afdøde, jf. § 10 a, stk. 1, 1. pkt., der er indgivet til skifteretten på anden måde end på domstolenes skifteportal, skal anses for at være kommet frem til skifteretten, jf. stk. 2, i tilfælde, hvor brugeren ikke har kunnet anvende skifteportalen på grund af tekniske nedbrud eller driftsforstyrrelser, og hvor brugeren ikke med rimelighed har kunnet anmode skifteretten om at træffe beslutning efter 1. pkt.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id9e995252-4cfe-4341-b54e-2dd4d04ae2a3">
+                      <Explicatus>Stk. 7.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Bestemmelserne i stk. 1-6 og 9 finder tilsvarende anvendelse på sager, der behandles af landsretterne og Højesteret.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id67cf0dcf-0577-4b09-a47e-dfefc9247a6b">
+                      <Explicatus>Stk. 8.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Domstolsstyrelsen kan fastsætte nærmere regler om anvendelse af domstolenes skifteportal, herunder om indførelse af data på skifteportalen.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id7284e4ef-e6a2-4007-a679-80faf85dded7">
+                      <Explicatus>Stk. 9.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Domstolsstyrelsen kan fastsætte regler om, hvordan en meddelelse eller et dokument skal gives til skifteretten ved tekniske nedbrud eller driftsforstyrrelser på domstolenes it-systemer, der gør, at domstolenes skifteportal ikke kan anvendes.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                    <Stk id="id90c88965-1dae-44ea-813c-0fa2d78fac3c">
+                      <Explicatus>Stk. 10.</Explicatus>
+                      <Exitus>
+                        <Linea>
+                          <Char>Domstolsstyrelsen kan fastsætte regler om, at en person, som skifteretten påtænker at udpege som bobestyrer, skal oplyse personnummer og give andre nærmere bestemte oplysninger til brug for udpegelsen som bobestyrer, og om skifteretternes registrering og behandling af disse oplysninger.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                  </Paragraf>
+                  <Paragraf id="id9e74b6d4-ada8-46b9-b724-0408a18573de" localId="3b">
+                    <Explicatus>§ 3 b.</Explicatus>
+                    <Stk id="id7758091d-0cf0-4745-92ab-2e944482a3a3">
+                      <Exitus>
+                        <Linea>
+                          <Char>Skifteretten kan bestemme, at en meddelelse til skifteretten skal forsynes med original underskrift, når skifteretten finder anledning til det.</Char>
+                        </Linea>
+                      </Exitus>
+                    </Stk>
+                  </Paragraf>
+                </ParagrafGruppe>
+              </Kapitel>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id0b0cd9c1-f34a-4372-a3a5-b0af3855e59e">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="idd965e458-6957-402c-9017-05fcd8bc60ec">
+          <AendringDefinition id="id1bd9ccdb-9f2e-45ed-aa16-b8cefda2fd8c">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 8, stk. 2, 2. pkt.,</Char>
+                <Char> ændres »§ 10 a, stk. 5-8 og 10« til: »§ 3 a, stk. 3-6 og 9«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idf2974b36-df4b-429b-8360-ffdbae8a125b">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ideb7e2f05-af99-451c-96a7-fd141dd1f91f">
+        <Explicatus>3.</Explicatus>
+        <Aendring id="id23f2ff33-3050-47e8-ab6f-22bc8d02af6f">
+          <AendringDefinition id="idd46e9f11-1708-4384-9faf-c203d7c5e5a1">
+            <Exitus>
+              <Linea>
+                <Char>I</Char>
+                <Char formaChar="Italic"> § 10 a, stk. 1, 3. pkt., </Char>
+                <Char>og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">stk. 2, 2. pkt., </Char>
+                <Char>ændres »dog stk. 5-8 og 10« til: »dog § 3 a, stk. 3-6 og 9«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id708cb034-fe4c-470a-b9c5-55c0023ee59a">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id6fb37b04-af85-4c96-9da0-379c819d0ea1">
+        <Explicatus>4.</Explicatus>
+        <Aendring id="idf9109ea8-0511-48d0-8967-6e01d7a72e40">
+          <AendringDefinition id="ide4bf328d-5995-436b-9af7-f7d56a6c6819">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 10 a, stk. 3 </Char>
+                <Char>og</Char>
+                <Char formaChar="Italic"> 5-10, </Char>
+                <Char>ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ida40cbe42-531d-4104-a53a-3a4df0519677">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+        <Rykningsklausul id="idb152441a-3210-496e-88c5-103504fabf78">
+          <Exitus>
+            <Linea>
+              <Char>Stk. 4 bliver herefter stk. 3.</Char>
+            </Linea>
+          </Exitus>
+        </Rykningsklausul>
+      </AendringsNummer>
+      <AendringsNummer id="ide23f3117-a433-4037-a907-3c00c8a6010f">
+        <Explicatus>5.</Explicatus>
+        <Aendring id="idf0ec66cc-0b31-44b5-8e4f-94859c21fca2">
+          <AendringDefinition id="id50a7fcc3-f658-4338-9c41-fe0b0dc1caeb">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 10 a, stk. 4,</Char>
+                <Char> der bliver stk. 3, ændres »dog stk. 5-8 og 10« til: »dog § 3 a, stk. 3-6 og 9«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id0935e5ea-9bc4-4961-a9b2-9290a34e729b">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id2f1d6b07-ee06-4700-b97e-e80263000119">
+        <Explicatus>6.</Explicatus>
+        <Aendring id="idc622ff8e-2390-4d0d-9d0b-46a65b120317">
+          <AendringDefinition id="id345028e0-b306-4e8a-8eb8-3bc573465d35">
+            <Exitus>
+              <Linea>
+                <Char>I</Char>
+                <Char formaChar="Italic"> § 10 a, stk. 4,</Char>
+                <Char> der bliver stk. 3, ændres »portalen« til: »skifteportalen«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ide8e00c0b-9b8c-4a51-8e7f-7bbe3424eaa7">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id1c473aaf-7d76-43fa-ada4-5e5cb0c042f7">
+        <Explicatus>7.</Explicatus>
+        <Aendring id="ide02bf1e2-f635-4173-bd4b-eeb6e0c7ba9d">
+          <AendringDefinition id="id67445dde-62c5-4715-9a7b-2081eb362f5a">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 22, stk. 4, § 24, stk. 4,</Char>
+                <Char> og </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 25, stk. 4, </Char>
+                <Char>affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="ida29d1b54-b49e-44eb-a01d-36fc2afedb75">
+            <AendringNyTekst>
+              <Stk id="id52fb5754-6864-45a8-87ce-cd238e590e68">
+                <Explicatus>Stk. 4.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Skifteretten indkalder senest i forbindelse med boets udlevering boets kreditorer efter reglerne om proklama i kapitel 20.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ide39560b6-e0a7-4a24-a7f0-b5a91caaa035">
+        <Explicatus>8.</Explicatus>
+        <Aendring id="id01c136fb-9a4a-4c25-9db3-82c2464657a1">
+          <AendringDefinition id="id0078f798-94c3-4a9b-abbc-5c93a449d933">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 42, stk. 2,</Char>
+                <Char> ophæves, og i stedet indsættes:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id2cb25404-68f3-4e31-b8e9-cb6cbf52e4d7">
+            <AendringNyTekst>
+              <Stk id="ide0a8ec0a-ef06-4259-9bbe-44813bdc6655">
+                <Explicatus>Stk. 2.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Skifteretten videregiver samtidig til bobestyrer oplysninger om afdøde fra Det Centrale Personregister (CPR), oplysninger om afdødes testamentariske dispositioner fra Centralregistret for Testamenter eller på anden måde, oplysning om en eventuel afgørelse fra Familieretshuset om ikraftsættelse af en fremtidsfuldmagt oprettet af afdøde og oplysninger om afdødes skatteforhold.</Char>
+                  </Linea>
+                  <Linea>
+                    <Char>Var afdøde gift ved dødsfaldet, videregiver skifteretten endvidere oplysninger om den længstlevende ægtefælles skatteforhold og oplysninger om en eventuel ægtepagt fra Tinglysningsretten til bobestyrer.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+              <Stk id="id0be902b3-6c88-400d-a831-24e77d0b0d2f">
+                <Explicatus>Stk. 3.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Skifteretten indkalder senest i forbindelse med boets udlevering boets kreditorer efter reglerne om proklama i kapitel 20.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id5f1dfe32-651c-4fa7-9e87-a7a48a922f03">
+        <Explicatus>9.</Explicatus>
+        <Aendring id="id09abaf1b-d762-4f71-bf54-039425596288">
+          <AendringDefinition id="id7461c19a-5a19-4fdd-a2d2-329ca7c426cb">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 46</Char>
+                <Char> affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idec420819-92da-41ec-a6b4-4a1bbaeeb554">
+            <AendringNyTekst>
+              <Paragraf id="idd76bf340-98cc-49b4-b118-e360d11f9f0e" localId="46">
+                <Explicatus>§ 46.</Explicatus>
+                <Stk id="id80868b6e-2ab4-4df5-b944-b6e8bf373fd7">
+                  <Exitus>
+                    <Linea>
+                      <Char>Bobestyreren registrerer anmeldte fordringer og andre krav på betryggende måde.</Char>
+                    </Linea>
+                  </Exitus>
+                </Stk>
+              </Paragraf>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ida7865bf1-4476-404a-ba82-5ef7493cdb87">
+        <Explicatus>10.</Explicatus>
+        <Aendring id="id5cbb44a1-3630-4f91-aaa1-3b971a24ea16">
+          <AendringDefinition id="idc9cdc2d8-1519-4831-8a9a-2478136c31f6">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 52, stk. 2, 1. pkt.,</Char>
+                <Char> ændres », skifteretten og told- og skatteforvaltningen« til: »og skifteretten, der videregiver åbningsstatus til told- og skatteforvaltningen«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id009cc429-be95-47d3-aeb1-2f8a73002a31">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ide2345701-9ac0-4a41-ba94-369a3eb0e066">
+        <Explicatus>11.</Explicatus>
+        <Aendring id="ida3e800cd-6203-4616-8475-034c2bc96af7">
+          <AendringDefinition id="id8d0b445e-75b8-42e9-b15d-24970a984ad2">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 68, stk. 3,</Char>
+                <Char> ændres »told- og skatteforvaltningen og til skifteretten« til: »skifteretten, der videregiver den endelige boopgørelse til told- og skatteforvaltningen«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="iddec3fb46-daff-4912-a4fd-3581a5e2ce4a">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id389d6ffa-0f2d-47ea-8915-eb37d1a838ed">
+        <Explicatus>12.</Explicatus>
+        <Aendring id="id04b52e9f-f84f-488c-a7c4-45f83b0f9641">
+          <AendringDefinition id="idea72d83b-31d7-4eef-87e8-6bba470e6359">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 69, stk. 1,</Char>
+                <Char> indsættes som </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">2. pkt.:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idf8a0cafc-8442-434f-ae00-04fe049d5046">
+            <AendringNyTekst>
+              <Exitus formaEx="Left">
+                <Linea>
+                  <Char>Skifteretten giver told- og skatteforvaltningen meddelelse om afgørelsen.</Char>
+                </Linea>
+              </Exitus>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="idb88f4e30-ff3a-4fee-82ac-67fe65b2bee5">
+        <Explicatus>13.</Explicatus>
+        <Aendring id="id07b7fb3a-23fc-4ca6-8991-ef96f6dc22a5">
+          <AendringDefinition id="ide1d5a93d-c181-47b2-8532-4b069e2c7fff">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 69, stk. 2,</Char>
+                <Char> udgår »samt told- og skatteforvaltningen«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id2317ff29-94f4-4b9f-bf33-993d9f87a3fc">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="ide008e013-a8ad-463a-bb27-f93dc3c57c01">
+        <Explicatus>14.</Explicatus>
+        <Aendring id="id933602e2-e2a0-47d5-87b6-5f8d25d96f78">
+          <AendringDefinition id="id4f00d5b2-918e-41d9-980c-ade05a973626">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 83, stk. 2, nr. 2,</Char>
+                <Char> ændres ».</Char>
+              </Linea>
+              <Linea>
+                <Char>Krav sikret ved håndpanteret i et ejerpantebrev undtages dog« til: », dog undtages krav sikret ved underpanteret i et ejerpantebrev«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idb7f9c28d-632f-4efb-8a54-f44276f901be">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id3844b40c-44f0-4df0-8715-11a28249970e">
+        <Explicatus>15.</Explicatus>
+        <Aendring id="id636dc9a6-38c8-4d5d-b86d-d0c820d3c2e3">
+          <AendringDefinition id="id0ca6cdb7-3e33-44a1-baef-42a901d8ddae">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 96, stk. 1,</Char>
+                <Char> ændres »skriftligt til skifteretten eller til bobestyreren, der videresender« til: »til skifteretten på domstolenes skifteportal eller skriftligt til bobestyreren, der videregiver«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id6cdeb75f-3526-4b3a-b447-1d72919fa431">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id00b3e9fc-1618-4b64-a36d-ea5d950c1ba9">
+        <Explicatus>16.</Explicatus>
+        <Aendring id="id284fa746-25f8-4a31-99b6-0beb0a132a84">
+          <AendringDefinition id="ideaa612c6-85b8-4c41-904a-f09a51e7f0b5">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 96, stk. 4,</Char>
+                <Char> ændres », at klage over bobestyrer skal udfærdiges på en særlig blanket« til: »udfærdigelse af klager over bobestyrer«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="idfbd9535e-ad7f-46d4-a15a-69643aeae7a2">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id8ebb3a14-06b9-403e-ad8f-f80cff654569">
+        <Explicatus>17.</Explicatus>
+        <Aendring id="id1bdd5560-27ae-4d61-b618-afb622c18b82">
+          <AendringDefinition id="id5c8845f5-7bd4-4c64-9a17-36a8ebcfbff6">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 105, stk. 2, 1. pkt.,</Char>
+                <Char> ændres »§ 7, stk. 3, § 10 a, stk. 5, 2. pkt., og stk. 6-8« til: »§ 3 a, stk. 3, 2. og 3. pkt., og stk. 4-6, § 7, stk. 3«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id587463eb-dc59-482b-be0d-4906a2f9f39d">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id32e4580a-b5fe-49a5-98db-b617b4d2515d">
+        <Explicatus>18.</Explicatus>
+        <Aendring id="id1acb2439-0f42-4aed-8bb1-15e8edc4ba19">
+          <AendringDefinition id="idef3349fd-edf0-4f04-b23d-ebd8f0f668a0">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 105, stk. 3, 1. pkt., </Char>
+                <Char>ændres »§ 10 a, stk. 5, 1. pkt.« til: »§ 3 a, stk. 3, 1. pkt.«</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id722c5a9d-fe76-440c-939f-fb96b62e7abc">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id82ed5bc1-dca5-446b-9490-4e8c2c0585c9">
+        <Explicatus>19.</Explicatus>
+        <Aendring id="ide70a87d5-9c9c-4bec-a1db-47ff8cd497eb">
+          <AendringDefinition id="id178297b1-bbc6-4d9b-b7a7-23d3a32d9aeb">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">Kapitel 31 a</Char>
+                <Char formaChar="Bold"></Char>
+                <Char>ophæves.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id882b0966-6a8b-42f4-aa68-552f1b9e93c7">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <AendringCentreretParagraf id="idd1ea7ecd-d098-4f33-a787-0132cbd1f417" localId="3">
+      <Explicatus>§ 3</Explicatus>
+      <Exitus>
+        <Linea>
+          <Char>I arveloven, jf. lovbekendtgørelse nr. 1347 af 15. juni 2021, foretages følgende ændringer:</Char>
+        </Linea>
+      </Exitus>
+      <AendringsNummer id="id2e3ddc0f-9bf4-4d92-927e-a6883d71fd3e">
+        <Explicatus>1.</Explicatus>
+        <Aendring id="id8b7ef220-e53f-4b91-b32d-35276e1a99e1">
+          <AendringDefinition id="idf7ae79ad-0fa5-49d1-8c8c-d2a25c5432c4">
+            <Exitus>
+              <Linea>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 22, stk. 5,</Char>
+                <Char> affattes således:</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="iddff65bb3-ac3f-4865-9fb6-7e5b2e916339">
+            <AendringNyTekst>
+              <Stk id="id76b674d1-7699-4750-8b8a-0af90f5881b4">
+                <Explicatus>Stk. 5.</Explicatus>
+                <Exitus>
+                  <Linea>
+                    <Char>Livsarvingerne kan få formueoversigten hos skifteretten.</Char>
+                  </Linea>
+                </Exitus>
+              </Stk>
+            </AendringNyTekst>
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+      <AendringsNummer id="id4ba89e7e-c922-4c93-a44a-013ed7eaa129">
+        <Explicatus>2.</Explicatus>
+        <Aendring id="id56575366-3674-46fc-95bb-d545fd76ecf0">
+          <AendringDefinition id="id3803559e-790b-40da-81f1-56f0980774d7">
+            <Exitus>
+              <Linea>
+                <Char>I </Char>
+                <Char signiChar="AendringURN" formaChar="Italic">§ 22, stk. 6,</Char>
+                <Char> udgår »og om de blanketter, der kan anvendes«.</Char>
+              </Linea>
+            </Exitus>
+          </AendringDefinition>
+          <AendringAktion id="id9de73416-a1f6-48fd-bd4b-bbf43d2730c6">
+            <AendringNyTekst />
+          </AendringAktion>
+        </Aendring>
+      </AendringsNummer>
+    </AendringCentreretParagraf>
+    <IkraftCentreretParagraf id="idebbc7221-5c4d-4b41-8e35-dfa395d811b8" localId="4">
+      <Explicatus>§ 4</Explicatus>
+      <Stk id="idbe19988b-caa8-4d93-9626-f5d8332c8954">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven træder i kraft den 1. januar 2025, jf. dog stk. 2.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id92ad146b-7f6e-4181-9003-199b70ad390a">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Justitsministeren fastsætter tidspunktet for ikrafttræden af §§ 2 og 3.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="idb3dd4c2c-72d7-4b9b-9eb6-3a0db28daed1">
+        <Explicatus>Stk. 3.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§ 1, nr. 13, finder ikke anvendelse for medlemmer af Advokatnævnet, der er udpeget før lovens ikrafttræden.</Char>
+          </Linea>
+          <Linea>
+            <Char>For disse medlemmer finder de hidtil gældende regler anvendelse.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="idd0272b2d-2458-4ca8-8184-b946ed2a7d64">
+        <Explicatus>Stk. 4.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§ 1, nr. 24, finder ikke anvendelse for kendelser fra Advokatnævnet og endelige domme, der er afsagt før lovens ikrafttræden.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="idf95d71d4-3abe-40f1-8b7a-dfbd2c7c415b">
+        <Explicatus>Stk. 5.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§§ 2 og 3 finder ikke anvendelse for dødsfald, der er sket før bestemmelsens ikrafttræden.</Char>
+          </Linea>
+          <Linea>
+            <Char>For disse sager finder de hidtil gældende regler anvendelse.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id92d6b694-759c-4fca-9ebf-43e09d841456">
+        <Explicatus>Stk. 6.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§§ 2 og 3 finder anvendelse på skifte af uskiftet bo, når den længstlevende ægtefælle dør efter lovens ikrafttræden eller der efter lovens ikrafttræden anmodes om skifte af uskiftet bo, mens den længstlevende ægtefælle er i live.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id8e46d1d4-dc6f-45b4-9eb5-f34d27dc0183">
+        <Explicatus>Stk. 7.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Domstolsstyrelsen kan fastsætte regler om, at §§ 2 og 3 ikke finder anvendelse ved behandlingen af dødsboskiftesager i bestemte retskredse og retsinstanser i en nærmere fastsat periode.</Char>
+          </Linea>
+          <Linea>
+            <Char>For disse sager finder de hidtil gældende regler anvendelse.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id9f0f5321-52ea-44db-8892-10e9e68ddd21">
+        <Explicatus>Stk. 8.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Skifteretten kan beslutte, at en sag, hvor dødsfaldet er sket før ikrafttræden af §§ 2 og 3, eller hvor sagen behandles efter de hidtil gældende regler, jf. stk. 7, 2. pkt., skal behandles efter bestemmelserne i §§ 2 og 3.</Char>
+          </Linea>
+          <Linea>
+            <Char>Beslutningen kan ikke uden Procesbevillingsnævnets tilladelse indbringes for højere ret.</Char>
+          </Linea>
+          <Linea>
+            <Char>Procesbevillingsnævnet kan dog meddele tilladelse til kære, hvis beslutningen angår spørgsmål af væsentlig betydning for sagens forløb eller af afgørende betydning for den, der ansøger om kæretilladelse, og der i øvrigt er anledning til at lade afgørelsen prøve af en højere ret.</Char>
+          </Linea>
+          <Linea>
+            <Char>Ansøgning om kæretilladelse skal indgives til Procesbevillingsnævnet, inden 2 uger efter at beslutningen er truffet.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id93d08dc9-257e-4a67-ad73-90582e9f1f0d">
+        <Explicatus>Stk. 9.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Domstolsstyrelsen kan fastsætte regler om, at alle verserende dødsboskiftesager skal behandles efter bestemmelserne i §§ 2 og 3.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="ida382bacb-fa6b-49bc-b371-57f32aaaf101">
+        <Explicatus>Stk. 10.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Regler udstedt i medfør af § 144, stk. 4, i retsplejeloven, jf. lovbekendtgørelse nr. 250 af 4. marts 2024, forbliver i kraft, indtil de ophæves eller afløses af regler udstedt i medfør af § 144, stk. 3, i retsplejeloven, jf. denne lovs § 1, nr. 14.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id7ac1b9f1-c8cf-473b-80c4-2920b63efd6f">
+        <Explicatus>Stk. 11.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Regler fastsat i medfør af § 22, stk. 6, i arveloven, jf. lovbekendtgørelse nr. 1347 af 15. juni 2021, forbliver i kraft, indtil de ophæves eller afløses af regler udstedt i medfør af § 22, stk. 6, i arveloven, jf. denne lovs § 3, nr. 2.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+    <IkraftCentreretParagraf id="id4a7348a6-65f8-4e1f-b861-23fbf5d1f7fb" localId="5">
+      <Explicatus>§ 5</Explicatus>
+      <Stk id="idb94be600-496c-4cfb-9789-805523ed6094">
+        <Explicatus>Stk. 1.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>Loven gælder ikke for Færøerne og Grønland.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+      <Stk id="id22166a5d-4056-4f39-b94b-2325038b4279">
+        <Explicatus>Stk. 2.</Explicatus>
+        <Exitus>
+          <Linea>
+            <Char>§§ 2 og 3 kan ved kongelig anordning sættes helt eller delvis i kraft for Færøerne og Grønland med de ændringer, som henholdsvis de færøske og de grønlandske forhold tilsiger.</Char>
+          </Linea>
+        </Exitus>
+      </Stk>
+    </IkraftCentreretParagraf>
+  </DokumentIndhold>
+  <UnderskriftGruppe id="id23ff8151-1224-43df-b89a-42defd2d4629">
+    <UnderskriftStedDato />
+    <Segl>
+      <Linea>
+        <Char>Under Vor Kongelige Hånd og Segl</Char>
+      </Linea>
+    </Segl>
+    <Underskriver />
+  </UnderskriftGruppe>
+</Dokument>

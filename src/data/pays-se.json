@@ -41,8 +41,8 @@
   "arvdabalken": {
    "url": "https://data.riksdagen.se/dokument/sfs-1958-637.text",
    "label": {
-    "sv": "Ärvdabalk (1958:637) (riksdagen.se)",
-    "en": "Swedish Inheritance Code (1958:637) (riksdagen.se)"
+    "sv": "Ärvdabalk (1958:637), ändrad t.o.m. SFS 2026:251 (riksdagen.se)",
+    "en": "Swedish Inheritance Code (1958:637), as amended up to SFS 2026:251 (riksdagen.se)"
    },
    "statut": "lu"
   },
@@ -125,6 +125,86 @@
     "en": "Land Code (1970:994), ch. 20 s. 2 (riksdagen.se)"
    },
    "statut": "lu"
+  },
+  "skvForord": {
+   "url": "https://skatteverket.se/privat/folkbokforing/aktenskap/aktenskapsregistret/aktenskapsforord.4.8639d413207905e9480002503.html",
+   "label": {
+    "sv": "Skatteverket – äktenskapsförord: registrering, original och avgift",
+    "en": "Swedish Tax Agency – prenuptial agreements: registration, original and fee"
+   },
+   "statut": "lu"
+  },
+  "skvBouppteckning": {
+   "url": "https://skatteverket.se/privat/folkbokforing/narenanhorigdor/bouppteckning.4.18e1b10334ebe8bc80001217.html",
+   "label": {
+    "sv": "Skatteverket – bouppteckning, dödsboanmälan och anstånd",
+    "en": "Swedish Tax Agency – estate inventory, estate notification and extension"
+   },
+   "statut": "lu"
+  },
+  "skvArv": {
+   "url": "https://skatteverket.se/privat/folkbokforing/narenanhorigdor/arv.4.3528414214b3f875805caf.html",
+   "label": {
+    "sv": "Skatteverket – arv, arvskifte och dödsbo med en enda delägare",
+    "en": "Swedish Tax Agency – inheritance, sharing out and estates with a single party"
+   },
+   "statut": "lu"
+  },
+  "skvFastighet": {
+   "url": "https://skatteverket.se/privat/folkbokforing/narenanhorigdor/fastighetenellerbostadsratten.4.3528414214b3f875805ce2.html",
+   "label": {
+    "sv": "Skatteverket – fastigheten eller bostadsrätten efter ett dödsfall",
+    "en": "Swedish Tax Agency – the property or flat after a death"
+   },
+   "statut": "lu"
+  },
+  "domSkilsmassa": {
+   "url": "https://www.domstol.se/amnen/familj/skilsmassa-och-bodelning/att-skilja-sig/",
+   "label": {
+    "sv": "Sveriges Domstolar – att skilja sig: betänketid, fullföljd och avgift",
+    "en": "Swedish Courts – getting divorced: reconsideration period, completion and fee"
+   },
+   "statut": "lu"
+  },
+  "domBoutredning": {
+   "url": "https://www.domstol.se/amnen/familj/dodsfall-och-arv/boutredning-och-arvskifte/",
+   "label": {
+    "sv": "Sveriges Domstolar – boutredning och arvskifte",
+    "en": "Swedish Courts – estate administration and sharing out"
+   },
+   "statut": "lu"
+  },
+  "lmAvgifter": {
+   "url": "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/Stampelskatt-och-avgifter/",
+   "label": {
+    "sv": "Lantmäteriet – stämpelskatt och avgifter",
+    "en": "Lantmäteriet (land registry) – stamp duty and fees"
+   },
+   "statut": "lu"
+  },
+  "lmGava": {
+   "url": "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/registrera-agare---lagfart/ansokan-vid-gava/",
+   "label": {
+    "sv": "Lantmäteriet – ansökan om lagfart vid gåva",
+    "en": "Lantmäteriet (land registry) – registering title after a gift"
+   },
+   "statut": "lu"
+  },
+  "lmArv": {
+   "url": "https://www.lantmateriet.se/sv/fastighet-och-mark/kopa-aga-salja-eller-ge-bort/registrera-agare---lagfart/ansokan-vid-arv/",
+   "label": {
+    "sv": "Lantmäteriet – ansökan om lagfart vid arv",
+    "en": "Lantmäteriet (land registry) – registering title after an inheritance"
+   },
+   "statut": "lu"
+  },
+  "arvsskattelagen": {
+   "url": "https://data.riksdagen.se/dokument/sfs-1941-416.text",
+   "label": {
+    "sv": "Lag (1941:416) om arvsskatt och gåvoskatt, upphävd 2005-01-01 (riksdagen.se)",
+    "en": "Act (1941:416) on inheritance tax and gift tax, repealed 2005-01-01 (riksdagen.se)"
+   },
+   "statut": "lu"
   }
  },
  "stampel": {
@@ -136,5 +216,6 @@
   "andelPrivatbostad": 0.7333333333333333,
   "skatt": 0.3
  },
- "lagfartManader": 3
+ "lagfartManader": 3,
+ "_frais": "Relu 2026-11-26. ansokningsavgift 900 kr : catégorie A de l'avgiftslista, förordning (1987:452) dans sa version consolidée « ändrad t.o.m. SFS 2026:327 », confirmé par domstol.se ; registreringsavgift 275 kr : skatteverket.se (pages äktenskapsregistret). Montants fixes, non indexés par année : ni date de début ni date de fin lues sur les sources ; ils valent jusqu'à modification du texte. Prisbasbelopp : 59 200 (2026, scb.se) et 59 600 (2027, regeringen.se), le montant applicable est celui en vigueur au décès (ÄB 3:1, sambolagen 18 §)."
 }

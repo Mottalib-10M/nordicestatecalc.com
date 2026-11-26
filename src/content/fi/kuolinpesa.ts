@@ -16,7 +16,7 @@ export default defineGuide({
       { q: 'Miten kuolinpesä puretaan?', a: 'Perinnönjaolla. Kun velat on maksettu ja ositus tehty, osakkaat voivat jakaa pesän sopimallaan tavalla. Jaosta on laadittava jakokirja, jonka osakkaat allekirjoittavat ja jonka kaksi esteetöntä henkilöä todistaa oikeaksi. Jos sopua ei synny, tuomioistuimen määräämä pesänjakaja toimittaa jaon ja allekirjoittaa jakokirjan.' },
     ],
     body: (H) => `
-<h2>Ketkä ovat osakkaita</h2>
+<h2>Kuolinpesä: ketkä ovat osakkaita</h2>
 <p>${H.src('perintokaari', 'Perintökaaren')} 18 luvun 1 §:n mukaan kuolinpesän osakkaita ovat perilliset ja yleisjälkisäädöksen saajat sekä eloonjäänyt puoliso. Jos ositus on toimitettu taikka jos puolisolla ei avioehtosopimuksen, avio-oikeuden vanhentumisen tai muun syyn vuoksi ole avio-oikeutta toisen puolison omaisuuteen, eloonjäänyt puoliso ei ole osakas, ellei hän ole perillinen tai yleisjälkisäädöksen saaja.</p>
 ${H.table(['Henkilö', 'Osakas?'], [['Lapset ja muut perilliset', 'kyllä'], ['Leski', 'kyllä, ositukseen asti'], ['Leski, kun avioehto sulkee avio-oikeuden pois', 'ei, ellei hän peri'], ['Yleistestamentin saaja', 'kyllä'], ['Yksittäisen esineen tai summan saaja', 'ei'], ['Avopuoliso ilman testamenttia', 'ei']], 'Kuolinpesän osakkaat', ['l', 'l'])}
 <h2>Yhteishallinto</h2>
@@ -30,7 +30,7 @@ ${H.table(['Henkilö', 'Osakas?'], [['Lapset ja muut perilliset', 'kyllä'], ['L
     slug: 'estate-of-a-deceased', nav: 'The estate: who decides', card: 'Who the parties to a Finnish estate are and what they must decide together.',
     title: 'Estate of a deceased in Finland 2026: who decides, and how',
     description: 'A kuolinpesä in Finland in 2026: who the parties to the estate are, what they must decide together, when the widow is a party and when a court steps in.',
-    h1: 'A Finnish kuolinpesä: who are the parties and who decides?',
+    h1: 'The estate of a deceased in Finland (kuolinpesä): who decides?',
     intro: 'Say whether the deceased left a spouse, children or a beneficiary under a will. The tool lists the parties who administer the estate together.',
     resume: () => `A kuolinpesä is the estate of a person who has died in Finland: their assets and debts, administered jointly by the parties until it is distributed. The parties are the heirs, the residuary beneficiaries under a will, that is, those who take the whole estate or a share of it, and the surviving spouse. The spouse is a party until the property division has been carried out. If the division has already been made, or a prenuptial agreement means the survivor has no marital right in the deceased’s property, the survivor is not a party unless they are an heir or a beneficiary. Someone left only a specific object or sum is not a party. The parties administer the property jointly and represent the estate, so selling the home, closing an account or ending a contract needs everyone’s consent. A measure that cannot wait may be taken even if one party’s consent cannot be obtained. If the parties cannot agree, any one of them can ask the district court to appoint an estate administrator. An unmarried partner is not a party without a will.`,
     faqs: () => [
@@ -40,7 +40,7 @@ ${H.table(['Henkilö', 'Osakas?'], [['Lapset ja muut perilliset', 'kyllä'], ['L
       { q: 'How is a Finnish estate wound up?', a: 'By distribution. Once the debts are paid and the property division made, the parties may distribute the estate as they agree. A deed of distribution must be drawn up, signed by the parties and attested by two disinterested persons. If no agreement is reached, a distributor appointed by the court carries out the distribution and signs the deed.' },
     ],
     body: (H) => `
-<h2>Who the parties are</h2>
+<h2>Estate of a deceased in Finland: who the parties are</h2>
 <p>Under the ${H.src('perintokaari', 'Code of Inheritance')} ch. 18 s. 1 the parties to the estate are the heirs, the residuary beneficiaries and the surviving spouse. If the property division has been carried out, or the spouse has no marital right in the other’s property because of a prenuptial agreement, limitation or another reason, the survivor is not a party unless they are an heir or a residuary beneficiary.</p>
 ${H.table(['Person', 'Party?'], [['Children and other heirs', 'yes'], ['Surviving spouse', 'yes, until the division'], ['Surviving spouse where a prenup excludes the marital right', 'no, unless they inherit'], ['Residuary beneficiary under a will', 'yes'], ['Left a specific object or sum', 'no'], ['Unmarried partner with no will', 'no']], 'Parties to the estate', ['l', 'l'])}
 <h2>Joint administration</h2>

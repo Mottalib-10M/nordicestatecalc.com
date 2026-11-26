@@ -47,7 +47,7 @@ ${X('se').table(['', 'Sweden', 'Norway', 'Denmark', 'Finland'], [
 <p>The ${X('dk').src('arveloven', 'Danish Inheritance Act')} gives the spouse half, and the ${X('dk').src('boafgiftSatser', 'Ministry of Taxation')} publishes the estate duty allowance for each year. See ${X('dk').a('dk-arv', 'who inherits what')}, ${X('dk').a('dk-arveafgift', 'estate duty')} and ${X('dk').a('dk-doedsbo', 'how an estate is administered')}.</p>
 <h2>Finland</h2>
 <p>Under the ${X('fi').src('perintokaari', 'Finnish Code of Inheritance')} the children inherit and the survivor keeps the home; the ${X('fi').src('perintoverotaulukko', 'Tax Administration')} publishes the inheritance tax scale. See ${X('fi').a('fi-perinto', 'who inherits what')}, ${X('fi').a('fi-perukirja', 'the estate inventory')} and ${X('fi').a('fi-ositus', 'the property division')}.</p>
-<h2>How to read a result</h2>
+<h2>Nordic inheritance, wills and divorce calculators: how to read a result</h2>
 <p>Each calculator starts from the same example, a married parent who dies leaving a spouse, two children and an estate, so that you can see the rule at work before typing your own figures. Amounts are shown in the currency of the country whose law is applied and are never converted. Amounts that are indexed every year carry the date from which they apply, and next year’s figure is added once it has been adopted.</p>`,
   },
 });

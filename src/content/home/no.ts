@@ -8,8 +8,8 @@ export default defineHome({
   texte: {
     title: 'Arv, testament, uskifte og skilsmisse 2026: regn etter loven',
     description: 'Arv, testament, uskifte, ektepakt, fremtidsfullmakt og skilsmisse 2026: regn ut hvem som arver hva, pliktdelen og fristene etter arveloven og ekteskapsloven.',
-    h1: 'Arv og skilsmisse: hva gjelder for deg?',
-    intro: 'Velg hva som har skjedd. Du får regelen som gjelder, fristen eller beløpet, og lenken til kalkulatoren som regner på din situasjon.',
+    h1: 'Arv, uskifte og skilsmisse: hva gjelder for deg?',
+    intro: 'Arv, testament, uskifte eller skilsmisse: velg hva som har skjedd. Du får regelen som gjelder, fristen eller beløpet, og lenken til kalkulatoren som regner på din situasjon.',
     resume: (H) => `Dette nettstedet regner på reglene som bestemmer hva som skjer med penger og eiendeler når noen dør eller et par går fra hverandre. Etter arveloven arver barna likt, og ektefellen har rett til en firedel, men minst ${H.num(A(H).ektefelleMinG)} ganger grunnbeløpet, i dag ${g(H, A(H).ektefelleMinG)}. Med ${H.kr(H.ex.estate)} og ${H.num(H.ex.children)} barn arver ektefellen ${H.kr(ex(H).partner)} og hvert barn ${H.kr(ex(H).perBarn)}. Ektefellen kan i stedet sitte i uskifte med felleseiet, og må da melde fra til tingretten innen ${H.num(A(H).uskifteMeldingDager)} dager. Barna har alltid rett til pliktdelen, to tredeler av formuen, men høyst ${g(H, A(H).pliktdelTakG)} hver. En samboer arver bare ${H.num(A(H).samboerG)} G, og bare når paret har felles barn. Ved skilsmisse deles formuen likt, om ikke ektepakt om særeie sier noe annet, og skilsmisse kan kreves etter ${H.num(H.P.skilsmisse.separasjonAr)} års separasjon. Arveavgiften er fjernet. Med en fremtidsfullmakt bestemmer du selv hvem som skal handle for deg hvis du ikke lenger kan.`,
     faqs: (H) => [
       { q: 'Hva må gjøres først når ektefellen dør?', a: `Ta stilling til om du vil sitte i uskifte eller skifte boet. Vil du bruke retten til uskifte, skal meldingen sendes til tingretten innen ${H.num(A(H).uskifteMeldingDager)} dager etter dødsfallet. Har avdøde særkullsbarn, trenger du samtykket deres. Velger dere skifte, fordeles arven etter arveloven eller testamentet, og ektefellen har sin minstearv.` },
@@ -20,7 +20,7 @@ export default defineHome({
       { q: 'Kan jeg stole på kalkulatorene?', a: 'Kalkulatorene bruker lovens hovedregler på opplysningene du skriver inn, og hver side oppgir paragrafen og lenker til lovteksten på Lovdata. Et testament, en ektepakt, tidligere gaver eller skjevdeling kan endre resultatet, og kalkulatoren sier fra der det har betydning. I en tvist er det retten som avgjør.' },
     ],
     body: (H) => `
-<h2>Når noen dør</h2>
+<h2>Arv, testament og uskifte: når noen dør</h2>
 <p>${H.src('arveloven', 'Arveloven')} bestemmer hvem som arver og hvor mye. Se ${H.a('no-arv', 'hvem som arver hva')}, og om du kan sitte i ${H.a('no-uskiftet-bo', 'uskiftet bo')} i stedet for å skifte. Minstearven og taket på pliktdelen følger ${H.src('grunnbelop', 'grunnbeløpet')}.</p>
 ${H.table(['Regel', 'I dag'], [['Ektefellens minstearv med barn (4 G)', g(H, A(H).ektefelleMinG)], ['Ektefellens minstearv uten barn (6 G)', g(H, A(H).ektefelleMinGForeldre)], ['Samboer med felles barn (4 G)', g(H, A(H).samboerG)], ['Tak på pliktdelen per barn (15 G)', g(H, A(H).pliktdelTakG)], ['Frist for melding om uskifte', `${H.num(A(H).uskifteMeldingDager)} dager`]], 'Beløp og frister etter arveloven', ['l', 'r'])}
 <h2>Testament og arveavgift</h2>

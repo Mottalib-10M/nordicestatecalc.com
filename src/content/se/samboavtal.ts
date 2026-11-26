@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Vad får den efterlevande sambon?', a: `Sambon ärver inte, men kan begära bodelning och har då rätt att som sin andel få ut minst två prisbasbelopp ur samboegendomen efter avdrag för skulder, i dag ${min(H)}. Finns mindre än så får sambon allt som finns. Vill ni att sambon ska få mer, till exempel hela bostaden, behövs ett testamente.` },
     ],
     body: (H) => `
-<h2>Samboegendom</h2>
+<h2>Samboavtal: samboegendom</h2>
 <p>Enligt ${H.src('sambolagen', 'sambolagen')} 3 § utgör sambors gemensamma bostad och bohag samboegendom, om egendomen har förvärvats för gemensam användning. Enligt 4 § ingår inte det som en sambo har fått i gåva, arv eller testamente med villkoret att det ska vara enskilt.</p>
 ${H.table(['Egendom', 'Delas?'], [['Bostad köpt för att bo i tillsammans', 'ja'], ['Möbler och hushållsmaskiner köpta för hemmet', 'ja'], ['Bostad som den ena hade innan', 'nej'], ['Bil, båt, fritidshus, sparande', 'nej'], ['Det som samboavtalet undantar', 'nej']], 'Vad som är samboegendom', ['l', 'l'])}
 <h2>Bodelning på begäran</h2>
@@ -31,7 +31,7 @@ ${H.table(['Egendom', 'Delas?'], [['Bostad köpt för att bo i tillsammans', 'ja
     title: 'Cohabitation agreement in Sweden 2026: what sambos share',
     description: 'Cohabitation in Sweden for 2026: work out what unmarried partners share under the Cohabitees Act, what a samboavtal excludes and what a surviving partner keeps.',
     h1: 'Cohabitation agreement in Sweden (samboavtal): what is shared?',
-    intro: 'Enter the value of the home and household goods bought for joint use and the loans on them. The calculator shows what each partner gets, with and without an agreement.',
+    intro: 'Cohabitation agreement in Sweden: enter the value of the home and household goods bought for joint use and the loans on them. The calculator shows what each partner gets, with and without an agreement.',
     resume: (H) => `Unmarried partners in Sweden (sambor) who separate share only the cohabitation property: the joint home and household goods, if they were bought to be used together. Who paid does not matter. If the home is worth ${H.kr(H.ex.estate)} with a loan of ${H.kr(H.ex.spouseOwn)}, ${H.kr(d(H).netto)} is shared, that is ${H.kr(d(H).netto / 2)} each. Cars, savings, holiday homes and what either of you owned before moving in together are not shared. A cohabitation agreement (samboavtal) can provide that no division is made at all, or that certain property is kept out. It must be in writing and signed by both of you; it is not registered. A partner who wants a division must ask for it within ${H.num(H.P.sambo.bodelningAr)} year of the end of the relationship. If one partner dies, the survivor is entitled to at least two price base amounts out of the cohabitation property, today ${min(H)}, as far as it goes. Cohabitants do not inherit from each other: that takes a will.`,
     faqs: (H) => [
       { q: 'Must a Swedish cohabitation agreement be witnessed?', a: 'No. The Cohabitees Act only requires the agreement to be in writing and signed by both partners or future partners. There is no register and no witnesses are needed. Each of you should keep an original. It can be changed by a new written agreement. A term that is unreasonable can be adjusted by a court.' },
@@ -40,7 +40,7 @@ ${H.table(['Egendom', 'Delas?'], [['Bostad köpt för att bo i tillsammans', 'ja
       { q: 'What does a surviving cohabitant receive in Sweden?', a: `A cohabitant does not inherit, but may request a division and is then entitled to at least two price base amounts out of the cohabitation property after debts, today ${min(H)}. If there is less than that, the survivor takes all there is. For more, such as the whole home, a will is needed.` },
     ],
     body: (H) => `
-<h2>Cohabitation property</h2>
+<h2>Cohabitation agreement in Sweden: cohabitation property</h2>
 <p>Under the ${H.src('sambolagen', 'Cohabitees Act')} s. 3, the partners’ joint home and household goods are cohabitation property if acquired for joint use. Under s. 4, what a partner received by gift, inheritance or will on condition that it be separate is not included.</p>
 ${H.table(['Property', 'Shared?'], [['Home bought to live in together', 'yes'], ['Furniture and appliances bought for the home', 'yes'], ['Home one partner owned before', 'no'], ['Car, boat, holiday home, savings', 'no'], ['Whatever the agreement excludes', 'no']], 'What counts as cohabitation property', ['l', 'l'])}
 <h2>Division on request</h2>

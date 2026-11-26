@@ -8,7 +8,7 @@ export default defineGuide({
     title: 'Valtakirja kuolinpesän asioiden hoitoon 2026: sisältö',
     description: 'Valtakirja kuolinpesän asioiden hoitoon 2026: katso, ketkä osakkaat allekirjoittavat valtakirjan, mitä siihen kirjataan ja mitä pankki pyytää liitteeksi.',
     h1: 'Valtakirja kuolinpesän asioiden hoitoon: mitä siihen tarvitaan?',
-    intro: 'Kerro osakkaiden lukumäärä, kuka valtuutetaan ja mitä varten. Laskuri näyttää, kuinka monen osakkaan allekirjoitus tarvitaan ja mitä valtakirjaan kirjataan.',
+    intro: 'Valtakirja kuolinpesän asioiden hoitoon: kerro osakkaiden lukumäärä, kuka valtuutetaan ja mitä varten. Laskuri näyttää, kuinka monen osakkaan allekirjoitus tarvitaan ja mitä valtakirjaan kirjataan.',
     resume: () => `Kuolinpesän osakkaat hallitsevat pesän omaisuutta yhdessä, joten pesän nimissä voi toimia vain kaikkien osakkaiden yhteisellä päätöksellä. Käytännössä asiat hoituvat niin, että osakkaat valtuuttavat yhden henkilön toimimaan puolestaan. Valtakirjan antavat kaikki ne osakkaat, jotka eivät itse ole paikalla allekirjoittamassa: jos valtuutettu on yksi kolmesta osakkaasta, kaksi muuta allekirjoittaa valtakirjan, ja jos valtuutettu on ulkopuolinen, kaikki kolme allekirjoittavat. Valtakirjaan kirjataan vainajan nimi ja kuolinpäivä, valtuuttajien ja valtuutetun nimet ja henkilötunnukset, tehtävät, joita valtuutus koskee, sekä päiväys ja allekirjoitukset. Valtuutus kannattaa rajata siihen, mitä tarvitaan: pankkiasioihin ja laskujen maksuun, asunnon myyntiin tai kaikkiin pesän asioihin. Pankki haluaa lisäksi nähdä, ketkä osakkaat ovat, eli perukirjan tai sukuselvityksen. Leski on osakas ositukseen asti, joten myös hänen valtakirjansa tarvitaan. Valtakirja ei siirrä omistusta eikä ratkaise, kuka perii: se antaa vain oikeuden toimia pesän puolesta.`,
     faqs: (H) => [
       { q: 'Ketkä allekirjoittavat kuolinpesän valtakirjan?', a: 'Jokainen osakas, joka ei itse hoida asiaa. Osakkaita ovat perilliset, yleistestamentin saajat ja leski ositukseen asti. Jos yksi osakkaista puuttuu, pankki tai ostaja ei yleensä hyväksy valtakirjaa, koska pesää voi edustaa vain kaikkien yhteisellä päätöksellä. Alaikäisen osakkaan puolesta toimii hänen edunvalvojansa.' },
@@ -17,7 +17,7 @@ export default defineGuide({
       { q: 'Onko tämä sama kuin edunvalvontavaltuutus?', a: `Ei. Edunvalvontavaltuutus tehdään omien asioiden hoitamiseksi siltä varalta, että ei itse enää kykene huolehtimaan niistä. Se tehdään kirjallisesti, valtuuttaja allekirjoittaa sen kahden esteettömän todistajan läsnä ollessa, ja se tulee voimaan vasta, kun Digi- ja väestötietovirasto on vahvistanut sen. Vahvistamispäätös maksaa ${dvv(H)}.` },
     ],
     body: (H) => `
-<h2>Miksi kaikkien valtuutus tarvitaan</h2>
+<h2>Valtakirja kuolinpesän asioiden hoitoon: miksi kaikkien valtuutus tarvitaan</h2>
 <p>${H.src('perintokaari', 'Perintökaaren')} 18 luvun 2 §:n mukaan osakkaiden tulee yhteisesti hallita pesän omaisuutta. He edustavat kuolinpesää kolmatta henkilöä vastaan. Yksi osakas ei siis voi yksin nostaa rahoja pesän tililtä tai myydä pesän omaisuutta, ellei kyse ole toimesta, joka ei siedä viivytystä.</p>
 ${H.table(['Tilanne', 'Valtakirjan allekirjoittavat'], [['Valtuutettu on yksi osakkaista', 'kaikki muut osakkaat'], ['Valtuutettu on ulkopuolinen', 'kaikki osakkaat'], ['Osakas on alaikäinen', 'hänen edunvalvojansa'], ['Leski ennen ositusta', 'myös leski']], 'Kuolinpesän valtakirjan allekirjoittajat', ['l', 'l'])}
 <h2>Rajaa valtuutus</h2>
@@ -32,7 +32,7 @@ ${H.table(['Tilanne', 'Valtakirjan allekirjoittavat'], [['Valtuutettu on yksi os
     title: 'Power of attorney for an estate in Finland 2026: contents',
     description: 'Power of attorney for a Finnish estate in 2026: which parties must sign the valtakirja, what it must state and what a bank will ask you to attach to it.',
     h1: 'Power of attorney for a Finnish estate (kuolinpesän valtakirja)',
-    intro: 'Give the number of parties, who is to be authorised and for what. The tool shows how many parties must sign and what the document must state.',
+    intro: 'Power of attorney for an estate in Finland: give the number of parties, who is to be authorised and for what. The tool shows how many parties must sign and what the document must state.',
     resume: () => `The parties to a Finnish estate (kuolinpesä) administer its property together, so the estate can act only by a joint decision of all of them. In practice the parties authorise one person to act on their behalf. The power of attorney (valtakirja) is given by every party who is not there to sign in person: if the attorney is one of three parties, the other two sign it, and if the attorney is an outsider, all three sign. The document states the deceased’s name and date of death, the names and identity numbers of the donors and the attorney, the tasks covered, the date and the signatures. It is sensible to limit the authority to what is needed: banking and paying bills, selling the home, or all estate matters. The bank will also want to see who the parties are, that is, the inventory deed or a family record. The surviving spouse is a party until the property division, so their authority is needed too. The power does not transfer ownership or decide who inherits: it only gives the right to act for the estate.`,
     faqs: (H) => [
       { q: 'Who signs a power of attorney for a Finnish estate?', a: 'Every party who is not handling the matter personally. The parties are the heirs, residuary beneficiaries under a will and the surviving spouse until the property division. If one party is missing, a bank or buyer will normally not accept the document, because the estate can be represented only by a joint decision. A guardian acts for a party who is a minor.' },
@@ -41,7 +41,7 @@ ${H.table(['Tilanne', 'Valtakirjan allekirjoittavat'], [['Valtuutettu on yksi os
       { q: 'Is this the same as a continuing power of attorney?', a: `No. A continuing power of attorney (edunvalvontavaltuutus) is made for your own affairs in case you can no longer manage them. It is made in writing, signed by you in the presence of two disinterested witnesses, and takes effect only once the Digital and Population Data Services Agency has confirmed it. The confirmation decision costs ${dvv(H)}.` },
     ],
     body: (H) => `
-<h2>Why everyone’s authority is needed</h2>
+<h2>Power of attorney for an estate in Finland: why everyone’s authority is needed</h2>
 <p>Under the ${H.src('perintokaari', 'Code of Inheritance')} ch. 18 s. 2 the parties must jointly administer the estate’s property and represent the estate towards third parties. One party alone cannot withdraw money from the estate’s account or sell its property, unless the measure cannot wait.</p>
 ${H.table(['Situation', 'Who signs the power'], [['The attorney is one of the parties', 'all the other parties'], ['The attorney is an outsider', 'all the parties'], ['A party is a minor', 'the guardian'], ['The surviving spouse before the division', 'the spouse as well']], 'Signatories of an estate power of attorney', ['l', 'l'])}
 <h2>Limit the authority</h2>

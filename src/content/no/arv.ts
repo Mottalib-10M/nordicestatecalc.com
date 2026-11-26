@@ -41,7 +41,7 @@ ${H.table(['Etterlatte', 'Ektefellen', 'De andre'], [['Ektefelle og barn', 'en f
       { q: 'Which basic amount (G) is used?', a: `The basic amount at the time of death. It is adjusted every year with effect from the first of May and is now ${H.kr(H.M.G(H.today))}. A death in April therefore follows the old amount, even if the estate is settled later in the year. The calculator uses the amount in force today.` },
     ],
     body: (H) => `
-<h2>The classes of heirs</h2>
+<h2>Inheritance in Norway: the classes of heirs</h2>
 <p>Under the ${H.src('arveloven', 'Inheritance Act')} s. 4 the deceased’s descendants are the nearest heirs, and the estate is shared equally between the children. A dead child’s part goes to that child’s descendants. With no descendants, s. 5 gives the estate to the parents in equal shares, and a dead parent’s part to his or her descendants.</p>
 ${H.table(['Survivors', 'Spouse', 'The others'], [['Spouse and children', 'one quarter, at least 4 G', 'the children share the rest'], ['Spouse, no children, but parents or siblings', 'half, at least 6 G', 'the parents or their descendants'], ['Spouse, no close relatives', 'everything', '—'], ['Cohabitant with a joint child', '4 G', 'the children share the rest']], 'Inheritance under ss. 8, 9 and 12', ['l', 'l', 'l'])}
 <h2>The minimum and the basic amount</h2>

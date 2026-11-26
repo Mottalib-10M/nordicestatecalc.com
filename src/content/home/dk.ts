@@ -8,8 +8,8 @@ export default defineHome({
   texte: {
     title: 'Arv, dødsbo, boafgift og skilsmisse 2026: regn efter loven',
     description: 'Arv, testamente, dødsbo, boafgift, ægtepagt, fremtidsfuldmagt og skilsmisse 2026: beregn hvem der arver hvad, afgiften og fristerne efter lovens regler.',
-    h1: 'Arv og skilsmisse: hvad gælder for dig?',
-    intro: 'Vælg, hvad der er sket. Du får reglen, der gælder, fristen eller beløbet, og linket til den beregner, der regner på din situation.',
+    h1: 'Arv, dødsbo og skilsmisse: hvad gælder for dig?',
+    intro: 'Arv, dødsbo, boafgift eller skilsmisse: vælg, hvad der er sket. Du får reglen, der gælder, fristen eller beløbet, og linket til den beregner, der regner på din situation.',
     resume: (H) => `Dette websted regner på de regler, der bestemmer, hvad der sker med penge og ejendele, når nogen dør, eller et par går fra hinanden. Efter arveloven arver ægtefællen halvdelen, når der er børn, og børnene deler resten: med ${H.kr(H.ex.estate)} og ${H.num(H.ex.children)} børn arver ægtefællen ${H.kr(ex(H).aegtefaelle)} og hvert barn ${H.kr(ex(H).perBarn)}. Ægtefællen kan altid udtage op til ${H.kr(H.M.suppleringsarv(H.today))} i alt og kan vælge uskiftet bo med fælles børn. Tvangsarven er en fjerdedel af arvelodden, så tre fjerdedele kan testamenteres frit. Af børnenes arv betales boafgift på ${H.pct(H.P.boafgift.sats, 0)} over et bundfradrag på ${H.kr(bo(H, '2026').bund)} i 2026 og ${H.kr(bo(H, '2027').bund)} i 2027; ægtefællen er fritaget. Små boer under ${H.kr(H.M.boudlaegGraense(H.today))} udlægges uden skifte. Ved skilsmisse deles formuen lige, medmindre en tinglyst ægtepagt har gjort den til særeje. Er I enige, kan I blive skilt straks, og gebyret er ${H.kr(S(H).gebyr[0].v)} i 2026.`,
     faqs: (H) => [
       { q: 'Hvad sker der først, når en pårørende dør?', a: 'Skifteretten får besked om dødsfaldet og tager kontakt til den nærmeste pårørende for at afklare, hvordan boet skal behandles. Skifteformen afhænger af boets størrelse og af, hvem der er arvinger: boudlæg, ægtefælleudlæg, uskiftet bo, privat skifte eller bobestyrer. Rør ikke afdødes konti, før skifteformen er afgjort.' },
@@ -20,7 +20,7 @@ export default defineHome({
       { q: 'Kan jeg stole på beregnerne?', a: 'Beregnerne anvender lovens hovedregler på de oplysninger, du indtaster, og hver side angiver paragraffen og linker til lovteksten på Retsinformation. Et testamente, en ægtepagt eller tidligere gaver kan ændre resultatet, og beregneren siger til, hvor det har betydning. I en tvist er det skifteretten eller Familieretshuset, der afgør sagen.' },
     ],
     body: (H) => `
-<h2>Når nogen dør</h2>
+<h2>Arv, dødsbo og boafgift: når nogen dør</h2>
 <p>${H.src('doedsboskifteloven', 'Dødsboskifteloven')} bestemmer, hvordan et ${H.a('dk-doedsbo', 'dødsbo')} behandles, og ${H.src('arveloven', 'arveloven')}, hvem der ${H.a('dk-arv', 'arver hvad')}. Den længstlevende ægtefælle kan vælge ${H.a('dk-uskiftet-bo', 'uskiftet bo')} med fælles børn.</p>
 ${H.table(['Beløb', '2026'], [['Ægtefællens suppleringsarv, i alt op til', H.kr(H.M.suppleringsarv(H.today))], ['Loft for et barns tvangsarv, hvis testamentet siger det', H.kr(H.M.tvangsarvLoft(H.today))], ['Boudlæg uden skifte, aktiver op til', H.kr(H.M.boudlaegGraense(H.today))], ['Retsafgift ved privat skifte', H.kr(H.P.doedsbo.skifteafgift)]], 'Beløbsgrænser ved dødsfald i 2026', ['l', 'r'])}
 <p>Grænserne står i ${H.src('arvBeloeb', 'reguleringsbekendtgørelsen for arveloven')}; tallene for 2027 tilføjes, når de er udstedt.</p>

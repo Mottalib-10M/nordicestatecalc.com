@@ -35,7 +35,7 @@ ${H.table(['Omaisuus', 'Ilman avioehtoa', 'Avioehdolla'], [['Ennen avioliittoa h
     title: 'Prenuptial agreement in Finland 2026: effect and the fee',
     description: 'Prenuptial agreement in Finland for 2026: compare the property division with and without an avioehto, the form the law requires and the registration fee.',
     h1: 'Prenuptial agreement in Finland (avioehto): what does it change?',
-    intro: 'Enter each spouse’s assets and the part the agreement excludes from the marital right. The calculator compares the division with and without it.',
+    intro: 'Prenuptial agreement in Finland: enter each spouse’s assets and the part the agreement excludes from the marital right. The calculator compares the division with and without it.',
     resume: (H) => `An avioehto is the Finnish marital property agreement by which spouses or an engaged couple exclude the marital right in each other’s property, wholly or in part. Without one, each spouse has a marital right in the other’s property, and on a property division the spouses’ net property is split equally, whoever’s name it is in. If one has ${H.kr(a(H))} and the other ${H.kr(H.ex.spouseOwn)}, each receives ${H.kr(ilman(H).a)} with no agreement. If ${H.kr(H.ex.spouseOwn)} of the richer spouse’s property is excluded by the agreement, that spouse keeps ${H.kr(med(H).a)} and the other receives ${H.kr(med(H).b)}. The agreement must be made in writing. It must be dated, signed and attested by two disinterested witnesses. It takes effect once the Digital and Population Data Services Agency has registered it; an agreement submitted before the wedding takes effect on the wedding day. Registration costs ${maksu(H)} in 2026. It can be limited to divorce only, so that it does not affect the division on a spouse’s death.`,
     faqs: (H) => [
       { q: 'What does it cost to register a prenup in Finland?', a: `The Digital and Population Data Services Agency charges ${maksu(H)} in 2026 to register a marital property agreement. A separate invoice is sent after processing. Drawing up the agreement costs nothing if you do it yourselves; a lawyer’s fee is not regulated. The Agency does not check the witnesses or the form, and registration does not cure a formal defect.` },
@@ -44,7 +44,7 @@ ${H.table(['Omaisuus', 'Ilman avioehtoa', 'Avioehdolla'], [['Ennen avioliittoa h
       { q: 'Can a Finnish prenup be cancelled or changed?', a: 'Yes, but only by a new marital property agreement made in the same form and registered. Neither spouse can withdraw it alone. In a division the agreement may also be departed from if the result would be unreasonable: adjustment of the division is ultimately decided by a court.' },
     ],
     body: (H) => `
-<h2>The marital right is the starting point</h2>
+<h2>Prenuptial agreement in Finland: the marital right is the starting point</h2>
 <p>Under the ${H.src('avioliittolaki', 'Marriage Act')} s. 35 each spouse has a marital right in the other’s property. By virtue of it the surviving spouse and the heirs of the deceased spouse, or each spouse, receive half of the spouses’ net property in the division. A prenup can depart from this.</p>
 ${H.table(['Property', 'No prenup', 'With a prenup'], [['Acquired before the marriage', 'shared', 'stays with the owner if so agreed'], ['Acquired during the marriage', 'shared', 'stays with the owner if so agreed'], ['Inherited or given free of the marital right', 'stays with the recipient', 'stays with the recipient']], 'What is shared in a division', ['l', 'l', 'l'])}
 <h2>Form and registration</h2>

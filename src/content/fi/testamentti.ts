@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Ketkä voivat olla testamentin todistajia?', a: 'Kaksi henkilöä, jotka ovat yhtaikaa läsnä, kun allekirjoitat testamentin tai tunnustat allekirjoituksesi. He todistavat testamentin nimikirjoituksillaan ja tietävät, että asiakirja on testamentti. Valitse esteettömät todistajat: puoliso, lähisukulaiset ja se, joka itse saa jotain testamentilla, eivät sovi todistajiksi. Todistajien on hyvä merkitä myös ammattinsa ja asuinpaikkansa sekä todistamisen aika ja paikka.' },
     ],
     body: (H) => `
-<h2>Lakiosa on puolet perintöosasta</h2>
+<h2>Testamentti: lakiosa on puolet perintöosasta</h2>
 <p>${H.src('perintokaari', 'Perintökaaren')} 7 luvun 1 §:n mukaan rintaperillisellä sekä ottolapsella ja tämän jälkeläisellä on lakiosa perittävän jälkeen. Lakiosa on puolet perilliselle lakimääräisen perimisjärjestyksen mukaan tulevan perintöosan arvosta. Testamentti on perillistä kohtaan tehoton siltä osin kuin se estää häntä saamasta lakiosaansa.</p>
 ${H.table(['Lapsia', 'Lakiosa lasta kohden', 'Vapaa osa'], [['1', 'puolet', 'puolet'], ['2', 'neljäsosa', 'puolet'], ['3', 'kuudesosa', 'puolet'], ['Ei lapsia', '—', 'kaikki']], 'Lakiosa osuutena jäämistöstä', ['l', 'l', 'l'])}
 <h2>Vaatimus kuudessa kuukaudessa</h2>
@@ -33,7 +33,7 @@ ${H.table(['Lapsia', 'Lakiosa lasta kohden', 'Vapaa osa'], [['1', 'puolet', 'puo
     title: 'Wills in Finland 2026: the reserved share (lakiosa) and you',
     description: 'Wills in Finland for 2026: work out each child’s reserved share (lakiosa) and the part of your estate you may leave freely, with the form and six-month limit.',
     h1: 'A will in Finland: how much can you decide?',
-    intro: 'Enter the value of your estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
+    intro: 'Wills in Finland: enter the value of your estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
     resume: (H) => `A will lets you decide who inherits from you in Finland, within one limit: a descendant is always entitled to the reserved share (lakiosa). It is half of what the child would have inherited under the statutory order. If your estate is ${H.kr(H.ex.estate)} and you have ${H.num(H.ex.children)} children, each child’s reserved share is ${H.kr(r(H).lakiosa)} and you may dispose freely of ${H.kr(r(H).vapaa)}. With no children there is no reserved share at all. It is not paid automatically: the child must notify the beneficiary of the claim within ${H.num(P(H).lakiosaVaatimusKk)} months of being served with the will. A will must be made in writing, and you must sign it or acknowledge your signature while ${H.num(P(H).todistajat)} witnesses are present at the same time. They must know that the document is a will, but need not know its contents. Spouses can make a mutual will (keskinäinen testamentti) in which each leaves their property to the other; the children’s right to the reserved share remains even then.`,
     faqs: (H) => [
       { q: 'How large is the reserved share in Finland?', a: 'Half of what a descendant would inherit with no will. With two children, each one’s statutory share is half the estate and the reserved share a quarter. The reserved shares therefore always add up to half the estate, and you may dispose of the other half freely. Certain lifetime gifts are also taken into account when it is calculated.' },
@@ -42,7 +42,7 @@ ${H.table(['Lapsia', 'Lakiosa lasta kohden', 'Vapaa osa'], [['1', 'puolet', 'puo
       { q: 'Who can witness a will in Finland?', a: 'Two people who are present together when you sign the will or acknowledge your signature. They attest it with their signatures and know that the document is a will. Choose disinterested witnesses: a spouse, close relatives and anyone who receives something under the will are not suitable.' },
     ],
     body: (H) => `
-<h2>The reserved share is half the statutory share</h2>
+<h2>Wills in Finland: the reserved share is half the statutory share</h2>
 <p>Under the ${H.src('perintokaari', 'Code of Inheritance')} ch. 7 s. 1 a descendant, an adopted child and that child’s descendant have a reserved share. It is half the value of the share the heir would take under the statutory order. A will is ineffective against an heir to the extent that it prevents them from receiving it.</p>
 ${H.table(['Children', 'Reserved share each', 'Free part'], [['1', 'half', 'half'], ['2', 'a quarter', 'half'], ['3', 'a sixth', 'half'], ['None', '—', 'everything']], 'The reserved share as a fraction of the estate', ['l', 'l', 'l'])}
 <h2>A claim within six months</h2>

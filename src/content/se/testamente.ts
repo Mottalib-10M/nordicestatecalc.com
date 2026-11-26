@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Vad gäller för makar med gemensamma barn?', a: 'Utan testamente ärver maken allt med fri förfoganderätt och de gemensamma barnen får efterarv. Med testamente kan ni ge varandra full äganderätt till den del som inte är barnens laglott. Särkullbarn kan alltid kräva sin laglott direkt. Räknaren visar hur stor den fria delen är.' },
     ],
     body: (H) => `
-<h2>Laglotten är hälften av arvslotten</h2>
+<h2>Testamente: laglotten är hälften av arvslotten</h2>
 <p>Enligt ${H.src('arvdabalken', 'ärvdabalken')} 7 kap. 1 § utgör hälften av den arvslott som enligt lag tillkommer en bröstarvinge hans eller hennes laglott. Arvslotten är hela kvarlåtenskapen delad på antalet barn; ett avlidet barns barn delar på dess lott. Laglotten kan alltså aldrig bli mer än hälften av det du lämnar efter dig.</p>
 ${H.table(['Antal barn', 'Laglott per barn', 'Fritt att testamentera'], [['1', 'hälften', 'hälften'], ['2', 'en fjärdedel var', 'hälften'], ['3', 'en sjättedel var', 'hälften'], ['Inga', '—', 'allt']], 'Laglotten som andel av kvarlåtenskapen', ['l', 'l', 'l'])}
 <h2>Barnet måste själv begära jämkning</h2>
@@ -31,7 +31,7 @@ ${H.table(['Antal barn', 'Laglott per barn', 'Fritt att testamentera'], [['1', '
     title: 'Wills in Sweden 2026: the reserved share (laglott) and you',
     description: 'Wills in Sweden for 2026: work out each child’s reserved share (laglott) and how much of your estate you may leave freely, with the form and six-month limit.',
     h1: 'A will in Sweden: how much can you decide?',
-    intro: 'Enter your estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
+    intro: 'Wills in Sweden: enter your estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
     resume: (H) => `A will lets you decide who inherits from you in Sweden, within one limit: your children are always entitled to their reserved share, the laglott. It is half of what the child would have inherited by law. With ${H.num(H.ex.children)} children and an estate of ${H.kr(H.ex.estate)}, each child’s reserved share is ${H.kr(r(H).perBarn)} and you may leave ${H.kr(r(H).fritt)} freely. With no children there is no reserved share at all. A child left less than the reserved share must claim it within ${H.num(A(H).jamkningManader)} months of being served with the will; otherwise the will stands in full. The will must be in writing and signed before ${H.num(A(H).testamentsvittnen)} witnesses who are present at the same time and know that the document is a will. Anyone who wants to challenge the will as invalid also has ${H.num(A(H).klanderManader)} months to do so. Sweden has no inheritance tax, so the split is not eroded by tax.`,
     faqs: (H) => [
       { q: 'Can I disinherit my child in Sweden?', a: `Not entirely. The child is entitled to the reserved share, half of the statutory share, whatever the will says. The rest you may give to someone else. The reserved share is not paid out automatically, though: the child must claim it within ${H.num(A(H).jamkningManader)} months of being served with the will, or the right is lost.` },
@@ -40,7 +40,7 @@ ${H.table(['Antal barn', 'Laglott per barn', 'Fritt att testamentera'], [['1', '
       { q: 'What applies to spouses with joint children?', a: 'Without a will the spouse inherits everything with free right of disposal and the joint children take a deferred inheritance. With a will you can give each other full ownership of the part that is not the children’s reserved share. Children from another relationship can always claim their reserved share at once. The calculator shows the free part.' },
     ],
     body: (H) => `
-<h2>The reserved share is half the statutory share</h2>
+<h2>Wills in Sweden: the reserved share is half the statutory share</h2>
 <p>Under the ${H.src('arvdabalken', 'Inheritance Code')} ch. 7 s. 1, half of the share a direct descendant would take by law is the reserved share. The statutory share is the whole estate divided by the number of children; the children of a child who has died share that child’s part. The reserved shares can therefore never exceed half of what you leave.</p>
 ${H.table(['Children', 'Reserved share each', 'Free to leave'], [['1', 'half', 'half'], ['2', 'a quarter each', 'half'], ['3', 'a sixth each', 'half'], ['None', '—', 'everything']], 'The reserved share as a fraction of the estate', ['l', 'l', 'l'])}
 <h2>The child has to claim it</h2>

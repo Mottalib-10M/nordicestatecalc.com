@@ -19,7 +19,7 @@ export default defineGuide({
       { q: 'Kan arv og gaver være særeje uden ægtepagt?', a: 'Ja. En arvelader kan i sit testamente, og en gavegiver ved gaven, bestemme, at det modtagne skal være særeje for modtageren. Det gælder da uden ægtepagt mellem ægtefællerne. Står der intet, indgår arv og gaver i delingsformuen og deles ved skilsmisse som alt andet.' },
     ],
     body: (H) => `
-<h2>Ligedeling er udgangspunktet</h2>
+<h2>Ægtepagt: ligedeling er udgangspunktet</h2>
 <p>Efter ${H.src('aegtefaelleloven', 'lov om ægtefællers økonomiske forhold')} § 5 deler ægtefællerne deres formuer lige ved separation eller skilsmisse, medmindre andet er aftalt. Ved en ægtefælles død deles formuen lige mellem den længstlevende og den førstafdødes dødsbo. Efter § 26 indgår særeje, personlige genstande, visse pensionsrettigheder og personlige erstatninger ikke i ligedelingen.</p>
 ${H.table(['Særejeform', 'Ved skilsmisse', 'Ved død'], [['Intet særeje', 'deles', 'deles'], ['Skilsmissesæreje', 'deles ikke', 'deles'], ['Fuldstændigt særeje', 'deles ikke', 'deles ikke'], ['Kombinationssæreje', 'deles ikke', 'den længstlevendes deles ikke, afdødes deles']], 'Særejeformerne i § 12', ['l', 'l', 'l'])}
 <h2>Gyldighed</h2>
@@ -32,7 +32,7 @@ ${H.table(['Særejeform', 'Ved skilsmisse', 'Ved død'], [['Intet særeje', 'del
     title: 'Marital agreement in Denmark 2026: separate property rules',
     description: 'Marital agreement in Denmark for 2026: compare a divorce split with and without separate property (særeje), the three types and the registration requirement.',
     h1: 'Marital agreement in Denmark (ægtepagt): what does separate property change?',
-    intro: 'Enter each spouse’s assets and how much is to be separate property. The calculator compares a divorce split with and without the agreement.',
+    intro: 'Marital agreement in Denmark: enter each spouse’s assets and how much is to be separate property. The calculator compares a divorce split with and without the agreement.',
     resume: (H) => `An ægtepagt is the Danish marital agreement spouses use to turn assets into separate property (særeje), so that they are not shared. Without one, spouses split their assets equally on separation, divorce and death: each spouse’s assets after debts are added together and halved. If one owns ${H.kr(a(H))} and the other ${H.kr(H.ex.spouseOwn)}, each receives ${H.kr(uden(H).a)} with no agreement. If ${H.kr(H.ex.spouseOwn)} of the first spouse’s assets is separate property, that spouse keeps ${H.kr(med(H).a)} and the other receives ${H.kr(med(H).b)}. The Act knows three types. Divorce separate property is kept out on separation and divorce but shared on death. Full separate property is kept out in both cases. Combination separate property is divorce separate property while both of you live and, on death, typically becomes full separate property for the survivor while the deceased’s assets are shared. The agreement is valid only once signed by both of you and registered in the Register of Persons. Separate property can also be imposed by a testator or a donor.`,
     faqs: () => [
       { q: 'Must a Danish marital agreement be registered?', a: 'Yes. A marital agreement is valid only when signed by both spouses and registered in the Register of Persons (personbogen) under the Land Registration Act. An agreement that is merely signed and kept in a drawer has no effect on divorce. Registration is done online with the Land Registration Court, which also publishes the registration duty.' },
@@ -41,7 +41,7 @@ ${H.table(['Særejeform', 'Ved skilsmisse', 'Ved død'], [['Intet særeje', 'del
       { q: 'Can an inheritance or gift be separate without an agreement?', a: 'Yes. A testator in a will, and a donor when making a gift, can provide that what is received is to be the recipient’s separate property. That then applies with no agreement between the spouses. If nothing is said, inheritances and gifts fall into the shared property and are split on divorce like everything else.' },
     ],
     body: (H) => `
-<h2>Equal division is the starting point</h2>
+<h2>Marital agreement in Denmark: equal division is the starting point</h2>
 <p>Under the ${H.src('aegtefaelleloven', 'Act on the Property Relations of Spouses')} s. 5, spouses share their assets equally on separation or divorce unless otherwise agreed. On a spouse’s death the assets are shared equally between the survivor and the deceased’s estate. Under s. 26, separate property, personal belongings, certain pension rights and personal compensation are left out of the equal division.</p>
 ${H.table(['Type', 'On divorce', 'On death'], [['No separate property', 'shared', 'shared'], ['Divorce separate property', 'not shared', 'shared'], ['Full separate property', 'not shared', 'not shared'], ['Combination', 'not shared', 'survivor’s not shared, deceased’s shared']], 'The types of separate property in s. 12', ['l', 'l', 'l'])}
 <h2>Validity</h2>

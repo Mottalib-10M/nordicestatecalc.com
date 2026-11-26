@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Vilka får vara förrättningsmän?', a: `Bouppteckningen ska förrättas av ${H.num(B(H).forrattningsman)} kunniga och trovärdiga personer som värderar tillgångarna. Det är den delägare som har hand om egendomen som bestämmer tid och plats och utser dem. Den som känner boet bäst lämnar uppgifterna och försäkrar på heder och samvete att de är riktiga. Förrättningsmännen intygar att allt har antecknats och värderats efter bästa förstånd.` },
     ],
     body: (H) => `
-<h2>Två frister efter varandra</h2>
+<h2>Bouppteckning: två frister efter varandra</h2>
 <p>Enligt ${H.src('arvdabalken', 'ärvdabalken')} 20 kap. 1 § ska bouppteckningen förrättas senast tre månader efter dödsfallet, om inte Skatteverket efter ansökan inom samma tid förlänger tiden. Enligt 20 kap. 8 § ska den sedan lämnas till Skatteverket inom en månad efter det att den upprättades. Den andra fristen börjar alltså löpa den dag förrättningen faktiskt hålls.</p>
 ${H.table(['Steg', 'Senast', 'Vem'], [['Förrättning', 'tre månader efter dödsfallet', 'delägarna och två förrättningsmän'], ['Inlämning', 'en månad efter förrättningen', 'dödsboet'], ['Registrering', '—', 'Skatteverket']], 'Bouppteckningens gång', ['l', 'l', 'l'])}
 <h2>Vad som ska stå i den</h2>
@@ -40,7 +40,7 @@ ${H.table(['Steg', 'Senast', 'Vem'], [['Förrättning', 'tre månader efter död
       { q: 'Who can act as valuers for the inventory?', a: `The inventory is drawn up by ${H.num(B(H).forrattningsman)} competent and trustworthy persons who value the assets. The party who has the property in their care sets the time and place and appoints them. The person who knows the estate best supplies the information and declares on their honour that it is correct. The valuers certify that everything has been recorded and valued to the best of their judgement.` },
     ],
     body: (H) => `
-<h2>Two deadlines, one after the other</h2>
+<h2>Estate inventory in Sweden: two deadlines, one after the other</h2>
 <p>Under the ${H.src('arvdabalken', 'Inheritance Code')} ch. 20 s. 1 the inventory meeting must be held within three months of the death, unless the Tax Agency extends the time on an application made within that period. Under ch. 20 s. 8 the document must then be filed within one month of being drawn up. The second deadline therefore runs from the day the meeting is actually held.</p>
 ${H.table(['Step', 'Latest', 'Who'], [['Inventory meeting', 'three months after the death', 'the parties and two valuers'], ['Filing', 'one month after the meeting', 'the estate'], ['Registration', '—', 'the Tax Agency']], 'How the inventory proceeds', ['l', 'l', 'l'])}
 <h2>What it must contain</h2>

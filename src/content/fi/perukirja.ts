@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Ketkä kutsutaan perunkirjoitukseen?', a: 'Kaikki kuolinpesän osakkaat ja eloonjäänyt puoliso on kutsuttava hyvissä ajoin. Kutsu kannattaa lähettää todisteellisesti, jotta kutsuminen voidaan tarvittaessa näyttää. Osakas voi antaa valtakirjan toiselle henkilölle, jos hän ei pääse itse paikalle. Läsnäolo ei ole pakollista, eikä perukirjan allekirjoittaminen merkitse sitä, että hyväksyisi testamentin tai luopuisi perinnöstä.' },
     ],
     body: (H) => `
-<h2>Kaksi peräkkäistä määräaikaa</h2>
+<h2>Perukirja: kaksi peräkkäistä määräaikaa</h2>
 <p>${H.src('perintokaari', 'Perintökaaren')} 20 luvun 1 §:n mukaan perunkirjoitus on toimitettava kolmen kuukauden kuluessa kuolemantapauksesta, jollei määräaikaa samassa ajassa tehdystä hakemuksesta pidennetä. ${H.src('perintoverolaki', 'Perintö- ja lahjaverolain')} 29 §:n mukaan perukirja on annettava kuukauden kuluessa perunkirjoituksesta Verohallinnolle.</p>
 ${H.table(['Vaihe', 'Viimeistään', 'Kuka'], [['Perunkirjoitus', 'kolme kuukautta kuolemasta', 'pesän ilmoittaja ja kaksi uskottua miestä'], ['Perukirja Verohallinnolle', 'kuukausi perunkirjoituksesta', 'pesän ilmoittaja'], ['Perintöverotus', '—', 'Verohallinto']], 'Perunkirjoituksen kulku', ['l', 'l', 'l'])}
 <h2>Uskotut miehet ja pesän ilmoittaja</h2>
@@ -33,7 +33,7 @@ ${H.table(['Vaihe', 'Viimeistään', 'Kuka'], [['Perunkirjoitus', 'kolme kuukaut
     title: 'Estate inventory in Finland 2026: deadlines (perukirja)',
     description: 'Estate inventory in Finland for 2026: work out the last day for the inventory meeting under the three-month rule and when the deed must reach the tax office.',
     h1: 'Finnish estate inventory (perukirja): when is it due?',
-    intro: 'Enter the date of death. The calculator shows the last day for the inventory meeting and the day by which the deed must reach the Tax Administration.',
+    intro: 'Estate inventory in Finland: enter the date of death. The calculator shows the last day for the inventory meeting and the day by which the deed must reach the Tax Administration.',
     resume: (H) => `A perunkirjoitus is the Finnish estate inventory meeting, where the deceased’s assets and debts are listed as they stood on the day of death, and the perukirja is the deed drawn up there. The meeting must be held within ${H.num(P(H).perunkirjoitusKk)} months of the death, and the deed handed to the Finnish Tax Administration within ${H.num(P(H).verolleKk)} month of the meeting. For a death today, ${H.date(H.today)}, the meeting would have to be held by ${H.date(r(H).viimeistaan)} and the deed filed by ${H.date(r(H).verolle)}. More time can be granted because of the nature of the estate or for another special reason, but the application must be made before the three months are over. The time and place are set by the party who has the estate’s property in their care, who also chooses two trusted persons to value the assets. The deed lists the parties, the assets and the debts. The Tax Administration uses it to assess inheritance tax, and banks and land transfers require it. For a married person the deed also lists the survivor’s assets and debts.`,
     faqs: (H) => [
       { q: 'What is the deadline for the Finnish estate inventory?', a: `The inventory meeting must be held within ${H.num(P(H).perunkirjoitusKk)} months of the death. Time runs from the date of death, not from the day the family learned of it. If that is not enough, for instance because tracing the parties takes time, an extension must be requested from the Tax Administration before the deadline passes. The request is made in writing and states the reason.` },
@@ -42,7 +42,7 @@ ${H.table(['Vaihe', 'Viimeistään', 'Kuka'], [['Perunkirjoitus', 'kolme kuukaut
       { q: 'Who must be invited to the Finnish inventory meeting?', a: 'Every party to the estate and the surviving spouse must be invited in good time. It is wise to send the invitation in a way that can be proved, in case notice has to be shown later. A party who cannot attend may give someone else a power of attorney. Attendance is not compulsory.' },
     ],
     body: (H) => `
-<h2>Two deadlines, one after the other</h2>
+<h2>Estate inventory in Finland: two deadlines, one after the other</h2>
 <p>Under the ${H.src('perintokaari', 'Code of Inheritance')} ch. 20 s. 1 the inventory must be held within three months of the death unless the time is extended on an application made within that period. Under the ${H.src('perintoverolaki', 'Inheritance and Gift Tax Act')} s. 29 the deed must be handed to the Tax Administration within one month of the inventory.</p>
 ${H.table(['Step', 'Latest', 'Who'], [['Inventory meeting', 'three months after the death', 'the reporting party and two trusted persons'], ['Deed to the Tax Administration', 'one month after the meeting', 'the reporting party'], ['Inheritance tax assessment', '—', 'the Tax Administration']], 'How the inventory proceeds', ['l', 'l', 'l'])}
 <h2>Trusted persons and the reporting party</h2>

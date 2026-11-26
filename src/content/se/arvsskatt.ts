@@ -9,7 +9,7 @@ export default defineGuide({
     title: 'Arvsskatt 2026: ingen skatt på arvet, men på vinsten sen',
     description: 'Arvsskatt 2026: arvsskatten är avskaffad i Sverige, men den som säljer en ärvd bostad betalar skatt på vinsten räknad från den dödes inköpspris. Räkna här.',
     h1: 'Arvsskatt: vad betalar du när du ärver och säljer?',
-    intro: 'Skriv in försäljningspriset och vad den döde en gång betalade för bostaden. Räknaren visar skatten på vinsten; arvet i sig beskattas inte.',
+    intro: 'Arvsskatt: skriv in försäljningspriset och vad den döde en gång betalade för bostaden. Räknaren visar skatten på vinsten; arvet i sig beskattas inte.',
     resume: (H) => `Sverige har ingen arvsskatt: lagen om arvsskatt och gåvoskatt är upphävd, och den som ärver pengar, värdepapper eller en bostad betalar ingen skatt på själva arvet. Skatten kommer i stället när det ärvda säljs. Den som ärver tar över den dödes skattemässiga situation, så vinsten räknas från vad den döde en gång betalade och inte från värdet på dödsdagen. Säljs ett ärvt hus för ${H.kr(H.ex.estate)} som den döde köpte för ${H.kr(H.ex.spouseOwn)} är vinsten ${H.kr(r(H).vinst)}. Av vinsten på en privatbostad tas tjugotvå trettiondelar upp till beskattning, och skatten på kapitalinkomster är ${H.pct(K(H).skatt, 0)}: det ger ${H.pct(r(H).effektiv, 0)} av vinsten, här ${H.kr(r(H).skatt)}. Utgifter för köpet, förbättringar och försäljningen får dras av. Säljer dödsboet huset före arvskiftet är det dödsboet som redovisar vinsten. En gåva under livstiden följer samma princip: mottagaren tar över givarens inköpspris.`,
     faqs: (H) => [
       { q: 'Finns det någon arvsskatt i Sverige 2026?', a: 'Nej. Lagen om arvsskatt och gåvoskatt är upphävd, och ingen arvsskatt eller gåvoskatt tas ut, oavsett hur stort arvet är och oavsett släktskap. Arvet ska inte heller tas upp som inkomst i deklarationen. Däremot beskattas avkastningen efter dödsfallet, och vinsten när den ärvda egendomen säljs.' },
@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Blir det billigare om dödsboet säljer?', a: 'Skattesatsen är densamma. Skillnaden är vem som deklarerar: säljer dödsboet före arvskiftet redovisar dödsboet vinsten, och skatten betalas ur boet innan arvet delas ut. Säljer arvingarna efter skiftet redovisar var och en sin del. Stämpelskatt tas inte ut när en arvinge får lagfart genom arv.' },
     ],
     body: (H) => `
-<h2>Ingen skatt på arvet</h2>
+<h2>Arvsskatt: ingen skatt på arvet</h2>
 <p>Stämpelskattelagen hänvisar till ”den upphävda lagen om arvsskatt och gåvoskatt”: någon sådan skatt tas inte längre ut. Varken arv eller gåva är skattepliktig inkomst.</p>
 <h2>Kontinuitetsprincipen</h2>
 <p>Enligt ${H.src('inkomstskattelagen', 'inkomstskattelagen')} 44 kap. 21 § inträder den som förvärvar en tillgång genom arv, testamente, gåva eller bodelning i den tidigare ägarens skattemässiga situation. Det betyder att den dödes inköpspris och förbättringsutgifter blir dina.</p>

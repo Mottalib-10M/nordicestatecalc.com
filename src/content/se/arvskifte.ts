@@ -20,7 +20,7 @@ export default defineGuide({
     title: 'Arvskifte 2026: vem ärver vad, make, barn och särkullbarn',
     description: 'Arvskifte 2026: räkna ut vad maken, de gemensamma barnen och särkullbarnen ärver enligt ärvdabalken, med makens garanti på fyra prisbasbelopp. Gratis.',
     h1: 'Arvskifte: vem ärver vad i dödsboet?',
-    intro: 'Skriv in den dödes del efter bodelningen och vilka som finns kvar. Räknaren fördelar arvet enligt ärvdabalken.',
+    intro: 'Arvskifte: skriv in den dödes del efter bodelningen och vilka som finns kvar. Räknaren fördelar arvet enligt ärvdabalken.',
     resume: (H) => {
       const r = ex(H); const s = sar(H);
       return `Ett arvskifte fördelar det som blir kvar när dödsboets skulder är betalda och, om den döde var gift, när bodelningen är gjord. Ärvdabalken bestämmer ordningen. Var den döde gift ärver maken allt med fri förfoganderätt, och de gemensamma barnen får vänta: de har rätt till efterarv när den andra maken dör. I exemplet, ${H.kr(H.ex.estate)} och två gemensamma barn, ärver maken ${H.kr(r.make)} nu och varje barn har en efterarvsrätt som i dag motsvarar ${H.kr(r.efterarvPerBarn)}. Ett särkullbarn, alltså ett barn som inte är makens, får däremot ut sin arvslott direkt, om det inte avstår till förmån för maken. Maken har alltid rätt att få ut så mycket att hen tillsammans med sin egen del når fyra prisbasbelopp, i dag ${garanti(H)}. Med ett gemensamt barn och ett särkullbarn i stället får särkullbarnet ${H.kr(s.sarkullPerBarn)} vid arvskiftet. Arvskiftet ska skrivas ner i en handling som alla delägare skriver under.`;
@@ -60,7 +60,7 @@ ${H.table(['Situation', 'Maken', 'Barnen'], [['Gift, bara gemensamma barn', 'all
       { q: 'Who signs the Swedish estate distribution document?', a: 'Every party to the estate: the spouse, the heirs and any residuary beneficiary under a will. No witnesses are needed and the document is not registered with the Tax Agency. If the estate includes real property, the document is needed to register the new owner with Lantmäteriet. An appointed estate divider signs instead of the parties.' },
     ],
     body: (H) => `
-<h2>The order in the Inheritance Code</h2>
+<h2>Inheritance in Sweden: the order in the Inheritance Code</h2>
 <p>The nearest heirs are the deceased’s children, in equal shares; a child who has died is replaced by their own children (${H.src('arvdabalken', 'Inheritance Code')} ch. 2 s. 1). With no children, each parent takes half, and siblings take the place of a parent who has died. Cohabitants (sambor) and cousins inherit nothing without a will.</p>
 <h2>Married: the spouse before the joint children</h2>
 <p>Under ch. 3 s. 1 the spouse inherits the whole estate. Joint children receive a deferred inheritance when the spouse dies, calculated as a fraction of the spouse’s estate. A child from another relationship receives their share at once. The minimum of four price base amounts (today ${garanti(H)}) counts what the spouse received at the property division and their separate property; it ranks before that child’s inheritance.</p>

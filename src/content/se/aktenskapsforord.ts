@@ -20,7 +20,7 @@ export default defineGuide({
       { q: 'Gäller förordet också när en av oss dör?', a: 'Ja. Enskild egendom ingår inte i bodelningen efter ett dödsfall heller. Den dödes enskilda egendom går direkt till arvingarna, och den efterlevande behåller sin egen. Vill ni att förordet bara ska gälla vid skilsmässa måste det stå uttryckligen; annars gäller det i båda fallen.' },
     ],
     body: (H) => `
-<h2>Giftorättsgods och enskild egendom</h2>
+<h2>Äktenskapsförord: giftorättsgods och enskild egendom</h2>
 <p>Enligt ${H.src('aktenskapsbalken', 'äktenskapsbalken')} 7 kap. 1 § är en makes egendom giftorättsgods i den mån den inte är enskild. Enskild blir egendom enligt 7 kap. 2 § bland annat genom äktenskapsförord, genom gåva eller testamente med det villkoret, och det som har trätt i dess ställe.</p>
 ${H.table(['Egendom', 'Utan förord', 'Med förord'], [['Det ni ägde före äktenskapet', 'delas', 'enskilt om förordet säger det'], ['Det ni köper under äktenskapet', 'delas', 'enskilt om förordet säger det'], ['Arv och gåva med villkor om enskild egendom', 'enskilt', 'enskilt']], 'Vad som delas vid bodelning', ['l', 'l', 'l'])}
 <h2>Formen</h2>
@@ -33,7 +33,7 @@ ${H.table(['Egendom', 'Utan förord', 'Med förord'], [['Det ni ägde före äkt
     title: 'Prenuptial agreement in Sweden 2026: effect and the fee',
     description: 'Prenuptial agreement in Sweden for 2026: compare a property division with and without separate property, the form the Marriage Code requires and the fee.',
     h1: 'Prenuptial agreement in Sweden (äktenskapsförord): what does it change?',
-    intro: 'Enter each spouse’s assets and how much is to be separate property. The calculator compares a division with and without the agreement.',
+    intro: 'Prenuptial agreement in Sweden: enter each spouse’s assets and how much is to be separate property. The calculator compares a division with and without the agreement.',
     resume: (H) => `An äktenskapsförord is the Swedish marital property agreement, made before or during the marriage, by which spouses decide that certain property is separate and so kept out of a property division. Without one, everything you own is marital property, split equally on divorce. If one spouse owns ${H.kr(a(H))} and the other ${H.kr(H.ex.spouseOwn)}, each receives ${H.kr(utan(H).lott)} without an agreement. If ${H.kr(H.ex.spouseOwn)} of the first spouse’s property is made separate, that spouse keeps ${H.kr(med(H).lott + H.ex.spouseOwn)} and the other receives ${H.kr(med(H).lott)}. The agreement must be in writing, dated and signed by both of you, and registered with the Swedish Tax Agency. It takes effect from the day it is submitted to the Tax Agency; an agreement between future spouses applies from the wedding if submitted within one month after it. The application fee is ${avg(H)}. No witnesses are needed. It can be changed or cancelled by a new agreement, which must also be registered.`,
     faqs: (H) => [
       { q: 'What does it cost to register a prenup in Sweden?', a: `The Swedish Tax Agency charges an application fee of ${avg(H)} to register the agreement in the marriage register. You send in the original with a copy and pay the fee. Writing the agreement costs nothing if you do it yourselves; a lawyer or a document service charges for the help, and that price is not regulated.` },
@@ -42,7 +42,7 @@ ${H.table(['Egendom', 'Utan förord', 'Med förord'], [['Det ni ägde före äkt
       { q: 'Does the agreement also apply when one of us dies?', a: 'Yes. Separate property is left out of the division after a death as well. The deceased’s separate property goes straight to the heirs, and the survivor keeps their own. If you want the agreement to apply on divorce only, it must say so expressly; otherwise it applies in both cases.' },
     ],
     body: (H) => `
-<h2>Marital property and separate property</h2>
+<h2>Prenuptial agreement in Sweden: marital property and separate property</h2>
 <p>Under the ${H.src('aktenskapsbalken', 'Marriage Code')} ch. 7 s. 1 a spouse’s property is marital property unless it is separate. Under ch. 7 s. 2 property becomes separate through a prenuptial agreement, through a gift or will made on that condition, and through whatever has replaced such property.</p>
 ${H.table(['Property', 'No agreement', 'With an agreement'], [['Owned before the marriage', 'shared', 'separate if the agreement says so'], ['Bought during the marriage', 'shared', 'separate if the agreement says so'], ['Inherited or given as separate property', 'separate', 'separate']], 'What is shared in a division', ['l', 'l', 'l'])}
 <h2>Form</h2>

@@ -17,7 +17,7 @@ export default defineGuide({
       { q: 'Hur betalas den dödes skulder?', a: 'Ur dödsboets tillgångar, och före arvet. Innan en månad har gått från bouppteckningen får en skuld bara betalas om det inte skadar de andra borgenärerna. Görs bodelning eller arvskifte innan skulderna är betalda, eller innan pengar har satts av för dem, ska delningen gå åter. Dela därför inte ut något förrän bouppteckningen visar vad boet räcker till.' },
     ],
     body: (H) => `
-<h2>Vilka som är delägare</h2>
+<h2>Dödsbo: vilka som är delägare</h2>
 <p>${H.src('arvdabalken', 'Ärvdabalken')} 18 kap. 1 § räknar upp dem: efterlevande make eller sambo, arvingar och universella testamentstagare. Den som bara har fått en viss sak eller en viss summa i testamentet, ett legat, är inte delägare. Har bodelningen redan gjorts, eller ska ingen bodelning göras, är maken eller sambon inte längre delägare om hen inte också är arvinge eller testamentstagare.</p>
 ${H.table(['Person', 'Delägare?'], [['Efterlevande make', 'ja, tills bodelningen är gjord, och som arvinge'], ['Efterlevande sambo', 'bara om hen begär bodelning'], ['Barn och andra arvingar', 'ja'], ['Den som fått allt eller en andel i testamente', 'ja'], ['Den som fått en viss sak (legat)', 'nej']], 'Dödsbodelägare enligt 18 kap. 1 §', ['l', 'l'])}
 <h2>Gemensam förvaltning</h2>
@@ -29,7 +29,7 @@ ${H.table(['Person', 'Delägare?'], [['Efterlevande make', 'ja, tills bodelninge
     slug: 'estate-of-a-deceased', nav: 'The estate: who decides', card: 'Who the parties to a Swedish estate are and what they must agree on.',
     title: 'Estate of a deceased in Sweden 2026: who decides (dödsbo)',
     description: 'A dödsbo in Sweden in 2026: who the parties to the estate are after a spouse, cohabitant, children or a will, what all must sign, and when a court steps in.',
-    h1: 'A Swedish dödsbo: who are the parties and who decides?',
+    h1: 'The estate of a deceased in Sweden (dödsbo): who decides?',
     intro: 'Say whether the deceased was married or cohabiting, the number of children and whether there is a will. The tool lists the parties who administer the estate together.',
     resume: (H) => `A dödsbo is the estate of a person who has died in Sweden: their assets and debts, represented by the parties to the estate until it is shared out. Under the Inheritance Code the parties are the surviving spouse or cohabitant, the heirs, and anyone who takes the whole estate or a share of it under a will. The spouse is a party until the property division is done; a cohabitant only if they request a division. In the example, a married parent with ${H.num(H.ex.children)} children, there are three parties. The parties administer the property jointly and represent the estate: the bank, the estate agent and the land registry require every signature. Only measures that cannot wait may be taken without a party who cannot be reached. If they cannot agree, any one of them may ask the district court to appoint an estate administrator; the application costs ${avg(H)}. The deceased’s debts must be paid out of the estate before anything is handed out to the parties.`,
     faqs: (H) => [
@@ -39,7 +39,7 @@ ${H.table(['Person', 'Delägare?'], [['Efterlevande make', 'ja, tills bodelninge
       { q: 'How are the deceased’s debts paid in Sweden?', a: 'Out of the estate’s assets, and before any inheritance. Until one month has passed from the inventory, a debt may only be paid if that does not harm the other creditors. If the property division or the sharing out is done before the debts are paid, or before money has been set aside for them, it must be reversed. So hand nothing out until the inventory shows what the estate covers.' },
     ],
     body: (H) => `
-<h2>Who counts as a party</h2>
+<h2>Estate of a deceased in Sweden: who counts as a party</h2>
 <p>The ${H.src('arvdabalken', 'Inheritance Code')} ch. 18 s. 1 lists them: the surviving spouse or cohabitant, the heirs and residuary beneficiaries under a will. Someone left only a specific object or sum, a legacy, is not a party. Once the property division is done, or if none is to be made, the spouse or cohabitant is no longer a party unless they are also an heir or beneficiary.</p>
 ${H.table(['Person', 'Party?'], [['Surviving spouse', 'yes, until the division is done, and as an heir'], ['Surviving cohabitant', 'only if they request a division'], ['Children and other heirs', 'yes'], ['Left everything or a share by will', 'yes'], ['Left a specific object (legacy)', 'no']], 'Parties to the estate under ch. 18 s. 1', ['l', 'l'])}
 <h2>Joint administration</h2>

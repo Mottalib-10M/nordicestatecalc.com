@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Må testamentet registreres?', a: 'Nei, testamentet er gyldig når formkravene er oppfylt. Du kan likevel levere det til oppbevaring i tingretten, slik at det blir funnet når du dør. Retten opplyser ikke andre enn deg om at den har testamentet. Et testament som ligger hjemme, er like gyldig, men kan bli borte eller oversett.' },
     ],
     body: (H) => `
-<h2>Pliktdelen: to tredeler, med tak</h2>
+<h2>Testament: pliktdelen: to tredeler, med tak</h2>
 <p>Etter ${H.src('arveloven', 'arveloven')} § 50 er to tredeler av formuen arvelateren etterlater seg, pliktdelsarv for livsarvingene, men pliktdelsarven er aldri større enn 15 ganger folketrygdens grunnbeløp til hvert av arvelaterens barn eller hvert barns linje. Grunnbeløpet finner du hos ${H.src('grunnbelop', 'NAV')}.</p>
 ${H.table(['Formue per barn', 'Pliktdel', 'Fri del'], [['Under 22,5 G', 'to tredeler', 'en tredel'], ['Over 22,5 G', '15 G per barn', 'resten']], 'Når taket på 15 G slår inn', ['l', 'l', 'l'])}
 <h2>Formkravene</h2>
@@ -31,7 +31,7 @@ ${H.table(['Formue per barn', 'Pliktdel', 'Fri del'], [['Under 22,5 G', 'to tred
     title: 'Wills in Norway 2026: the reserved share (pliktdel) and you',
     description: 'Wills in Norway for 2026: work out the children’s reserved share under the Inheritance Act, two thirds capped at 15 G per child, and what you may leave freely.',
     h1: 'A will in Norway: how much can you decide?',
-    intro: 'Enter your net estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
+    intro: 'Wills in Norway: enter your net estate and the number of children. The calculator shows each child’s reserved share and the part you may leave to anyone you like.',
     resume: (H) => `A will lets you decide who inherits from you in Norway, within two limits: the children’s reserved share (pliktdel) and the spouse’s minimum inheritance. The reserved share is two thirds of the estate you leave, but never more than ${H.num(A(H).pliktdelTakG)} times the National Insurance basic amount (G) for each child or each child’s line, today ${H.kr(r(H).tak)}. With an estate of ${H.kr(H.ex.estate)} and ${H.num(H.ex.children)} children, the reserved share is ${H.kr(r(H).perBarn)} per child and you are free to dispose of ${H.kr(r(H).fritt)}. In large estates the cap makes the free part bigger than one third. With no children there is no reserved share. The will must be in writing, and you must sign it or acknowledge your signature while ${H.num(A(H).testamentsvitner)} witnesses are present, together or one at a time. They must be at least eighteen and sign in your presence. A spouse’s inheritance can only be limited by will if the spouse learned of the will before your death.`,
     faqs: (H) => [
       { q: 'How large is the reserved share in Norway?', a: `Two thirds of the estate the deceased leaves, shared equally between the children. It is never more than ${H.num(A(H).pliktdelTakG)} times the basic amount at the death for each child or each child’s line, today ${H.kr(r(H).tak)}. Whatever you own beyond that can be left by will, even when it is more than one third.` },
@@ -40,7 +40,7 @@ ${H.table(['Formue per barn', 'Pliktdel', 'Fri del'], [['Under 22,5 G', 'to tred
       { q: 'Must a Norwegian will be registered?', a: 'No, a will is valid once the formal requirements are met. You may still deposit it with the district court for safekeeping, so that it is found when you die. The court tells nobody but you that it holds the will. A will kept at home is just as valid, but may be lost or overlooked.' },
     ],
     body: (H) => `
-<h2>The reserved share: two thirds, with a cap</h2>
+<h2>Wills in Norway: the reserved share: two thirds, with a cap</h2>
 <p>Under the ${H.src('arveloven', 'Inheritance Act')} s. 50, two thirds of the estate is reserved for the descendants, but never more than 15 times the National Insurance basic amount for each of the deceased’s children or each child’s line. The basic amount is published by ${H.src('grunnbelop', 'NAV')}.</p>
 ${H.table(['Estate per child', 'Reserved share', 'Free part'], [['Below 22.5 G', 'two thirds', 'one third'], ['Above 22.5 G', '15 G per child', 'the rest']], 'When the 15 G cap bites', ['l', 'l', 'l'])}
 <h2>Formal requirements</h2>

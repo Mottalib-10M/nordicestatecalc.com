@@ -9,7 +9,7 @@ export default defineGuide({
     title: 'Skilsmässa 2026: betänketid, datum för dom och avgift',
     description: 'Skilsmässa 2026: räkna ut när tingsrätten tidigast kan döma till skilsmässa, om betänketid gäller för er, sista dag att fullfölja och vad ansökan kostar.',
     h1: 'Skilsmässa: när kan den bli klar?',
-    intro: 'Skriv in dagen då ansökan lämnas in, om ni är överens och om barn under 16 år bor hemma. Räknaren visar tidigaste dag för dom och sista dag att fullfölja.',
+    intro: 'Skilsmässa: skriv in dagen då ansökan lämnas in, om ni är överens och om barn under 16 år bor hemma. Räknaren visar tidigaste dag för dom och sista dag att fullfölja.',
     resume: (H) => `En skilsmässa börjar med en ansökan till tingsrätten och slutar med en dom på äktenskapsskillnad. Är ni överens och har ingen av er ett barn under ${H.num(S(H).barnAlder)} år boende hos sig kan tingsrätten döma direkt. Vill bara en av er skiljas, eller bor ett sådant barn hemma, ska domen föregås av betänketid. Betänketiden är minst ${H.num(S(H).betanketidManader)} månader. För en ansökan som lämnas in i dag, ${H.date(H.today)}, kan domen alltså komma tidigast ${H.date(r(H).tidigast)}. Efter betänketiden måste någon av er själv begära att domen meddelas; görs det inte inom ett år från starten, senast ${H.date(r(H).senastFullfoljd)}, faller ansökan. Har ni levt åtskilda i minst ${H.num(S(H).atskildaAr)} år har var och en rätt till skilsmässa utan betänketid. Ansökningsavgiften är ${H.kr(S(H).ansokningsavgift)}. Bodelningen görs för sig och utgår från dagen då ansökan kom in.`,
     faqs: (H) => [
       { q: 'När krävs betänketid?', a: `I två fall: när bara en av er vill skiljas, och när någon av er varaktigt bor tillsammans med ett eget barn under ${H.num(S(H).barnAlder)} år som hen har vårdnaden om. Är ni överens och finns inget sådant barn kan ni ändå begära betänketid om båda vill. Betänketiden är minst ${H.num(S(H).betanketidManader)} månader och högst ett år.` },
@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Vad kostar det att ansöka om skilsmässa?', a: `Ansökningsavgiften till tingsrätten är ${H.kr(S(H).ansokningsavgift)}, och den betalas när ansökan lämnas in. Avgiften är densamma vid gemensam ansökan och när en av er ansöker ensam. Kostnader för ombud, bodelningsförrättare eller tvist om vårdnad ingår inte. Avgiften står i avgiftsförordningen för de allmänna domstolarna.` },
     ],
     body: (H) => `
-<h2>Tre vägar till dom</h2>
+<h2>Skilsmässa: tre vägar till dom</h2>
 ${H.table(['Situation', 'Betänketid', 'Dom tidigast'], [['Båda vill, inga barn under 16 år hemma', 'nej', 'direkt'], ['En vill, eller barn under 16 år hemma', 'ja', 'efter sex månader'], ['Åtskilda i minst två år', 'nej', 'direkt']], 'Äktenskapsbalken 5 kap.', ['l', 'l', 'l'])}
 <p>Reglerna står i ${H.src('aktenskapsbalken', 'äktenskapsbalken')} 5 kap. 1–4 §§. Betänketiden börjar när ni gemensamt ansöker, eller när den enes yrkande delges den andra.</p>
 <h2>Fullfölj i tid</h2>
@@ -31,7 +31,7 @@ ${H.table(['Situation', 'Betänketid', 'Dom tidigast'], [['Båda vill, inga barn
     title: 'Divorce in Sweden 2026: waiting period, dates and court fee',
     description: 'Divorce in Sweden for 2026: work out the earliest date of the judgment, whether the six-month waiting period applies to you, the last day to act and the fee.',
     h1: 'Divorce in Sweden: when can it be final?',
-    intro: 'Enter the day the application is filed, whether you both agree and whether a child under 16 lives at home. The calculator shows the earliest judgment date and the last day to act.',
+    intro: 'Divorce in Sweden: enter the day the application is filed, whether you both agree and whether a child under 16 lives at home. The calculator shows the earliest judgment date and the last day to act.',
     resume: (H) => `A divorce in Sweden starts with an application to the district court (tingsrätt) and ends with a judgment. If you both agree and neither of you lives with a child under ${H.num(S(H).barnAlder)}, the court can grant the divorce at once. If only one of you wants it, or such a child lives at home, the judgment must be preceded by a reconsideration period (betänketid) of at least ${H.num(S(H).betanketidManader)} months. For an application filed today, ${H.date(H.today)}, the judgment can therefore come on ${H.date(r(H).tidigast)} at the earliest. After the period, one of you must ask the court for the judgment; if nobody does within a year of the start, by ${H.date(r(H).senastFullfoljd)}, the application lapses. If you have lived apart for at least ${H.num(S(H).atskildaAr)} years, either of you is entitled to a divorce with no waiting period. The application fee is ${H.kr(S(H).ansokningsavgift)}. The division of property is a separate step, based on the day the application was filed.`,
     faqs: (H) => [
       { q: 'When does the Swedish waiting period apply?', a: `In two cases: when only one of you wants the divorce, and when either of you lives permanently with a child of your own under ${H.num(S(H).barnAlder)} in your custody. If you agree and there is no such child, you may still ask for a waiting period if you both wish. It lasts at least ${H.num(S(H).betanketidManader)} months and at most a year.` },
@@ -40,7 +40,7 @@ ${H.table(['Situation', 'Betänketid', 'Dom tidigast'], [['Båda vill, inga barn
       { q: 'How much does it cost to apply for divorce in Sweden?', a: `The application fee to the district court is ${H.kr(S(H).ansokningsavgift)}, paid when the application is filed. It is the same for a joint application and for an application by one spouse. Costs of a lawyer, a court-appointed property divider or a custody dispute are not included. The fee is set in the court fees ordinance.` },
     ],
     body: (H) => `
-<h2>Three routes to a judgment</h2>
+<h2>Divorce in Sweden: three routes to a judgment</h2>
 ${H.table(['Situation', 'Waiting period', 'Judgment at the earliest'], [['Both agree, no child under 16 at home', 'no', 'at once'], ['One objects, or a child under 16 at home', 'yes', 'after six months'], ['Lived apart for two years', 'no', 'at once']], 'Marriage Code, chapter 5', ['l', 'l', 'l'])}
 <p>The rules are in the ${H.src('aktenskapsbalken', 'Marriage Code')} ch. 5 ss. 1–4. The period starts when you apply jointly, or when one spouse’s claim is served on the other.</p>
 <h2>Act in time</h2>

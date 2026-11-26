@@ -20,7 +20,7 @@ export default defineGuide({
       { q: 'Kan særeie gjelde bare ved skilsmisse?', a: 'Ja. Ektefellene kan avtale at særeiet ikke skal gjelde ved oppgjør etter den enes død, slik at formuen da behandles som felleseie. Avtalen kan også begrenses til en del av formuen, gjøres tidsbegrenset eller betinges av at dere ikke får felles barn. Alt dette må stå i ektepakten.' },
     ],
     body: (H) => `
-<h2>Likedeling er hovedregelen</h2>
+<h2>Ektepakt: likedeling er hovedregelen</h2>
 <p>Etter ${H.src('ekteskapsloven', 'ekteskapsloven')} § 58 skal ektefellenes samlede formuer som utgangspunkt deles likt etter at det er gjort fradrag for gjeld. Etter § 42 kan ektefeller ved ektepakt avtale at det de eier eller senere erverver, skal være unntatt fra deling.</p>
 ${H.table(['Formue', 'Uten ektepakt', 'Med ektepakt om særeie'], [['Det dere tjener og kjøper i ekteskapet', 'deles likt', 'holdes utenfor hvis avtalt'], ['Det du hadde før ekteskapet', 'kan skjevdeles', 'holdes utenfor hvis avtalt'], ['Arv og gave fra andre', 'kan skjevdeles', 'holdes utenfor hvis avtalt']], 'Hva som deles ved skilsmisse', ['l', 'l', 'l'])}
 <h2>Formkravene</h2>
@@ -33,7 +33,7 @@ ${H.table(['Formue', 'Uten ektepakt', 'Med ektepakt om særeie'], [['Det dere tj
     title: 'Marital agreement in Norway 2026: separate property, fee',
     description: 'Marital agreement in Norway for 2026: compare a divorce split with and without separate property, the form the Marriage Act requires and the registration fee.',
     h1: 'Marital agreement in Norway (ektepakt): what does separate property change?',
-    intro: 'Enter each spouse’s assets and how much is to be separate property. The calculator compares the division with and without the agreement.',
+    intro: 'Marital agreement in Norway: enter each spouse’s assets and how much is to be separate property. The calculator compares the division with and without the agreement.',
     resume: (H) => `An ektepakt is the Norwegian marital agreement by which spouses decide that what they own or later acquire is separate property (særeie) and so exempt from division. Without one, the assets are community property and the main rule is equal division: each spouse’s assets, after debts, are split equally on divorce. If one spouse owns ${H.kr(a(H))} and the other ${H.kr(H.ex.spouseOwn)}, each receives ${H.kr(uten(H).a)} without an agreement. If ${H.kr(H.ex.spouseOwn)} of the first spouse’s assets is separate property, that spouse keeps ${H.kr(med(H).a)} and the other receives ${H.kr(med(H).b)}. The agreement must be in writing, and you must both sign while two witnesses you have accepted are present together. It binds the two of you without registration. To be protected against creditors it must be registered in the Marital Agreements Register in Brønnøysund, which costs ${geb(H)}. Even without an agreement, what you owned before the marriage or received by inheritance or gift can be claimed outside the division.`,
     faqs: (H) => [
       { q: 'What does it cost to register a marital agreement in Norway?', a: `Registering a marital agreement in the Marital Agreements Register costs ${geb(H)}, paid to the Brønnøysund Register Centre. If the agreement transfers a home from one spouse to the other, it must also be registered with the land registry under the ordinary rules for real property. Writing the agreement yourselves is free; lawyers set their own prices.` },
@@ -42,7 +42,7 @@ ${H.table(['Formue', 'Uten ektepakt', 'Med ektepakt om særeie'], [['Det dere tj
       { q: 'Can separate property apply on divorce only?', a: 'Yes. Spouses may agree that separate property does not apply on the settlement after one spouse’s death, so that the assets are then treated as community property. The agreement can also be limited to part of the assets, be time-limited or depend on your having no joint children. All of that must be stated in the agreement.' },
     ],
     body: (H) => `
-<h2>Equal division is the main rule</h2>
+<h2>Marital agreement in Norway: equal division is the main rule</h2>
 <p>Under the ${H.src('ekteskapsloven', 'Marriage Act')} s. 58 the spouses’ combined assets are as a starting point divided equally after debts are deducted. Under s. 42 spouses may agree by marital agreement that what they own or later acquire is exempt from division.</p>
 ${H.table(['Assets', 'No agreement', 'Agreement on separate property'], [['Earned and bought during the marriage', 'split equally', 'kept out if agreed'], ['Owned before the marriage', 'may be kept out by law', 'kept out if agreed'], ['Inheritance and gifts from others', 'may be kept out by law', 'kept out if agreed']], 'What is divided on divorce', ['l', 'l', 'l'])}
 <h2>Formal requirements</h2>

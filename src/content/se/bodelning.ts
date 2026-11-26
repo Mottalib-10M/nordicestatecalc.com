@@ -8,7 +8,7 @@ export default defineGuide({
     title: 'Bodelning 2026: räkna ut vad var och en får vid skilsmässa',
     description: 'Bodelning 2026: räkna ut makarnas lotter enligt äktenskapsbalken. Giftorättsgods minus skulder delas lika, enskild egendom hålls utanför. Gratis räknare.',
     h1: 'Bodelning: vad får var och en?',
-    intro: 'Skriv in vars och ens giftorättsgods och skulder. Räknaren drar av skulderna, delar resten på två och visar hur mycket den ena ska lämna till den andra.',
+    intro: 'Bodelning: skriv in vars och ens giftorättsgods och skulder. Räknaren drar av skulderna, delar resten på två och visar hur mycket den ena ska lämna till den andra.',
     resume: (H) => `En bodelning fördelar makarnas giftorättsgods när äktenskapet upplöses genom skilsmässa eller dödsfall. Allt en make äger är giftorättsgods om det inte har gjorts till enskild egendom genom äktenskapsförord, gåva eller testamente. Varje make räknar först av sina egna skulder från sitt giftorättsgods; det som blir kvar läggs ihop och delas lika. Har den ena ${H.kr(H.ex.estate + H.ex.spouseOwn)} och den andra ${H.kr(H.ex.spouseOwn)}, utan skulder, får var och en ${H.kr(r(H).lott)}, och den som har mest lämnar ${H.kr(r(H).aBetalarB)} till den andra. En make som har större skulder än tillgångar räknas som noll: den andra behöver inte täcka underskottet. Kläder, personliga saker och personliga presenter får tas undan, och de flesta pensionsrätter ingår inte. Bodelningen utgår från hur det såg ut den dag ansökan om skilsmässa kom in till tingsrätten, och den ska skrivas ner och undertecknas av båda.`,
     faqs: (H) => [
       { q: 'Vilken dag gäller för bodelningen?', a: 'Den dag då talan om äktenskapsskillnad väcktes, alltså när ansökan kom in till tingsrätten. Det ni ägde och var skyldiga den dagen ska delas. Lön, arv och skulder som kommer senare hör inte dit. Upplöses äktenskapet genom dödsfall utan att ett skilsmässomål pågick gäller i stället dödsdagen.' },
@@ -17,7 +17,7 @@ export default defineGuide({
       { q: 'Vad gör vi om vi inte kommer överens?', a: `Då kan någon av er ansöka hos tingsrätten om en bodelningsförrättare, som utreder egendomen och i sista hand bestämmer hur den ska delas. Ansökningsavgiften är ${H.kr(H.P.skilsmassa.ansokningsavgift)}. Förrättarens arvode betalas av er, normalt med hälften var. En bodelning som ni själva är överens om behöver bara skrivas ner och undertecknas.` },
     ],
     body: (H) => `
-<h2>Så räknas lotten</h2>
+<h2>Bodelning: så räknas lotten</h2>
 <p>Enligt ${H.src('aktenskapsbalken', 'äktenskapsbalken')} 10 kap. 1 § ingår makarnas giftorättsgods i bodelningen. Enligt 11 kap. 2 § får varje make täckning för sina skulder ur sitt giftorättsgods, och enligt 11 kap. 3 § läggs det som återstår samman och delas lika.</p>
 ${H.table(['Steg', 'Du', 'Din make'], [['Giftorättsgods', 'dina tillgångar', 'makens tillgångar'], ['Minus skulder', 'dina skulder', 'makens skulder'], ['Netto, lägst noll', 'A', 'B'], ['Lott', '(A + B) / 2', '(A + B) / 2']], 'Bodelningens räkning', ['l', 'l', 'l'])}
 <h2>Vad som hålls utanför</h2>
@@ -30,7 +30,7 @@ ${H.table(['Steg', 'Du', 'Din make'], [['Giftorättsgods', 'dina tillgångar', '
     title: 'Property division in Sweden 2026: who gets what on divorce',
     description: 'Property division in Sweden for 2026: work out each spouse’s share under the Marriage Code. Marital property minus debts is split equally. Free calculator.',
     h1: 'Property division in Sweden (bodelning): who gets what?',
-    intro: 'Enter each spouse’s marital property and debts. The calculator deducts the debts, splits the rest in two and shows how much one must hand over to the other.',
+    intro: 'Property division in Sweden: enter each spouse’s marital property and debts. The calculator deducts the debts, splits the rest in two and shows how much one must hand over to the other.',
     resume: (H) => `A bodelning is the Swedish division of marital property when a marriage ends by divorce or death. Everything a spouse owns is marital property (giftorättsgods) unless it has been made separate property by a prenuptial agreement, a gift or a will. Each spouse first deducts their own debts from their marital property; what remains is added together and split equally. If one has ${H.kr(H.ex.estate + H.ex.spouseOwn)} and the other ${H.kr(H.ex.spouseOwn)}, with no debts, each receives ${H.kr(r(H).lott)} and the richer spouse hands over ${H.kr(r(H).aBetalarB)}. A spouse with more debts than assets counts as zero: the other does not have to cover the shortfall. Clothes, personal belongings and personal gifts may be kept out, and most pension rights are not included. The division is based on the position on the day the divorce application reached the district court, and it must be put in writing and signed by both.`,
     faqs: (H) => [
       { q: 'Which day counts for a Swedish property division?', a: 'The day the divorce action was brought, that is, when the application reached the district court. What you owned and owed on that day is divided. Pay, inheritances and debts that come later are left out. If the marriage ends by death with no divorce case pending, the day of death applies instead.' },
@@ -39,7 +39,7 @@ ${H.table(['Steg', 'Du', 'Din make'], [['Giftorättsgods', 'dina tillgångar', '
       { q: 'What if we cannot agree on the division?', a: `Either of you can apply to the district court for a property division executor, who investigates the property and in the last resort decides how it is divided. The application fee is ${H.kr(H.P.skilsmassa.ansokningsavgift)}. The executor’s fee is paid by you, normally half each. A division you agree on yourselves only needs to be written down and signed.` },
     ],
     body: (H) => `
-<h2>How the share is worked out</h2>
+<h2>Property division in Sweden: how the share is worked out</h2>
 <p>Under the ${H.src('aktenskapsbalken', 'Marriage Code')} ch. 10 s. 1 the spouses’ marital property is included in the division. Under ch. 11 s. 2 each spouse covers their debts out of their own marital property, and under ch. 11 s. 3 what remains is added together and split equally.</p>
 ${H.table(['Step', 'You', 'Your spouse'], [['Marital property', 'your assets', 'their assets'], ['Minus debts', 'your debts', 'their debts'], ['Net, not below zero', 'A', 'B'], ['Share', '(A + B) / 2', '(A + B) / 2']], 'The arithmetic of the division', ['l', 'l', 'l'])}
 <h2>What is left out</h2>

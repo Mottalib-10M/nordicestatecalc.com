@@ -9,7 +9,7 @@ export default defineGuide({
     title: 'Dødsbo 2026: skifteform, retsafgift og frister for boet',
     description: 'Dødsbo 2026: se om boet kan sluttes ved boudlæg, ægtefælleudlæg, uskiftet bo eller privat skifte, hvad retsafgiften bliver, og hvornår boopgørelsen skal ind.',
     h1: 'Dødsbo: hvilken skifteform, og hvad koster den?',
-    intro: 'Indtast boets værdi og hvem der er efterladte. Beregneren viser den skifteform, boet kan få, retsafgiften og fristen for boopgørelsen.',
+    intro: 'Dødsbo: indtast boets værdi og hvem der er efterladte. Beregneren viser den skifteform, boet kan få, retsafgiften og fristen for boopgørelsen.',
     resume: (H) => `Et dødsbo er det, en afdød efterlader sig, og det er skifteretten, der sammen med de pårørende bestemmer, hvordan boet skal behandles. Der er fire almindelige veje. Er boets aktiver, efter udgifter til begravelsen og gæld med pant, højst ${H.kr(H.M.boudlaegGraense(H.today))} i 2026, udlægges boet uden skiftebehandling til den nærmeste: boudlæg. Bliver der intet til andre arvinger, fordi den længstlevende ægtefælle kan udtage op til ${H.kr(H.M.suppleringsarv(H.today))}, kan boet udlægges til ægtefællen: ægtefælleudlæg. En ægtefælle med fælles børn kan vælge uskiftet bo. Ellers skiftes boet privat af arvingerne, når de er enige og boet kan betale sin gæld, eller af en bobestyrer. Ved privat skifte og bobestyrerbo betales en retsafgift på ${H.kr(D(H).skifteafgift)}, og yderligere ${H.kr(D(H).skifteafgiftTillaeg)}, hvis arvebeholdningen overstiger ${H.kr(D(H).skifteafgiftGraense)}. Boopgørelsen skal indsendes senest ${H.num(D(H).boopgoerelseManeder)} måneder efter dødsdagen: for et dødsfald i dag senest ${H.date(fr(H).boopgoerelse)}.`,
     faqs: (H) => [
       { q: 'Hvad koster det at skifte et dødsbo?', a: `Af boer, der udleveres til privat skifte eller behandles ved bobestyrer, betales ${H.kr(D(H).skifteafgift)} i retsafgift. Overstiger arvebeholdningen ifølge boopgørelsen ${H.kr(D(H).skifteafgiftGraense)}, betales yderligere ${H.kr(D(H).skifteafgiftTillaeg)}; det gælder ikke forenklet privat skifte. Honorar til advokat eller bobestyrer og boafgiften til staten kommer oveni.` },
@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Hvad kræver et privat skifte?', a: 'At alle arvinger anmoder om det, at boets aktiver må antages at kunne dække gælden, og at mindst én arving kan optræde uden værge. Deler arvingerne boet uden først at betale eller sikre gælden, hæfter de selv for den. Er betingelserne ikke opfyldt, er boet insolvent, eller anmoder en arving om det, udleverer skifteretten boet til behandling ved en bobestyrer.' },
     ],
     body: (H) => `
-<h2>De fire skifteformer</h2>
+<h2>Dødsbo: de fire skifteformer</h2>
 ${H.table(['Skifteform', 'Hvornår', 'Skifteafgift'], [['Boudlæg', 'aktiverne er under beløbsgrænsen', 'ingen'], ['Ægtefælleudlæg', 'intet til andre arvinger end ægtefællen', 'ingen'], ['Uskiftet bo', 'ægtefælle med fælles børn', 'ingen'], ['Privat skifte eller bobestyrer', 'alle andre boer', 'efter lov om retsafgifter']], 'Skifteformer efter dødsboskifteloven', ['l', 'l', 'l'])}
 <p>Efter ${H.src('doedsboskifteloven', 'dødsboskifteloven')} § 18 udlægges boet uden skiftebehandling, når aktiverne ikke overstiger beløbsgrænsen, som for 2026 står i ${H.src('doedsboBeloeb', 'reguleringsbekendtgørelsen')}. § 22 tillader udlæg til den længstlevende ægtefælle, når der intet bliver at udlodde til andre arvinger, og ægtefællen påtager sig ansvaret for afdødes gæld.</p>
 <h2>Privat skifte</h2>
@@ -42,7 +42,7 @@ ${H.table(['Skifteform', 'Hvornår', 'Skifteafgift'], [['Boudlæg', 'aktiverne e
       { q: 'What does private administration require in Denmark?', a: 'That all the heirs ask for it, that the assets can be assumed to cover the debts, and that at least one heir can act without a guardian. If the heirs share out the estate without first paying or securing the debts, they become liable for them. If the conditions are not met, the estate is insolvent or an heir asks for it, the probate court hands the estate to an administrator.' },
     ],
     body: (H) => `
-<h2>The four forms</h2>
+<h2>Estate administration in Denmark: the four forms</h2>
 ${H.table(['Form', 'When', 'Administration fee'], [['Simple release (boudlæg)', 'assets below the threshold', 'none'], ['Release to the spouse', 'nothing for heirs other than the spouse', 'none'], ['Undivided estate', 'spouse with joint children', 'none'], ['Private administration or administrator', 'all other estates', 'under the Court Fees Act']], 'Forms under the Administration of Estates Act', ['l', 'l', 'l'])}
 <p>Under the ${H.src('doedsboskifteloven', 'Administration of Estates Act')} s. 18 the estate is released without administration where the assets do not exceed the threshold, set for 2026 in the ${H.src('doedsboBeloeb', 'adjustment order')}. S. 22 allows release to the surviving spouse where nothing is left to distribute to other heirs and the spouse takes on the deceased’s debts.</p>
 <h2>Private administration</h2>

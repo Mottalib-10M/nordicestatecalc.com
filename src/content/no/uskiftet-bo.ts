@@ -39,7 +39,7 @@ ${H.table(['Situasjon', 'Rett til uskifte?'], [['Felleseie og bare felles barn',
       { q: 'What happens to the undivided estate if I remarry?', a: 'The right to an undivided estate lapses if the survivor marries. The estate must then be divided with the heirs of the first spouse. An heir can also demand a division if you manage the estate so blameworthily that it is substantially reduced or at risk of being so. You yourself may choose to divide at any time, in whole or in part.' },
     ],
     body: (H) => `
-<h2>Who is entitled</h2>
+<h2>Undivided estate in Norway: who is entitled</h2>
 <p>Under the ${H.src('arveloven', 'Inheritance Act')} s. 14 the surviving spouse may take over the community property undivided against the first spouse’s other statutory heirs. Separate property can be included where a marital agreement, a donor or a testator so provides, or the heirs consent.</p>
 ${H.table(['Situation', 'Right to keep undivided?'], [['Community property, joint children only', 'yes'], ['Stepchildren who consent', 'yes'], ['Stepchildren who do not consent', 'not against them'], ['Separate property with no agreement, will or consent', 'no, for that property']], 'Undivided estate under ss. 14 and 15', ['l', 'l'])}
 <h2>Children from another relationship</h2>

@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Skal min samlever stå i testamentet?', a: 'Ja, hvis samleveren skal arve. En ugift samlever har ingen arveret efter loven. Har du børn, kan du testamentere op til tre fjerdedele af din formue til samleveren; børnenes tvangsarv på en fjerdedel kan du ikke røre. Husk også at se på forsikringer og pensioner, som har deres egne begunstigelsesregler.' },
     ],
     body: (H) => `
-<h2>Tvangsarven er en fjerdedel</h2>
+<h2>Testamente: tvangsarven er en fjerdedel</h2>
 <p>Efter ${H.src('arveloven', 'arveloven')} § 5 er en fjerdedel af en livsarvings arvelod tvangsarv, og efter § 10 gælder det samme for ægtefællens arvelod. Arveladeren kan ikke ved testamente råde over tvangsarven, medmindre det er hjemlet ved lov (§ 50).</p>
 ${H.table(['Familie', 'Tvangsarv i alt', 'Fri del'], [['Ægtefælle og børn', 'en fjerdedel', 'tre fjerdedele'], ['Kun børn', 'en fjerdedel', 'tre fjerdedele'], ['Kun ægtefælle', 'en fjerdedel', 'tre fjerdedele'], ['Hverken ægtefælle eller børn', 'ingen', 'alt']], 'Tvangsarv som andel af det, du efterlader', ['l', 'l', 'l'])}
 <h2>Loftet for børnenes tvangsarv</h2>
@@ -31,7 +31,7 @@ ${H.table(['Familie', 'Tvangsarv i alt', 'Fri del'], [['Ægtefælle og børn', '
     title: 'Wills in Denmark 2026: the forced share (tvangsarv) and you',
     description: 'Wills in Denmark for 2026: work out the forced share of children and spouse under the Inheritance Act, the free three quarters and the 2026 cap per child.',
     h1: 'A will in Denmark: how much can you decide?',
-    intro: 'Enter what you leave, whether you are married and the number of children. The calculator shows each heir’s forced share and the part you may leave to anyone you like.',
+    intro: 'Wills in Denmark: enter what you leave, whether you are married and the number of children. The calculator shows each heir’s forced share and the part you may leave to anyone you like.',
     resume: (H) => `A will lets you decide who inherits from you in Denmark, apart from the forced share (tvangsarv). The forced share is a quarter of what a descendant or your spouse would have taken with no will. The other three quarters are yours to dispose of. If you leave ${H.kr(H.ex.estate)}, are married and have ${H.num(H.ex.children)} children, the forced share is ${H.kr(r(H).perBarn)} for each child and ${H.kr(r(H).aegtefaelle)} for the spouse, and you may leave ${H.kr(r(H).frit)} freely. The will can also cap each child’s forced share at a fixed amount, ${loft(H)} in 2026, which matters in large estates. A will is made in writing and signed either before a notary or in the presence of two witnesses who are present together and sign at once. The court fee for a notarial will is ${H.kr(H.P.notar.afgift)}; a witnessed will costs nothing to make. An unmarried partner inherits only if a will says so.`,
     faqs: (H) => [
       { q: 'How large is the forced share in Denmark?', a: 'A quarter of the heir’s statutory share. If you are married with children, the spouse takes half and the children the other half with no will; the forced share is therefore one eighth of the whole for the spouse and one eighth for the children together. The rest, three quarters, you may leave to anyone you like.' },
@@ -40,7 +40,7 @@ ${H.table(['Familie', 'Tvangsarv i alt', 'Fri del'], [['Ægtefælle og børn', '
       { q: 'Does my unmarried partner need to be in the will?', a: 'Yes, if the partner is to inherit. An unmarried partner has no statutory right in Denmark. If you have children, you may leave the partner up to three quarters of your estate; the children’s forced share of a quarter is untouchable. Check insurance and pensions too, which have their own beneficiary rules.' },
     ],
     body: (H) => `
-<h2>The forced share is a quarter</h2>
+<h2>Wills in Denmark: the forced share is a quarter</h2>
 <p>Under the ${H.src('arveloven', 'Inheritance Act')} s. 5 a quarter of a descendant’s statutory share is a forced share, and under s. 10 the same applies to the spouse’s share. A testator cannot dispose of the forced share by will unless a statute allows it (s. 50).</p>
 ${H.table(['Family', 'Forced share in total', 'Free part'], [['Spouse and children', 'a quarter', 'three quarters'], ['Children only', 'a quarter', 'three quarters'], ['Spouse only', 'a quarter', 'three quarters'], ['Neither spouse nor children', 'none', 'everything']], 'The forced share as a fraction of what you leave', ['l', 'l', 'l'])}
 <h2>The cap on a child’s forced share</h2>

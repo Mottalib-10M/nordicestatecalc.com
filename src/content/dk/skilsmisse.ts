@@ -34,7 +34,7 @@ ${H.table(['', '2026', '2027'], [['Anmodning om separation eller skilsmisse', g(
     title: 'Divorce in Denmark 2026: when you can divorce and the fee',
     description: 'Divorce in Denmark for 2026: see whether you can divorce at once or after six months of separation, and the fees to Familieretshuset in 2026 and 2027.',
     h1: 'Divorce in Denmark: when, and what does it cost?',
-    intro: 'Enter the date of the application and whether you both agree. The calculator shows the earliest date the divorce can be granted and the fee to Familieretshuset.',
+    intro: 'Divorce in Denmark: enter the date of the application and whether you both agree. The calculator shows the earliest date the divorce can be granted and the fee to Familieretshuset.',
     resume: (H) => `In Denmark spouses are entitled to a divorce at once when they agree on it. If they also agree on the terms, the Agency of Family Law (Familieretshuset) grants the divorce by administrative licence. If you disagree on the divorce itself, each spouse is entitled to a legal separation, and after ${H.num(S(H).separationManeder)} months of separation either of you is entitled to a divorce. An application for separation today, ${H.date(H.today)}, therefore gives the right to divorce from ${H.date(H.M.skilsmisse(H.today, false, false).tidligst)}. Without a separation a spouse can claim divorce where you have lived apart for the last ${H.num(S(H).adskiltAar)} years because of disagreement, and at once in cases of adultery or violence. The fee for a request for separation or divorce is ${g(H, 'gebyr', 0)} in 2026 and ${g(H, 'gebyr', 1)} in 2027. If Familieretshuset holds a meeting on the terms, that costs a further ${g(H, 'vilkaarsforhandling', 0)} in 2026 and ${g(H, 'vilkaarsforhandling', 1)} in 2027. Property is split equally unless you have separate property.`,
     faqs: (H) => [
       { q: 'What does a divorce cost in Denmark in 2026 and 2027?', a: `The fee for a request for separation or divorce is ${g(H, 'gebyr', 0)} in 2026 and ${g(H, 'gebyr', 1)} in 2027. If Familieretshuset holds a meeting on the terms, a further ${g(H, 'vilkaarsforhandling', 0)} is payable in 2026 and ${g(H, 'vilkaarsforhandling', 1)} in 2027. The fees are set each year by executive order. A lawyer and the division of property cost extra.` },
@@ -43,7 +43,7 @@ ${H.table(['', '2026', '2027'], [['Anmodning om separation eller skilsmisse', g(
       { q: 'What is a meeting on the terms (vilkårsforhandling)?', a: 'A meeting at Familieretshuset about the terms of the separation or divorce, typically spousal maintenance and the right to a rented home. If you agree on the terms, the divorce can be granted with no meeting. If you disagree, the terms are decided at the same time as the divorce. The meeting triggers the separate fee.' },
     ],
     body: (H) => `
-<h2>The routes to divorce</h2>
+<h2>Divorce in Denmark: the routes to divorce</h2>
 ${H.table(['Basis', 'Waiting time', 'Section'], [['Agreement', 'none', 's. 29'], ['Separation', 'six months', 's. 30'], ['Living apart', 'two years', 's. 32'], ['Adultery', 'none', 's. 33'], ['Violence or abuse', 'none', 's. 34']], 'Marriage Act, chapter 4', ['l', 'l', 'l'])}
 <p>Under the ${H.src('aegteskabsloven', 'Marriage Act')} s. 29 spouses are entitled to separation or divorce when they agree on it. Under s. 30 a spouse is entitled to separation and, after six months of separation, to divorce. Under s. 31 the effects of a separation lapse if the spouses resume or continue living together.</p>
 <h2>The fees</h2>

@@ -9,8 +9,8 @@ export default defineHome({
   texte: {
     title: 'Perintö, perukirja, ositus ja avioero 2026: laskurit ja lait',
     description: 'Perintö, testamentti, perukirja, kuolinpesä, avioehto, ositus ja avioero 2026: laske perintöosuudet, lakiosa, perintövero ja määräajat lain mukaan. Maksuton.',
-    h1: 'Perintö ja avioero: mikä koskee sinua?',
-    intro: 'Valitse, mitä on tapahtunut. Saat tilanteeseesi sopivan säännön, määräajan tai summan ja linkin laskuriin, joka laskee juuri sinun tapauksesi.',
+    h1: 'Perintö, ositus ja avioero: mikä koskee sinua?',
+    intro: 'Perintö, perukirja, ositus vai avioero: valitse, mitä on tapahtunut. Saat tilanteeseesi sopivan säännön, määräajan tai summan ja linkin laskuriin, joka laskee juuri sinun tapauksesi.',
     resume: (H) => `Tämä sivusto laskee niiden sääntöjen mukaan, jotka määräävät, mitä rahoille ja omaisuudelle tapahtuu, kun joku kuolee tai pari eroaa. Perintökaaren mukaan lapset perivät yhtä suurin osuuksin, ja puoliso perii vain, jos lapsia ei ole. Jos vainajalta jää ${H.kr(H.ex.estate)} ja ${H.num(H.ex.children)} lasta, kumpikin lapsi perii ${H.kr(r(H).perLapsi)}, ja lapsen lakiosa testamenttia vastaan on ${H.kr(r(H).lakiosa)}. Leski saa pitää yhteisen kodin hallinnassaan ja saa osituksessa puolet avio-oikeuden alaisesta omaisuudesta. Perunkirjoitus on pidettävä ${H.num(H.P.perinto.perunkirjoitusKk)} kuukauden kuluessa kuolemasta: tänään sattuneen kuoleman jälkeen viimeistään ${H.date(pk(H).viimeistaan)}. Perintöveroa maksetaan osuudesta, joka on vähintään ${H.kr(V(H).kynnys)}. Avioerossa harkinta-aika on ${H.num(A(H).harkintaKk)} kuukautta, ja käräjäoikeus perii hakemuksesta ${H.kr(A(H).hakemusmaksu)}. Avioehdon rekisteröinti maksaa ${H.kr(H.M.avioehtoMaksu(H.today))}. Testamentilla voit määrätä vain siitä osasta, joka ei ole lasten lakiosaa, ja lapsen on vaadittava lakiosaansa kuuden kuukauden kuluessa testamentin tiedoksiannosta. Jokainen luku on luettu laista tai viranomaisen sivulta, ja jokaisella sivulla on linkki lähteeseen.`,
     faqs: (H) => [
       { q: 'Mitä on tehtävä ensin, kun läheinen kuolee?', a: `Perunkirjoitus. Se on toimitettava ${H.num(H.P.perinto.perunkirjoitusKk)} kuukauden kuluessa kuolemasta, ja perukirja on annettava Verohallinnolle ${H.num(H.P.perinto.verolleKk)} kuukauden kuluessa perunkirjoituksesta. Siihen asti kuolinpesän osakkaat hoitavat pesää yhdessä. Älä jaa tai myy pesän omaisuutta ennen perunkirjoitusta, ja maksa vainajan laskut pesän varoista, älä omistasi.` },
@@ -21,7 +21,7 @@ export default defineHome({
       { q: 'Voinko luottaa laskureiden tuloksiin?', a: 'Laskurit soveltavat lain pääsääntöjä antamiisi tietoihin, ja jokaisella sivulla kerrotaan pykälä ja linkki lakitekstiin Finlexissä. Testamentti, avioehto, aiemmat lahjat tai osituksen sovittelu voivat muuttaa lopputulosta, ja laskuri kertoo siitä, kun sillä on merkitystä. Riidan ratkaisee tuomioistuin, ja perintöveron määrää Verohallinto.' },
     ],
     body: (H) => `
-<h2>Kun joku kuolee</h2>
+<h2>Perintö, perukirja ja ositus: kun joku kuolee</h2>
 <p>${H.src('perintokaari', 'Perintökaari')} säätelee koko matkan kuolemasta perinnönjakoon. Ensin pidetään perunkirjoitus ja laaditaan ${H.a('fi-perukirja', 'perukirja')}, sitten osakkaat hoitavat ${H.a('fi-kuolinpesa', 'kuolinpesää')} yhdessä, usein ${H.a('fi-valtakirja-kuolinpesa', 'valtakirjan')} avulla, ja lopuksi perintö jaetaan.</p>
 ${H.table(['Vaihe', 'Määräaika'], [['Perunkirjoitus', `${H.num(H.P.perinto.perunkirjoitusKk)} kuukautta kuolemasta`], ['Perukirja Verohallinnolle', `${H.num(H.P.perinto.verolleKk)} kuukausi perunkirjoituksesta`], ['Lakiosavaatimus', `${H.num(H.P.perinto.lakiosaVaatimusKk)} kuukautta testamentin tiedoksiannosta`], ['Testamentin moite', `${H.num(H.P.perinto.moiteKk)} kuukautta tiedoksiannosta`]], 'Määräajat kuoleman jälkeen', ['l', 'l'])}
 <h2>Perintö, testamentti ja vero</h2>

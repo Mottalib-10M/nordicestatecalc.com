@@ -31,7 +31,7 @@ ${H.table(['Efterladte', 'Ægtefællen', 'De øvrige'], [['Ægtefælle og børn'
     title: 'Inheritance in Denmark 2026: who gets what, spouse, children',
     description: 'Inheritance in Denmark for 2026: what the spouse and children inherit under the Inheritance Act, with the spouse’s right to take up to the 2026 threshold. Free.',
     h1: 'Inheritance in Denmark: who gets what (arv)?',
-    intro: 'Enter the deceased’s share of the property and who survives. The calculator applies the Danish Inheritance Act, with this year’s threshold for the spouse’s supplementary share.',
+    intro: 'Inheritance in Denmark: enter the deceased’s share of the property and who survives. The calculator applies the Danish Inheritance Act, with this year’s threshold for the spouse’s supplementary share.',
     resume: (H) => `The Danish Inheritance Act (arveloven) decides who inherits when there is no will. The children are first in line and inherit equally; the children of a child who has died take that child’s place. If the deceased was married, the spouse inherits half when there are children or other descendants, and the children share the other half. If the deceased leaves ${H.kr(H.ex.estate)} and ${H.num(H.ex.children)} children, the spouse inherits ${H.kr(ex(H).aegtefaelle)} and each child ${H.kr(ex(H).perBarn)}. With no descendants the spouse takes everything. The spouse can also always take enough from the estate to reach, together with their own share of the marital property, their inheritance and their fully separate property, up to ${sup(H)} in 2026; in small estates that means the spouse takes everything and the children inherit later. If the deceased was unmarried and childless, the parents take half each, and siblings take a dead parent’s place. An unmarried partner does not inherit by law, however long the couple lived together: that takes a will.`,
     faqs: (H) => [
       { q: 'How much does a spouse inherit in Denmark with children?', a: 'Half of what the deceased leaves. The other half is shared equally between the children. That applies to the deceased’s share of the property after the marital property has been divided between the spouses, so the survivor in practice ends up with three quarters of a joint fortune: their own half and half of the deceased’s.' },
@@ -40,7 +40,7 @@ ${H.table(['Efterladte', 'Ægtefællen', 'De øvrige'], [['Ægtefælle og børn'
       { q: 'Who inherits in Denmark if there are no children?', a: 'If the deceased was married, the spouse alone. If unmarried, the parents take half each. If a parent has died, that parent’s children, the deceased’s siblings, take the place and share equally. With no parents, siblings or their children, the estate passes on to the grandparents and their children.' },
     ],
     body: (H) => `
-<h2>The classes of heirs</h2>
+<h2>Inheritance in Denmark: the classes of heirs</h2>
 <p>Under the ${H.src('arveloven', 'Inheritance Act')} s. 1 a person’s nearest heirs are their children, in equal shares; the children of a dead child take that child’s place. With no descendants, s. 2 gives the parents half each, and a dead parent’s children take that parent’s place.</p>
 ${H.table(['Survivors', 'Spouse', 'The others'], [['Spouse and children', 'half', 'the children share the rest'], ['Spouse, no descendants', 'everything', '—'], ['Children, no spouse', '—', 'the children share everything'], ['Neither spouse nor children', '—', 'parents, then siblings']], 'Inheritance under ss. 1, 2 and 9', ['l', 'l', 'l'])}
 <h2>The spouse’s special rights</h2>

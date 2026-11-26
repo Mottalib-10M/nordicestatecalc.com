@@ -30,7 +30,7 @@ ${H.table(['Grunnlag', 'Ventetid', 'Lovhjemmel'], [['Separasjon', 'ett år fra s
     title: 'Divorce in Norway 2026: separation, waiting time and dates',
     description: 'Divorce in Norway for 2026: work out the earliest date you can claim a divorce, after one year of separation or two years apart, and when mediation is required.',
     h1: 'Divorce in Norway: when can you be divorced?',
-    intro: 'Enter the date of the separation or of the break-up, and whether you have joint children under 16. The calculator shows the earliest date a divorce can be claimed.',
+    intro: 'Divorce in Norway: enter the date of the separation or of the break-up, and whether you have joint children under 16. The calculator shows the earliest date a divorce can be claimed.',
     resume: (H) => `In Norway the usual route to divorce goes through a legal separation. A spouse who finds they cannot continue living together may claim separation, and no reason is needed. Once you have been separated for at least ${H.num(S(H).separasjonAr)} year, either of you can claim a divorce. If the separation is granted today, ${H.date(H.today)}, divorce can be claimed from ${H.date(H.M.skilsmisseDato(H.today, true))}. It is also possible to divorce without a separation where you have in fact lived apart for at least ${H.num(S(H).bruddAr)} years: a break-up today gives the right to divorce from ${H.date(H.M.skilsmisseDato(H.today, false))}. If you have joint children under ${H.num(S(H).meklingBarnAlder)}, you must attend mediation and obtain a certificate before applying. The application goes to the County Governor (statsforvalteren). If you move back in together during the separation, it loses its effect, apart from short attempts to resume living together. Property is divided as it stood on the day the application was received.`,
     faqs: (H) => [
       { q: 'How long must we be separated before divorce in Norway?', a: `At least ${H.num(S(H).separasjonAr)} year. Time runs from the date the separation was granted, not from when you applied. After that either of you can claim a divorce, even if the other does not want it. The divorce does not happen by itself: one of you must apply to the County Governor once the year has passed.` },
@@ -39,7 +39,7 @@ ${H.table(['Grunnlag', 'Ventetid', 'Lovhjemmel'], [['Separasjon', 'ett år fra s
       { q: 'What happens if we move back in together?', a: 'A separation has no legal effect if the spouses continue or resume living together. You then have to apply for separation again, and the waiting time starts afresh. The Act makes an exception for living together during a transitional period until the break-up, and for short attempts to resume living together.' },
     ],
     body: (H) => `
-<h2>Two routes to divorce</h2>
+<h2>Divorce in Norway: two routes to divorce</h2>
 ${H.table(['Basis', 'Waiting time', 'Section'], [['Separation', 'one year from the separation', 's. 21'], ['Living apart in fact', 'two years from the break-up', 's. 22']], 'Marriage Act, chapter 4', ['l', 'l', 'l'])}
 <p>Under the ${H.src('ekteskapsloven', 'Marriage Act')} s. 20 a spouse who finds they cannot continue living together may claim separation. S. 21 entitles either spouse to a divorce after at least one year of separation, and s. 22 after at least two years of living apart.</p>
 <h2>Mediation</h2>

@@ -11,7 +11,7 @@ export default defineGuide({
     title: 'Arveafgift 2026 og 2027: beregn boafgift af arv til børn',
     description: 'Arveafgift 2026 og 2027: beregn boafgiften på 15 pct. af arv til børn ud over bundfradraget, se hvem der er fritaget, og hvornår tillægsboafgiften gælder.',
     h1: 'Arveafgift: hvor meget skal der betales i boafgift?',
-    intro: 'Indtast den arv, der går til børn og andre nære slægtninge, og dødsåret. Beregneren viser boafgiften efter bundfradraget og hvad hver arving får.',
+    intro: 'Arveafgift: indtast den arv, der går til børn og andre nære slægtninge, og dødsåret. Beregneren viser boafgiften efter bundfradraget og hvad hver arving får.',
     resume: (H) => `Arveafgift hedder i dag boafgift og betales af dødsboet, før arven udbetales. Boafgiften er ${H.pct(B(H).sats, 0)} af den del af arven, der overstiger et bundfradrag, når arven går til afdødes nære: børn, stedbørn og deres børn, forældre og en samlever, der har boet sammen med afdøde i de sidste to år. Bundfradraget er ${H.kr(r(H).bund)} i 2026 og ${H.kr(r27(H).bund)} i 2027, og det gælder for hele boet, ikke for hver arving. Arver to børn tilsammen ${H.kr(arv(H))} i 2026, er det afgiftspligtige beløb ${H.kr(r(H).grundlag)} og boafgiften ${H.kr(r(H).afgift)}. Ægtefællen betaler ingen boafgift: arv til afdødes ægtefælle er undtaget fra afgiftspligten. Arv til andre, for eksempel søskende, nevøer, niecer og venner, belægges først med boafgift og derefter med en tillægsboafgift på ${H.pct(B(H).tillaeg, 0)}. Gaver til børn er afgiftsfri op til ${H.kr(H.P.boafgift.gaveBundfradrag[0].v)} pr. år i 2026.`,
     faqs: (H) => [
       { q: 'Hvor meget kan børn arve uden at betale boafgift?', a: `Bundfradraget er ${H.kr(r(H).bund)} for dødsfald i 2026 og ${H.kr(r27(H).bund)} i 2027. Det er ét fradrag for hele boet og deles altså mellem arvingerne. Af arv ud over bundfradraget betales ${H.pct(B(H).sats, 0)}. Den del af boet, der tilfalder ægtefællen, regnes ikke med, fordi den er afgiftsfri.` },
@@ -20,7 +20,7 @@ export default defineGuide({
       { q: 'Kan gaver i levende live nedsætte afgiften?', a: `Ja. En person kan hvert kalenderår give afgiftsfrie gaver til børn, stedbørn, børnebørn og forældre op til ${H.kr(H.P.boafgift.gaveBundfradrag[0].v)} i 2026 og ${H.kr(H.P.boafgift.gaveBundfradrag[1].v)} i 2027 pr. modtager. Af gaver ud over beløbet betales en gaveafgift på ${H.pct(B(H).sats, 0)}. Det, der er givet væk, indgår ikke i boet.` },
     ],
     body: (H) => `
-<h2>Satser og bundfradrag</h2>
+<h2>Arveafgift: satser og bundfradrag</h2>
 ${H.table(['', '2026', '2027'], [['Boafgift til nære slægtninge', H.pct(B(H).sats, 0), H.pct(B(H).sats, 0)], ['Tillægsboafgift til andre', H.pct(B(H).tillaeg, 0), H.pct(B(H).tillaeg, 0)], ['Bundfradrag i boet', H.kr(r(H).bund), H.kr(r27(H).bund)], ['Afgiftsfri gave pr. år til børn', H.kr(B(H).gaveBundfradrag[0].v), H.kr(B(H).gaveBundfradrag[1].v)], ['Ægtefælle', 'afgiftsfri', 'afgiftsfri']], 'Boafgiftsloven: satser og beløbsgrænser', ['l', 'r', 'r'])}
 <p>Tallene er offentliggjort af ${H.src('boafgiftSatser', 'Skatteministeriet')} for begge år. Bundfradraget reguleres hvert år.</p>
 <h2>Hvad loven siger</h2>
@@ -35,7 +35,7 @@ ${H.table(['', '2026', '2027'], [['Boafgift til nære slægtninge', H.pct(B(H).s
     title: 'Inheritance tax in Denmark 2026 and 2027: estate duty',
     description: 'Inheritance tax in Denmark for 2026 and 2027: work out the 15% estate duty (boafgift) on what children inherit above the allowance, and who is exempt.',
     h1: 'Inheritance tax in Denmark: how much estate duty is due?',
-    intro: 'Enter the inheritance going to children and other close relatives and the year of death. The calculator shows the estate duty after the allowance and what each heir receives.',
+    intro: 'Inheritance tax in Denmark: enter the inheritance going to children and other close relatives and the year of death. The calculator shows the estate duty after the allowance and what each heir receives.',
     resume: (H) => `Danish inheritance tax is called estate duty (boafgift) and is paid by the estate before the inheritance is handed out. It is ${H.pct(B(H).sats, 0)} of the part above an allowance where the inheritance goes to close relatives: children, stepchildren and their children, parents, and a partner who shared a home with the deceased for the last two years. The allowance is ${H.kr(r(H).bund)} in 2026 and ${H.kr(r27(H).bund)} in 2027, and it applies to the whole estate, not to each heir. If two children together inherit ${H.kr(arv(H))} in 2026, the taxable amount is ${H.kr(r(H).grundlag)} and the duty ${H.kr(r(H).afgift)}. A spouse pays no estate duty: inheritance going to the deceased’s spouse is exempt. Inheritance going to others, such as siblings, nephews, nieces and friends, bears estate duty and then an additional duty of ${H.pct(B(H).tillaeg, 0)}. Gifts to children are free of duty up to ${H.kr(H.P.boafgift.gaveBundfradrag[0].v)} a year in 2026.`,
     faqs: (H) => [
       { q: 'How much can children inherit in Denmark free of duty?', a: `The allowance is ${H.kr(r(H).bund)} for deaths in 2026 and ${H.kr(r27(H).bund)} in 2027. It is one allowance for the whole estate, so it is shared between the heirs. Above the allowance the duty is ${H.pct(B(H).sats, 0)}. The part of the estate going to the spouse is left out, because it is exempt.` },
@@ -44,7 +44,7 @@ ${H.table(['', '2026', '2027'], [['Boafgift til nære slægtninge', H.pct(B(H).s
       { q: 'Can lifetime gifts reduce Danish estate duty?', a: `Yes. Each calendar year a person may give children, stepchildren, grandchildren and parents gifts free of duty up to ${H.kr(H.P.boafgift.gaveBundfradrag[0].v)} in 2026 and ${H.kr(H.P.boafgift.gaveBundfradrag[1].v)} in 2027 per recipient. Above that, gift duty of ${H.pct(B(H).sats, 0)} is due. What has been given away is no longer part of the estate.` },
     ],
     body: (H) => `
-<h2>Rates and allowance</h2>
+<h2>Inheritance tax in Denmark: rates and allowance</h2>
 ${H.table(['', '2026', '2027'], [['Estate duty for close relatives', H.pct(B(H).sats, 0), H.pct(B(H).sats, 0)], ['Additional duty for others', H.pct(B(H).tillaeg, 0), H.pct(B(H).tillaeg, 0)], ['Allowance for the estate', H.kr(r(H).bund), H.kr(r27(H).bund)], ['Duty-free gift per year to a child', H.kr(B(H).gaveBundfradrag[0].v), H.kr(B(H).gaveBundfradrag[1].v)], ['Spouse', 'exempt', 'exempt']], 'Estate Duty Act: rates and thresholds', ['l', 'r', 'r'])}
 <p>The figures are published by the ${H.src('boafgiftSatser', 'Danish Ministry of Taxation')} for both years. The allowance is adjusted every year.</p>
 <h2>What the Act says</h2>

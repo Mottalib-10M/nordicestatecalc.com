@@ -18,7 +18,7 @@ export default defineGuide({
       { q: 'Mitä avioero maksaa käräjäoikeudessa?', a: `Avioeroasian käsittelymaksu on ${H.kr(A(H).hakemusmaksu)}, ja jatkokäsittely harkinta-ajan jälkeen maksaa ${H.kr(A(H).jatkokasittely)}. Yhteensä kaksivaiheinen avioero maksaa siis ${H.kr(r(H).maksu)}. Maksun maksaa hakija. Jos asia siirtyy riitaisena istuntokäsittelyyn, peritään suurempi maksu. Avustajan palkkio ja ositus eivät sisälly maksuihin. Maksut perustuvat oikeusministeriön asetukseen, ja ne voivat muuttua vuosittain.` },
     ],
     body: (H) => `
-<h2>Kaksi vaihetta</h2>
+<h2>Avioero: kaksi vaihetta</h2>
 ${H.table(['Vaihe', 'Milloin', 'Maksu'], [['Hakemus', 'harkinta-aika alkaa', H.kr(A(H).hakemusmaksu)], ['Toinen vaihe', 'kuuden kuukauden kuluttua, ennen kuin vuosi on kulunut', H.kr(A(H).jatkokasittely)], ['Kaksi vuotta erillään', 'avioero heti', H.kr(A(H).hakemusmaksu)]], 'Avioeron vaiheet ja maksut', ['l', 'l', 'r'])}
 <p>${H.src('avioliittolaki', 'Avioliittolain')} 26 §:n mukaan harkinta-aika alkaa, kun puolisoiden yhteinen hakemus on jätetty tuomioistuimelle tai kun puolison hakemus on annettu tiedoksi toiselle puolisolle. Kun harkinta-aikaa on kulunut vähintään kuusi kuukautta, puolisot tuomitaan avioeroon, jos he yhdessä sitä vaativat tai toinen heistä sitä vaatii. Vaatimus on tehtävä ennen kuin vuosi on kulunut harkinta-ajan alkamisesta.</p>
 <h2>Ilman harkinta-aikaa</h2>
@@ -33,7 +33,7 @@ ${H.table(['Vaihe', 'Milloin', 'Maksu'], [['Hakemus', 'harkinta-aika alkaa', H.k
     title: 'Divorce in Finland 2026: waiting period, dates and court fee',
     description: 'Divorce in Finland for 2026: work out when the six-month reconsideration period ends, the last day to apply for the second stage and the district court fees.',
     h1: 'Divorce in Finland: when can it be granted?',
-    intro: 'Enter the day the application is filed and whether you have lived apart for two years. The calculator shows the earliest date and the last day to act.',
+    intro: 'Divorce in Finland: enter the day the application is filed and whether you have lived apart for two years. The calculator shows the earliest date and the last day to act.',
     resume: (H) => `A divorce in Finland is applied for at the district court (käräjäoikeus), alone or together with your spouse. No reason has to be given. It has two stages: filing the application starts a reconsideration period (harkinta-aika), and once at least ${H.num(A(H).harkintaKk)} months of it have passed the spouses are granted a divorce if they jointly, or one of them, request it. For an application filed today, ${H.date(H.today)}, the divorce can therefore be granted on ${H.date(r(H).aikaisintaan)} at the earliest. The second stage must be requested before a year has passed from the start of the period, that is by ${H.date(r(H).viimeistaan)}; otherwise the application lapses and the spouses are still married. No reconsideration period is needed if the spouses have lived apart without interruption for the last ${H.num(A(H).erillaanVuotta)} years. The district court charges ${H.kr(A(H).hakemusmaksu)} for the divorce case and ${H.kr(A(H).jatkokasittely)} for the second stage. The division of property is a separate matter and can be done during the period.`,
     faqs: (H) => [
       { q: 'How long is the Finnish reconsideration period?', a: `At least ${H.num(A(H).harkintaKk)} months. It starts when the spouses’ joint application is filed with the district court, or when one spouse’s application is served on the other. On a sole application the period therefore starts only at service. During the period the spouses are still married, and the application can be withdrawn.` },
@@ -42,7 +42,7 @@ ${H.table(['Vaihe', 'Milloin', 'Maksu'], [['Hakemus', 'harkinta-aika alkaa', H.k
       { q: 'What does a divorce cost at a Finnish district court?', a: `The fee for a divorce case is ${H.kr(A(H).hakemusmaksu)}, and the second stage after the reconsideration period costs ${H.kr(A(H).jatkokasittely)}. A two-stage divorce therefore costs ${H.kr(r(H).maksu)} in total, paid by the applicant. If the matter goes to a contested hearing, a higher fee applies. A lawyer’s fee and the property division are not included.` },
     ],
     body: (H) => `
-<h2>Two stages</h2>
+<h2>Divorce in Finland: two stages</h2>
 ${H.table(['Stage', 'When', 'Fee'], [['Application', 'the period starts', H.kr(A(H).hakemusmaksu)], ['Second stage', 'after six months, before a year has passed', H.kr(A(H).jatkokasittely)], ['Two years apart', 'divorce at once', H.kr(A(H).hakemusmaksu)]], 'Stages and fees of a divorce', ['l', 'l', 'r'])}
 <p>Under the ${H.src('avioliittolaki', 'Marriage Act')} s. 26 the reconsideration period starts when the spouses’ joint application has been filed with the court or when one spouse’s application has been served on the other. Once at least six months have passed, the spouses are granted a divorce if they jointly, or one of them, request it. The request must be made before a year has passed from the start.</p>
 <h2>Without the waiting period</h2>

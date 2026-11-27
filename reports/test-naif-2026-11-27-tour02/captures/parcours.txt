@@ -1,0 +1,22 @@
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+01 /sv/arvskifte/ (gestes : taper=#outil-se-arvskifte-kvar=1400000 · cliquer=[data-choix=gift-0] · cliquer=[data-choix=barn-3])
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-sv-arvskifte-1400000-gift-0-barn-3-replis-… »)
+03 /sv/
+03 même page, replis ouverts (« 03-sv-replis-… »)
+04 /sv/bouppteckning/
+04 même page, replis ouverts (« 04-sv-bouppteckning-replis-… »)
+-- téléphone neuf en da-DK : mémoire vide, les gestes qui suivent sont tapés de zéro
+05 /da/skilsmisse/ (gestes : cliquer=[data-choix=enige-1] · cliquer=[data-choix=vf-2])
+05 même page, replis ouverts (« 05-da-skilsmisse-enige-1-vf-2-replis-… »)
+06 /da/
+06 même page, replis ouverts (« 06-da-replis-… »)
+07 /da/aegtepagt/
+07 même page, replis ouverts (« 07-da-aegtepagt-replis-… »)
+-- téléphone neuf en fi-FI : mémoire vide, les gestes qui suivent sont tapés de zéro
+08 /fi/perukirja/ (gestes : taper=#outil-fi-perukirja-dag=9 · choisir=#outil-fi-perukirja-m=10)
+08 même page, replis ouverts (« 08-fi-perukirja-9-10-replis-… »)
+09 /fi/
+09 même page, replis ouverts (« 09-fi-replis-… »)
+10 /fi/perinto/
+10 même page, replis ouverts (« 10-fi-perinto-replis-… »)

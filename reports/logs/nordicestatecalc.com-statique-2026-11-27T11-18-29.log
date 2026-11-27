@@ -1,0 +1,174 @@
+
+> nordicestatecalc.com@0.1.0 check:statique
+> python3 scripts/check-code.py . && npm run build && npx --no-install tsc --noEmit && npx vitest run && node scripts/typo-nbsp.mjs dist --check && node scripts/check-legal.mjs && python3 scripts/check-seo.py . && python3 scripts/check-unique.py . && python3 scripts/check-trame.py . && python3 scripts/check-liens.py . && node scripts/check-sources.mjs . && python3 scripts/check-simulateurs.py . && python3 scripts/check-hreflang.py . && python3 scripts/check-anglais.py . && python3 scripts/check-portefeuille.py . && python3 scripts/check-cookies.py . && node scripts/check-droits.mjs . && node scripts/check-copie.mjs . && python3 scripts/check-regles.py . && python3 scripts/check-motcle.py . && python3 scripts/check-charte.py . && python3 scripts/check-reste-autre-site.py . && bash $HOME/Documents/GitHub/_trame/test-naif/relever-statique.sh .
+
+check-code : 0 défaut (barre en bas, formateurs, tests sur dist/)
+
+> nordicestatecalc.com@0.1.0 build
+> astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
+
+11:18:31 [types] Generated 27ms
+11:18:31 [build] output: "static"
+11:18:31 [build] mode: "static"
+11:18:31 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
+11:18:31 [build] Collecting build info...
+11:18:31 [build] ✓ Completed in 42ms.
+11:18:31 [build] Building static entrypoints...
+11:18:33 [vite] ✓ built in 1.37s
+11:18:33 [vite] ✓ built in 705ms
+11:18:33 [build] Rearranging server assets...
+
+ generating static routes 
+11:18:33   ├─ /404.html (+10ms) 
+11:18:33   ├─ /embed/inheritance/index.html (+14ms) 
+11:18:33   ├─ /en/widget/index.html (+5ms) 
+11:18:33   ├─ /en/about/index.html (+4ms) 
+11:18:33   ├─ /sv/om-oss/index.html (+4ms) 
+11:18:33   ├─ /nb/om-oss/index.html (+3ms) 
+11:18:33   ├─ /da/kontakt-og-om-os/index.html (+3ms) 
+11:18:33   ├─ /fi/tietoa/index.html (+5ms) 
+11:18:33   ├─ /en/method/index.html (+4ms) 
+11:18:33   ├─ /sv/metoder/index.html (+3ms) 
+11:18:33   ├─ /nb/metode/index.html (+2ms) 
+11:18:33   ├─ /da/metode/index.html (+2ms) 
+11:18:33   ├─ /fi/laskentatapa/index.html (+2ms) 
+11:18:33   ├─ /en/legal-notice/index.html (+5ms) 
+11:18:33   ├─ /sv/villkor/index.html (+2ms) 
+11:18:33   ├─ /nb/vilkar/index.html (+1ms) 
+11:18:33   ├─ /da/vilkaar/index.html (+2ms) 
+11:18:33   ├─ /fi/kayttoehdot/index.html (+2ms) 
+11:18:33   ├─ /en/privacy/index.html (+2ms) 
+11:18:33   ├─ /sv/integritetspolicy/index.html (+1ms) 
+11:18:33   ├─ /nb/personvern/index.html (+2ms) 
+11:18:33   ├─ /da/privatliv/index.html (+2ms) 
+11:18:33   ├─ /fi/tietosuoja/index.html (+1ms) 
+11:18:33   ├─ /en/cookies/index.html (+2ms) 
+11:18:33   ├─ /sv/cookies/index.html (+1ms) 
+11:18:33   ├─ /nb/informasjonskapsler/index.html (+1ms) 
+11:18:33   ├─ /da/cookies/index.html (+1ms) 
+11:18:33   ├─ /fi/evasteet/index.html (+1ms) 
+11:18:33   ├─ /en/index.html (+13ms) 
+11:18:33   ├─ /sv/index.html (+7ms) 
+11:18:33   ├─ /nb/index.html (+4ms) 
+11:18:33   ├─ /da/index.html (+7ms) 
+11:18:33   ├─ /fi/index.html (+5ms) 
+11:18:33   ├─ /da/doedsbo/index.html (+7ms) 
+11:18:33   ├─ /en/denmark/estate-administration/index.html (+5ms) 
+11:18:34   ├─ /fi/perukirja/index.html (+5ms) 
+11:18:34   ├─ /en/finland/estate-inventory/index.html (+5ms) 
+11:18:34   ├─ /nb/arv/index.html (+4ms) 
+11:18:34   ├─ /en/norway/inheritance/index.html (+3ms) 
+11:18:34   ├─ /sv/bouppteckning/index.html (+4ms) 
+11:18:34   ├─ /en/sweden/estate-inventory/index.html (+6ms) 
+11:18:34   ├─ /da/arv/index.html (+6ms) 
+11:18:34   ├─ /en/denmark/inheritance/index.html (+5ms) 
+11:18:34   ├─ /fi/kuolinpesa/index.html (+3ms) 
+11:18:34   ├─ /en/finland/estate-of-a-deceased/index.html (+3ms) 
+11:18:34   ├─ /nb/uskiftet-bo/index.html (+5ms) 
+11:18:34   ├─ /en/norway/undivided-estate/index.html (+4ms) 
+11:18:34   ├─ /sv/dodsbo/index.html (+3ms) 
+11:18:34   ├─ /en/sweden/estate-of-a-deceased/index.html (+4ms) 
+11:18:34   ├─ /da/uskiftet-bo/index.html (+7ms) 
+11:18:34   ├─ /en/denmark/undivided-estate/index.html (+4ms) 
+11:18:34   ├─ /sv/arvskifte/index.html (+4ms) 
+11:18:34   ├─ /en/sweden/estate-distribution/index.html (+4ms) 
+11:18:34   ├─ /da/testamente/index.html (+3ms) 
+11:18:34   ├─ /en/denmark/will-forced-share/index.html (+3ms) 
+11:18:34   ├─ /fi/perinto/index.html (+4ms) 
+11:18:34   ├─ /en/finland/inheritance/index.html (+4ms) 
+11:18:34   ├─ /nb/testament/index.html (+3ms) 
+11:18:34   ├─ /en/norway/will-forced-share/index.html (+3ms) 
+11:18:34   ├─ /sv/testamente/index.html (+2ms) 
+11:18:34   ├─ /en/sweden/will-forced-share/index.html (+2ms) 
+11:18:34   ├─ /da/arveafgift/index.html (+3ms) 
+11:18:34   ├─ /en/denmark/inheritance-tax/index.html (+3ms) 
+11:18:34   ├─ /fi/testamentti/index.html (+2ms) 
+11:18:34   ├─ /en/finland/will-forced-share/index.html (+2ms) 
+11:18:34   ├─ /nb/arveavgift/index.html (+2ms) 
+11:18:34   ├─ /en/norway/inheritance-tax/index.html (+2ms) 
+11:18:34   ├─ /sv/arvsskatt/index.html (+4ms) 
+11:18:34   ├─ /en/sweden/inheritance-tax/index.html (+3ms) 
+11:18:34   ├─ /sv/gavobrev/index.html (+3ms) 
+11:18:34   ├─ /en/sweden/gift-deed/index.html (+3ms) 
+11:18:34   ├─ /da/aegtepagt/index.html (+2ms) 
+11:18:34   ├─ /en/denmark/marital-agreement/index.html (+2ms) 
+11:18:34   ├─ /fi/avioehto/index.html (+4ms) 
+11:18:34   ├─ /en/finland/prenuptial-agreement/index.html (+3ms) 
+11:18:34   ├─ /nb/ektepakt/index.html (+3ms) 
+11:18:34   ├─ /en/norway/marital-agreement/index.html (+3ms) 
+11:18:34   ├─ /sv/skilsmassa/index.html (+3ms) 
+11:18:34   ├─ /en/sweden/divorce/index.html (+3ms) 
+11:18:34   ├─ /da/skilsmisse/index.html (+3ms) 
+11:18:34   ├─ /en/denmark/divorce/index.html (+3ms) 
+11:18:34   ├─ /fi/ositus/index.html (+2ms) 
+11:18:34   ├─ /en/finland/property-division/index.html (+3ms) 
+11:18:34   ├─ /nb/skilsmisse/index.html (+3ms) 
+11:18:34   ├─ /en/norway/divorce/index.html (+3ms) 
+11:18:34   ├─ /sv/bodelning/index.html (+4ms) 
+11:18:34   ├─ /en/sweden/property-division/index.html (+2ms) 
+11:18:34   ├─ /fi/avioero/index.html (+4ms) 
+11:18:34   ├─ /en/finland/divorce/index.html (+3ms) 
+11:18:34   ├─ /sv/aktenskapsforord/index.html (+3ms) 
+11:18:34   ├─ /en/sweden/prenuptial-agreement/index.html (+3ms) 
+11:18:34   ├─ /sv/samboavtal/index.html (+2ms) 
+11:18:34   ├─ /en/sweden/cohabitation-agreement/index.html (+2ms) 
+11:18:34   ├─ /da/fremtidsfuldmagt/index.html (+2ms) 
+11:18:34   ├─ /en/denmark/lasting-power-of-attorney/index.html (+2ms) 
+11:18:34   ├─ /fi/valtakirja-kuolinpesa/index.html (+2ms) 
+11:18:34   ├─ /en/finland/estate-power-of-attorney/index.html (+2ms) 
+11:18:34   ├─ /nb/fremtidsfullmakt/index.html (+2ms) 
+11:18:34   ├─ /en/norway/lasting-power-of-attorney/index.html (+2ms) 
+11:18:34   ├─ /index.html (+5ms) 
+11:18:34 ✓ Completed in 392ms.
+
+11:18:34 [build] ✓ Completed in 2.51s.
+11:18:34 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+11:18:34 [build] 100 page(s) built in 2.59s
+11:18:34 [build] Complete!
+typo-nbsp: 0 espace(s) rendue(s) insécable(s) dans 18 page(s)
+typo-nbsp: 24 tiret(s) cadratin remplacé(s) par une virgule
+check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes
+
+ RUN  v4.1.12 /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com
+
+
+ Test Files  9 passed (9)
+      Tests  293 passed (293)
+   Start at  11:18:38
+   Duration  1.04s (transform 3.35s, setup 0ms, import 4.54s, tests 986ms, environment 1ms)
+
+typo-nbsp: 0 espace(s) à corriger dans 0 page(s)
+typo-nbsp: 0 décimale(s) avec un point dans une langue à virgule
+typo-nbsp: 0 pourcentage(s) écrit(s) mal placé(s) : « 20 % » là où la langue écrit « 20% », ou après le nombre en turc, qui écrit « %20 » (souvent dans un composant React : corriger la source)
+typo-nbsp: 0 mot(s) français sans accent ou avec un accent faux
+Identité légale complète, aucune mention provisoire.
+. : 81 pages indexables, 0 à corriger
+
+. : 81 pages comparées, 0 paire(s) trop proches, 0 question(s) recyclée(s)
+
+. : 99 pages, 0 à corriger, 0 question(s) de FAQ recyclée(s)
+. : 103 pages, 0 cible(s) morte(s), 0 lien(s) a corriger, 0 route(s) vide(s)
+check-sources: 71 source(s) (71 vivante(s) il y a moins de 24 h, non redemandée(s)), 0 morte(s), 0 injoignable(s), 0 bloquée(s) aux robots
+. : 71 page(s) de contenu, 0 sans simulateur, 0 défaut(s) d'outil (doublon, citation)
+. : 81 pages, 81 avec hreflang, 0 à corriger
+. : 45 page(s) en langue locale, 0 sans version anglaise
+check-portefeuille : 0 paragraphe(s) copiés, 0 site(s) du portefeuille liés, 59 sites comparés.
+check-cookies : 0 défaut (101 pages, Clarity sur 0, GA4 sur 0, langues da, en, fi, nb, sv)
+check-droits : 99 page(s) lues dans dist ; licences citées : aucune ; workflow planifié : non
+  (a) liens soumis à autorisation (citer l’organisme sans lien : titre, adresse en texte, date) : 0
+  (b) relais juridique présenté comme officiel (lien vers le texte officiel, ou « relais non officiel ») : 0
+  (c) copie web.archive.org présentée comme officielle (écrire « copie archivée du JJ/MM/AAAA ») : 0
+  (d) attribution de licence absente du pied de page : 0
+  (e) promesse de mise à jour sans workflow planifié (écrire « lu le JJ/MM/AAAA, mise à jour manuelle ») : 0
+check-droits : 0 défaut
+check-copie : sans objet (pas de data/textes-sources/*.txt)
+  trame        ok         site le plus proche : behaviortechexam.com (23 % de blocs en commun)
+  chiffres     ok         date de mise à jour visible · 6 source(s) officielle(s) liée(s)
+  credibilite  ok         À propos lié · méthode liée
+  reseau       ok         liens vers : aucun site du portefeuille
+  publicite    ok         0 emplacement(s) publicitaire(s) sur l’accueil
+check-regles : 322 accueils comparés, 0 règle(s) KO ou à revoir
+check-motcle : 0/73 page(s) où le terme-clé du titre manque {}
+check-charte : 32 fichier(s), 24 couleur(s) de la charte, 0 couple(s) fond / texte trop pâle(s)
+check-reste-autre-site : 23 page(s) de service et légales, 0 reste(s) d’un autre site
+relever-statique : check:statique vert relevé pour 0f6696b (reports/logs/.statique-ok)

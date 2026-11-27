@@ -6,6 +6,8 @@ const eur = money('fi');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Lakiosa ja vapaa osa', 'Reserved share and free part'),
   cta: '', exemple: () => exemple(l),
+  // Perintökaari 10:1 (reports/sources-brut/fi/finlex-1965-40.txt).
+  ensuite: { texte: T(l, 'Kirjoita testamentti ja allekirjoita se kahden todistajan ollessa yhtaikaa läsnä; he todistavat sen nimikirjoituksillaan. Heidän on tiedettävä, että asiakirja on testamentti, mutta sisältöä ei tarvitse kertoa heille.', 'Write the will and sign it with two witnesses present together; they then sign it as witnesses. They must know the document is a will, but you need not tell them what it says.'), lien: [T(l, 'Perintökaari 10 luku (finlex.fi) →', 'Code of Inheritance ch. 10 (finlex.fi, in Finnish) →'), P.sources.perintokaari.url] },
   inputs: [
     amt('fi', 'jaamisto', T(l, 'Jäämistösi', 'Your estate'), EX.fi.estate, { remember: 'nec-fi-jaamisto' }),
     { id: 'lapset', label: T(l, 'Lasten lukumäärä', 'Number of children'), def: EX.fi.children, options: N4(l) },

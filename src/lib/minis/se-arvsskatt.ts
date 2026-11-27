@@ -1,4 +1,5 @@
 import { kapitalvinst } from '../engine/se';
+import P from '../../data/pays-se.json';
 import { T, EX, money, pct, exemple, amt } from './_kit';
 import type { MiniSpec } from '../mini-types';
 const kr = money('se');
@@ -11,6 +12,8 @@ export default (l: string): MiniSpec => ({
     amt('se', 'forb', T(l, 'Förbättringar (ny-, till- och ombyggnad)', 'Improvements (new building, extensions)'), 0),
     amt('se', 'kost', T(l, 'Mäklare och andra säljkostnader', 'Estate agent and other selling costs'), 0, { avance: true }),
   ],
+  // Skatteverket « Fastigheten eller bostadsrätten » (sources-brut/se/skv-fastigheten.txt) : déclarer l'année suivant le contrat.
+  ensuite: { texte: T(l, 'Försäljningen deklareras året efter att köpekontraktet skrevs på. Säljer dödsboet före arvskiftet är det dödsboet som deklarerar, annars var och en av delägarna.', 'The sale is declared in the tax return for the year after the contract was signed. If the estate sells before it is shared out, the estate declares it; otherwise each heir does.'), lien: [T(l, 'Fastigheten eller bostadsrätten (Skatteverket) →', 'The property or flat (Skatteverket, in Swedish) →'), P.sources.skvFastighet.url] },
   run: (v) => {
     const r = kapitalvinst(v.pris, v.kop, v.forb, v.kost);
     return {

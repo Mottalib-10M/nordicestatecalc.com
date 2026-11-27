@@ -1,6 +1,6 @@
 import { boafgift } from '../engine/dk';
 import P from '../../data/pays-dk.json';
-import { T, EX, money, pct, exemple, amt, N4, valable } from './_kit';
+import { T, EX, money, pct, exemple, amt, N4, valable, lien } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('dk');
@@ -10,6 +10,8 @@ const NU = Math.min(Math.max(Number(BUILD_TODAY.slice(0, 4)), AAR[0]), AAR[AAR.l
 export default (l: string): MiniSpec => ({
   title: T(l, 'Boafgift: hvad skal børnene betale?', 'Estate duty: what do the children pay?'),
   cta: '', exemple: () => exemple(l, T(l, ', børnene arver halvdelen', ', the children inherit half')),
+  // Boafgiftsloven (lta-2023-11.txt) : afgiften beregnes af arvebeholdningen i boopgørelsen ; dødsboskifteloven (lta-2021-1807.txt) : boopgørelsen senest 15 måneder efter dødsdagen.
+  ensuite: { texte: T(l, 'Boafgiften beregnes af arvebeholdningen i boopgørelsen. Ved privat skifte sendes boopgørelsen til skifteretten senest 15 måneder efter dødsdagen.', 'The duty is worked out on the net estate in the estate account. In a private administration the account goes to the probate court within 15 months of the death.'), lien: [T(l, 'Se skifteformerne →', 'See the forms of administration →'), lien(l, 'dk', 'doedsbo', 'estate-administration')] },
   inputs: [
     amt('dk', 'arv', T(l, 'Arv til børn og andre nære (ikke ægtefællen)', 'Inheritance to children and other close relatives (not the spouse)'), EX.dk.estate / 2, { remember: 'nec-dk-arv' }),
     { id: 'boern', label: T(l, 'Antal arvinger, der deler', 'Number of heirs sharing'), def: EX.dk.children, options: N4(l).slice(1) },

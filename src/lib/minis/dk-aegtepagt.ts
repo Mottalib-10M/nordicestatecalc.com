@@ -1,10 +1,13 @@
 import { ligedeling } from '../engine/dk';
-import { T, EX, money, exemple, amt } from './_kit';
+import P from '../../data/pays-dk.json';
+import { T, EX, money, amt } from './_kit';
 import type { MiniSpec } from '../mini-types';
 const kr = money('dk');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Deling med og uden særeje', 'Division with and without separate property'),
-  cta: '', exemple: () => exemple(l, T(l, ', her sammenlignes en skilsmisse med og uden ægtepagt', ', here a divorce is compared with and without an agreement')),
+  cta: '', exemple: T(l, 'Eksempel: et ægtepar sammenligner en skilsmisse med og uden ægtepagt', 'Example: a married couple compares a divorce with and without an agreement'),
+  // Lov om ægtefællers økonomiske forhold (lta-2019-774.txt) : « kun gyldig, når den er underskrevet af begge ægtefæller og tinglyst i personbogen ».
+  ensuite: { texte: T(l, 'Skriv ægtepagten under begge to, og få den tinglyst i personbogen: først da er den gyldig. Hver af jer kan anmode om tinglysningen.', 'Both of you sign the agreement, then have it registered in the Register of Persons (personbogen): only then is it valid. Either of you can ask for the registration.'), lien: [T(l, 'Loven om ægtefællers økonomiske forhold →', 'The Act on the Property Relations of Spouses (in Danish) →'), P.sources.aegtefaelleloven.url] },
   inputs: [
     amt('dk', 'a', T(l, 'Din formue efter gæld', 'Your assets after debts'), EX.dk.estate + EX.dk.spouseOwn),
     amt('dk', 'sa', T(l, 'heraf særeje efter ægtepagten', 'of which separate property under the agreement'), EX.dk.spouseOwn),

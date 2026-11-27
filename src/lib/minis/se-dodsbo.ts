@@ -1,4 +1,4 @@
-import { T, exemple, ouiNon, N4 } from './_kit';
+import { T, exemple, ouiNon, N4, lien } from './_kit';
 import type { MiniSpec } from '../mini-types';
 export default (l: string): MiniSpec => ({
   title: T(l, 'Vilka är dödsbodelägare?', 'Who are the parties to the estate?'),
@@ -9,6 +9,8 @@ export default (l: string): MiniSpec => ({
     { id: 'sar', label: T(l, 'varav barn som inte är makens (särkullbarn)', 'of which children who are not the spouse’s'), def: 0, options: N4(l), showIf: (v) => v.par === 1 && v.barn > 0 },
     ouiNon(l, 'test', T(l, 'Testamente till någon som ärver allt eller en andel?', 'A will leaving everything or a share to someone?')),
   ],
+  // Skatteverket « Bouppteckning » (sources-brut/se/skv-bouppteckning.txt) ; ÄB 20:1 (3 mois).
+  ensuite: { texte: T(l, 'Nästa steg är bouppteckningen, inom tre månader efter dödsfallet: delägarna utser en bouppgivare och två utomstående förrättningspersoner, och alla delägare kallas.', 'The next step is the estate inventory, within three months of the death: the parties choose an informant and two outside inventory officials, and every party is invited.'), lien: [T(l, 'Bouppteckning och sista dag →', 'Estate inventory and deadlines →'), lien(l, 'se', 'bouppteckning', 'estate-inventory')] },
   run: (v) => {
     const test = v.test === 1;
     // Sambon n'est délägare que si elle demande la bodelning (ÄB 18:1, sambolagen 18 §) : comptée à part.

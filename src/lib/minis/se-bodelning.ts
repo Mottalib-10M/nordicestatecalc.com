@@ -1,16 +1,18 @@
 import { bodelning } from '../engine/se';
-import { T, EX, money, exemple, amt } from './_kit';
+import { T, EX, money, amt } from './_kit';
 import type { MiniSpec } from '../mini-types';
 const kr = money('se');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Bodelning: vad får var och en?', 'Property division: what does each spouse get?'),
-  cta: '', exemple: () => exemple(l, T(l, ', här delar makarna giftorättsgodset', ', here the spouses divide their marital property')),
+  cta: '', exemple: T(l, 'Exempel: två makar delar sitt giftorättsgods', 'Example: two spouses divide their marital property'),
   inputs: [
     amt('se', 'ga', T(l, 'Ditt giftorättsgods', 'Your marital property'), EX.se.estate + EX.se.spouseOwn),
     amt('se', 'sa', T(l, 'Dina skulder', 'Your debts'), 0),
     amt('se', 'gb', T(l, 'Din makes giftorättsgods', 'Your spouse’s marital property'), EX.se.spouseOwn),
     amt('se', 'sb', T(l, 'Din makes skulder', 'Your spouse’s debts'), 0),
   ],
+  // domstol.se « Så fungerar bodelning » (sources-brut/se/dom-bodelning.txt).
+  ensuite: { texte: T(l, 'Är ni överens gör ni bodelningen själva; i vissa fall ska avtalet registreras eller bodelningen anmälas till Skatteverket. Är ni inte överens kan en av er eller båda ansöka hos tingsrätten om en bodelningsförrättare.', 'If you agree, you do the division yourselves; in some cases the agreement must be registered or the division notified to the Tax Agency. If you do not agree, one or both of you can ask the district court for a property division official.') },
   run: (v) => {
     const r = bodelning({ gods: v.ga, skulder: v.sa }, { gods: v.gb, skulder: v.sb });
     const till = r.aBetalarB >= 0;

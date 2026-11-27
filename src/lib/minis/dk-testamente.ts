@@ -7,6 +7,8 @@ const kr = money('dk');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Tvangsarv og den frie del', 'Forced share and the free part'),
   cta: '', exemple: () => exemple(l),
+  // Arveloven, notartestamente og vidnetestamente (lta-2021-1347.txt).
+  ensuite: { texte: T(l, 'Skriv testamentet, og underskriv det for en notar eller mens to vidner er til stede samtidig; vidnerne skriver straks deres navne på testamentet.', 'Write the will and sign it before a notary, or with two witnesses present at the same time; the witnesses sign their names on the will straight away.'), lien: [T(l, 'Arveloven →', 'The Inheritance Act (in Danish) →'), P.sources.arveloven.url] },
   inputs: [
     amt('dk', 'formue', T(l, 'Det, du efterlader dig', 'What you leave'), EX.dk.estate, { remember: 'nec-dk-formue' }),
     // Personnage d'exemple du site (marié, deux enfants) : valeurs d'avance gardées.

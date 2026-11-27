@@ -1,12 +1,14 @@
 import { arv, suppleringsarv } from '../engine/dk';
 import P from '../../data/pays-dk.json';
-import { T, EX, money, exemple, amt, N4, JN, valable } from './_kit';
+import { T, EX, money, exemple, amt, N4, JN, valable, lien } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('dk');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Hvem arver hvad?', 'Who inherits what?'),
   cta: '', exemple: () => exemple(l),
+  // Dødsboskifteloven § 7 (reports/sources-brut/dk/lta-2021-1807.txt) : « Skifteretten indkalder snarest muligt … til et møde ».
+  ensuite: { texte: T(l, 'Skifteretten indkalder snarest muligt de nærmeste pårørende til et møde, hvor der tages stilling til, hvordan boet skal behandles.', 'The probate court (skifteretten) calls the nearest relatives to a meeting as soon as possible, where it is decided how the estate is to be handled.'), lien: [T(l, 'Se skifteformerne →', 'See the forms of administration →'), lien(l, 'dk', 'doedsbo', 'estate-administration')] },
   inputs: [
     amt('dk', 'formue', T(l, 'Afdødes del efter delingen med ægtefællen', 'The deceased’s share after the division with the spouse'), EX.dk.estate, { remember: 'nec-dk-formue' }),
     // Personnage d'exemple du site (marié, deux enfants) : valeurs d'avance gardées.

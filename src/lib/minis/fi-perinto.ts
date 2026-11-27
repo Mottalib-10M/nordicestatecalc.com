@@ -9,12 +9,14 @@ const eilen = (iso: string) => new Date(Date.parse(`${iso}T00:00:00Z`) - 864e5).
 export default (l: string): MiniSpec => ({
   title: T(l, 'Kuka perii ja kuinka paljon?', 'Who inherits, and how much?'),
   cta: '', exemple: () => exemple(l),
+  // vero.fi « Perinnönjako » ja « Perintö » (reports/sources-brut/fi/vero-perinnonjako.txt, vero-perinto.txt).
+  ensuite: { texte: T(l, 'Pesän voi jakaa heti, kun perunkirjoitus on toimitettu ja mahdollinen ositus tehty: perintöverotuspäätöstä ei tarvitse odottaa. Kun kopio perinnönjakokirjasta on lähetetty Verohallintoon, kuolinpesä lakkaa.', 'The estate can be distributed as soon as the inventory has been held and any property division made: there is no need to wait for the inheritance tax decision. Once a copy of the deed of distribution has been sent to the Tax Administration, the estate ceases to exist.'), lien: [T(l, 'Perinnönjako (vero.fi) →', 'Distributing the estate (vero.fi, in Finnish) →'), P.sources.veroPerinnonjako.url] },
   inputs: [
     amt('fi', 'jaamisto', T(l, 'Vainajan jäämistö osituksen ja velkojen jälkeen', 'The deceased’s estate after the property division and debts'), EX.fi.estate, { remember: 'nec-fi-jaamisto' }),
     { id: 'puoliso', label: T(l, 'Oliko vainaja naimisissa?', 'Was the deceased married?'), def: 1, options: JN(l) },
     { id: 'lapset', label: T(l, 'Lasten lukumäärä', 'Number of children'), def: EX.fi.children, options: N4(l) },
     // Personnage d'exemple : le décès a lieu aujourd'hui ; un décès plus ancien suit l'ancien barème (laki 1349/2025).
-    { id: 'kuoli', label: T(l, 'Milloin vainaja kuoli?', 'When did the person die?'), def: 1, options: [{ value: '1', label: T(l, `${dateLongue(UUSI.from, l)} tai sen jälkeen`, `On or after ${dateLongue(UUSI.from, l)}`) }, { value: '2', label: T(l, `${dateLongue(eilen(UUSI.from), l)} tai aiemmin`, `On or before ${dateLongue(eilen(UUSI.from), l)}`) }] },
+    { id: 'kuoli', label: T(l, 'Milloin vainaja kuoli?', 'When did the person die?'), def: 1, decisif: true, options: [{ value: '1', label: T(l, `${dateLongue(UUSI.from, l)} tai sen jälkeen`, `On or after ${dateLongue(UUSI.from, l)}`) }, { value: '2', label: T(l, `${dateLongue(eilen(UUSI.from), l)} tai aiemmin`, `On or before ${dateLongue(eilen(UUSI.from), l)}`) }] },
   ],
   run: (v) => {
     const r = perinto({ jaamisto: v.jaamisto, puoliso: v.puoliso === 1, lapset: v.lapset });

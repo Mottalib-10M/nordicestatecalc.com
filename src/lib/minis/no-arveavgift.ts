@@ -1,9 +1,12 @@
-import { T, EX, money, exemple, amt, ouiNon } from './_kit';
+import P from '../../data/pays-no.json';
+import { T, EX, money, amt, ouiNon } from './_kit';
 import type { MiniSpec } from '../mini-types';
 const kr = money('no');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Arveavgift og gevinst ved salg av arvet eiendom', 'Inheritance tax and the gain on selling inherited property'),
-  cta: '', exemple: () => exemple(l, T(l, ', arvingene selger eiendommen', ', the heirs sell the property')),
+  cta: '', exemple: T(l, `Eksempel: arvingene selger den arvede eiendommen for ${kr(EX.no.estate, l)}`, `Example: the heirs sell the inherited property for ${kr(EX.no.estate, l)}`),
+  // Skatteetaten : « Du skal ikke sende inn arve- eller gavemelding for arv eller gave du har fått i 2014 eller senere » (reports/sources-brut/no/skatteetaten-gave-og-arv.txt).
+  ensuite: { texte: T(l, 'Du sender ingen arvemelding: det gjelder all arv og gave fra 2014 eller senere. Skatteetaten forklarer hva som gjelder når du selger.', 'You file no inheritance return: that applies to every inheritance or gift received in 2014 or later. The Tax Administration explains what applies when you sell.'), lien: [T(l, 'Gave og arv (skatteetaten.no) →', 'Gifts and inheritance (skatteetaten.no, in Norwegian) →'), P.sources.arveavgift.url] },
   inputs: [
     amt('no', 'pris', T(l, 'Salgssum', 'Sale price'), EX.no.estate, { remember: 'nec-no-formue' }),
     ouiNon(l, 'fri', T(l, 'Kunne avdøde ha solgt boligen eller fritidsboligen skattefritt på dødsdagen?', 'Could the deceased have sold the home or holiday home tax-free on the day of death?')),

@@ -1,12 +1,14 @@
 import { ositus, avioehtoMaksu } from '../engine/fi';
 import P from '../../data/pays-fi.json';
-import { T, EX, money, exemple, amt, valable } from './_kit';
+import { T, EX, money, amt, valable } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const eur = money('fi');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Ositus avioehdolla ja ilman', 'The division with and without a prenup'),
-  cta: '', exemple: () => exemple(l, T(l, ', tässä verrataan eroa avioehdolla ja ilman', ', here a divorce is compared with and without a prenup')),
+  cta: '', exemple: (v) => T(l, `Esimerkki: puolisot eroavat; sinulla on ${eur(v.a, l)}, josta ${eur(v.va, l)} on avioehdolla avio-oikeuden ulkopuolella, puolisollasi ${eur(v.b, l)}`, `Example: the spouses divorce; you have ${eur(v.a, l)}, of which ${eur(v.va, l)} is excluded by the prenup, your spouse ${eur(v.b, l)}`),
+  // dvv.fi/avioehto (reports/sources-brut/fi/dvv-avioehto.txt).
+  ensuite: { texte: T(l, 'Laatikaa avioehto itse tai juristin avulla, päivätkää ja allekirjoittakaa se ja pyytäkää kahta esteetöntä henkilöä todistamaan allekirjoitukset. Postittakaa alkuperäinen avioehto ja täytetty rekisteröintilomake Digi- ja väestötietovirastoon: ilman rekisteröintiä avioehto ei ole pätevä.', 'Draw up the agreement yourselves or with a lawyer, date and sign it, and ask two disinterested persons to witness the signatures. Post the original and the completed registration form to the Digital and Population Data Services Agency: without registration the agreement is not valid.'), lien: [T(l, 'Avioehdon rekisteröinti (dvv.fi) →', 'Registering a prenup (dvv.fi, in Finnish) →'), P.sources.avioehtoDvv.url] },
   inputs: [
     amt('fi', 'a', T(l, 'Omaisuutesi velkojen jälkeen', 'Your assets after debts'), EX.fi.estate + EX.fi.spouseOwn),
     amt('fi', 'va', T(l, 'josta avioehdolla suljettu avio-oikeuden ulkopuolelle', 'of which excluded by the prenup'), EX.fi.spouseOwn),

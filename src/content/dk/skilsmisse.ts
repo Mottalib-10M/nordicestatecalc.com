@@ -3,7 +3,7 @@ const S = (H: Helpers) => H.P.skilsmisse;
 const g = (H: Helpers, k: 'gebyr' | 'vilkaarsforhandling', i: number) => H.kr(S(H)[k][i].v);
 export default defineGuide({
   id: 'dk-skilsmisse', pays: 'dk', rubrique: 'par', order: 31, mini: 'dk-skilsmisse',
-  related: ['dk-aegtepagt', 'dk-testamente', 'dk-arv'], sources: ['aegteskabsloven', 'gebyr2026', 'gebyr2027', 'aegtefaelleloven', 'arveloven', 'borgerSkilsmisse'],
+  related: ['dk-aegtepagt', 'dk-fremtidsfuldmagt', 'dk-testamente'], sources: ['aegteskabsloven', 'gebyr2026', 'gebyr2027', 'aegtefaelleloven', 'arveloven', 'borgerSkilsmisse'],
   local: {
     slug: 'skilsmisse', nav: 'Skilsmisse: dato og gebyr', card: 'Hvornår I kan blive skilt, og gebyret til Familieretshuset i 2026 og 2027.',
     title: 'Skilsmisse 2026: hvornår kan I skilles, og hvad koster det?',
@@ -34,7 +34,7 @@ ${H.table(['', '2026', '2027'], [['Anmodning om separation eller skilsmisse', g(
     title: 'Divorce in Denmark 2026: when you can divorce and the fee',
     description: 'Divorce in Denmark for 2026: see whether you can divorce with no wait or after six months of separation, and the fees to Familieretshuset in 2026 and 2027.',
     h1: 'Divorce in Denmark: when, and what does it cost?',
-    intro: 'Divorce in Denmark: enter the date of the application and whether you both agree. The calculator shows the earliest date the divorce can be granted and the fee to Familieretshuset.',
+    intro: 'For divorce in Denmark, enter the date of the application and whether you both agree. The calculator shows the earliest date the divorce can be granted and the fee to Familieretshuset.',
     resume: (H) => `In Denmark spouses are entitled to a divorce with no separation and no waiting time when they agree on it. If they also agree on the terms, the Agency of Family Law (Familieretshuset) grants the divorce by administrative licence. If you disagree on the divorce itself, each spouse is entitled to a legal separation, and after ${H.num(S(H).separationManeder)} months of separation either of you is entitled to a divorce. The calculator above shows the date from the day you apply. Without a separation a spouse can claim divorce where you have lived apart for the last ${H.num(S(H).adskiltAar)} years because of disagreement, or where the other spouse has been unfaithful or violent. The fee for a request for separation or divorce is ${g(H, 'gebyr', 0)} in 2026 and ${g(H, 'gebyr', 1)} in 2027. If Familieretshuset holds a meeting on the terms, that costs a further ${g(H, 'vilkaarsforhandling', 0)} in 2026 and ${g(H, 'vilkaarsforhandling', 1)} in 2027. Property is split equally unless you have separate property. The effects of a separation lapse if you resume or continue living together.`,
     faqs: (H) => [
       { q: 'What does a divorce cost in Denmark in 2026 and 2027?', a: `The fee for a request for separation or divorce is ${g(H, 'gebyr', 0)} in 2026 and ${g(H, 'gebyr', 1)} in 2027. If Familieretshuset holds a meeting on the terms, a further ${g(H, 'vilkaarsforhandling', 0)} is payable in 2026 and ${g(H, 'vilkaarsforhandling', 1)} in 2027. The fees are set each year by executive order. A lawyer and the division of property cost extra.` },

@@ -1,12 +1,14 @@
 import { likedeling, ektepaktGebyr } from '../engine/no';
 import P from '../../data/pays-no.json';
-import { T, EX, money, exemple, amt, valable } from './_kit';
+import { T, EX, money, amt, valable } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('no');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Deling med og uten særeie', 'Division with and without separate property'),
-  cta: '', exemple: () => exemple(l, T(l, ', her sammenlignes en skilsmisse med og uten ektepakt', ', here a divorce is compared with and without an agreement')),
+  cta: '', exemple: T(l, `Eksempel: et ektepar som skilles, med ${kr(EX.no.estate + EX.no.spouseOwn, l)} og ${kr(EX.no.spouseOwn, l)}`, `Example: a divorcing couple with ${kr(EX.no.estate + EX.no.spouseOwn, l)} and ${kr(EX.no.spouseOwn, l)}`),
+  // Ekteskapsloven § 55 : « må den tinglyses i Ektepaktregisteret ved Registerenheten i Brønnøysund » ; brreg.no (gebyr) (reports/sources-brut/no/ekteskapsloven.txt, brreg-gebyr.txt).
+  ensuite: { texte: T(l, 'Skriv under ektepakten samtidig, mens to vitner som dere begge har godtatt, er til stede sammen. Tinglys den deretter i Ektepaktregisteret i Brønnøysund, ellers gjelder den ikke overfor kreditorene.', 'Sign the agreement at the same time, while two witnesses you have both accepted are present together. Then register it in the Marital Agreements Register in Brønnøysund; otherwise it does not hold against creditors.'), lien: [T(l, 'Gebyr for tinglysing (brreg.no) →', 'Registration fees (brreg.no, in Norwegian) →'), P.sources.ektepaktGebyr.url] },
   inputs: [
     amt('no', 'a', T(l, 'Formuen din etter fradrag for gjeld', 'Your assets after debts'), EX.no.estate + EX.no.spouseOwn),
     amt('no', 'sa', T(l, 'Hvor mye av dette er særeie etter ektepakten?', 'How much of this is separate property under the agreement?'), EX.no.spouseOwn),

@@ -5,6 +5,8 @@ import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('no');
 export default (l: string): MiniSpec => ({
+  // domstol.no, « Informasjon til arvinger » : « Send skjemaet innen 60 dager til den tingretten som behandler dødsfallet » (reports/sources-brut/no/domstol-hva-ma-arvinger-gjore.txt).
+  ensuite: { texte: T(l, 'Få oversikt over verdiene og gjelden, og velg skifteform. Send skjemaet for privat skifte eller uskifte til tingretten som behandler dødsfallet innen 60 dager; ønsker dere offentlig skifte, gi tingretten beskjed. Den som overtar boet, blir ansvarlig for gjelden.', 'Get an overview of the assets and debts, and choose how the estate is settled. Send the form for a private settlement or an undivided estate to the district court dealing with the death within 60 days; if you want public administration, tell the court. Whoever takes over the estate becomes liable for the debts.'), lien: [T(l, 'Former for skifte (domstol.no) →', 'Forms of estate settlement (domstol.no, in Norwegian) →'), P.sources.domstolSkifte.url] as [string, string] },
   title: T(l, 'Hvem arver hva?', 'Who inherits what?'),
   cta: '', exemple: () => exemple(l),
   inputs: [

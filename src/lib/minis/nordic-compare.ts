@@ -3,14 +3,22 @@ import * as se from '../engine/se';
 import * as no from '../engine/no';
 import * as dk from '../engine/dk';
 import * as fi from '../engine/fi';
-import { money, exemple, JN, N4, valable, dateLongue } from './_kit';
+import { money, exemple, JN, N4, valable, dateLongue, lien } from './_kit';
 import { PP } from '../engine/params';
 import { BUILD_TODAY } from '../today';
 import { PAYS, PAYS_LISTE, type Pays } from '../pays';
 import type { MiniSpec } from '../mini-types';
+// Premier pas après le décès, par pays : skv-bouppteckning (SE, 4 mois), domstol-hva-ma-arvinger-gjore (NO, 60 jours), dødsboskifteloven §§ 4, 7 (DK), vero-perunkirjoitus (FI, 3 mois + 1 mois) (reports/sources-brut/).
+const FORSTE: Record<Pays, (l: string) => { texte: string; lien: [string, string] }> = {
+  se: (l) => ({ texte: 'File the estate inventory (bouppteckning) with the Swedish Tax Agency within four months of the death.', lien: ['Estate inventory deadlines →', lien(l, 'se', 'bouppteckning', 'estate-inventory')] }),
+  no: () => ({ texte: 'The heirs choose how the estate is settled and send the form to the district court dealing with the death within 60 days.', lien: ['Forms of estate settlement (domstol.no, in Norwegian) →', PP.no.sources.domstolSkifte.url] }),
+  dk: (l) => ({ texte: 'The probate court (skifteretten) calls the closest relatives to a meeting as soon as possible after the death.', lien: ['Danish estate: form and cost →', lien(l, 'dk', 'doedsbo', 'estate-administration')] }),
+  fi: (l) => ({ texte: 'Hold the estate inventory (perunkirjoitus) within three months of the death, then send the deed to the Tax Administration within one month of it.', lien: ['Estate inventory deadlines →', lien(l, 'fi', 'perukirja', 'estate-inventory')] }),
+};
 export default (l: string): MiniSpec => ({
   title: 'Who inherits what in Sweden, Norway, Denmark or Finland?',
   cta: '', exemple: () => exemple(l),
+  sansEnsuite: 'the first step depends on the country chosen: each answer carries its own (out.ensuite)',
   inputs: [
     { id: 'land', label: 'Country whose law applies', def: 0, choisir: 'Choose the country', rapides: ['1', '2', '3', '4'], options: PAYS_LISTE.map((p, i) => ({ value: String(i + 1), label: PAYS[p].nomEn })) },
     { id: 'estate', label: 'The deceased’s net estate, in that country’s currency', def: 2000000, max: 1000000000, remember: 'nec-en-estate' },
@@ -51,6 +59,7 @@ export default (l: string): MiniSpec => ({
       rows: n ? [...(g && spouse > 0 ? [['Each child inherits now', kr(child)] as [string, string]] : g ? [['The spouse inherits', 'nothing by law'] as [string, string]] : []), ['A child’s reserved share against a will', kr(reserved)], ['Inheritance tax on one child’s share', kr(tax)]] : [],
       // Montants indexés (prisbasbelopp, G, seuils danois) : l'écran dit jusqu'à quand ils valent.
       note: [note, p === 'se' ? valable(l, PP.se.prisbasbelopp) : p === 'no' ? valable(l, PP.no.G) : p === 'dk' ? valable(l, PP.dk.arv.suppleringsarv) : ''].filter(Boolean).join(' '), sources: src,
+      ensuite: FORSTE[p](l),
       go: [`All ${PAYS[p].nomEn} calculators →`, `/en/#${PAYS[p].segmentEn}`],
     };
   },

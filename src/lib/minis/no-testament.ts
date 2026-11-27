@@ -1,12 +1,14 @@
 import { pliktdel } from '../engine/no';
 import P from '../../data/pays-no.json';
-import { T, EX, money, exemple, amt, N4, num, valable } from './_kit';
+import { T, EX, money, amt, N4, num, valable } from './_kit';
 import { BUILD_TODAY } from '../today';
 import type { MiniSpec } from '../mini-types';
 const kr = money('no');
 export default (l: string): MiniSpec => ({
   title: T(l, 'Pliktdel og fri del', 'Reserved share and free part'),
-  cta: '', exemple: () => exemple(l),
+  cta: '', exemple: T(l, `Eksempel: du har ${EX.no.children} barn og en nettoformue på ${kr(EX.no.estate, l)}`, `Example: you have ${EX.no.children} children and a net estate of ${kr(EX.no.estate, l)}`),
+  // domstol.no : vitner (« Testamentsvitnene må være minst 18 år … ») et oppbevaring i tingretten mot engangsgebyr (reports/sources-brut/no/domstol-testament-opprette.txt, domstol-testament-oppbevare.txt).
+  ensuite: { texte: T(l, `Skriv testamentet og skriv under mens ${P.arv.testamentsvitner} vitner over 18 år er til stede; de kan ikke være gift eller samboer med eller i nær slekt med en arving. Du kan oppbevare originalen i tingretten mot et engangsgebyr.`, `Write the will and sign it while ${P.arv.testamentsvitner} witnesses aged 18 or over are present; they cannot be married to, cohabiting with or closely related to an heir. You can store the original at the district court for a one-off fee.`), lien: [T(l, 'Oppbevare testamentet i tingretten (domstol.no) →', 'Storing a will at the district court (domstol.no, in Norwegian) →'), P.sources.domstolOppbevaring.url] },
   inputs: [
     amt('no', 'formue', T(l, 'Nettoformuen din', 'Your net estate'), EX.no.estate, { remember: 'nec-no-formue' }),
     { id: 'barn', label: T(l, 'Antall barn', 'Number of children'), def: EX.no.children, options: N4(l) },

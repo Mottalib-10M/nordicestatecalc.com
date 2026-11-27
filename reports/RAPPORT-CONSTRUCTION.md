@@ -1,4 +1,32 @@
-# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : test naïf tour 01 NON VALIDÉ (6,3 / 6,3 / 7,3), en attente de l'éditeur
+# Rapport de construction — nordicestatecalc.com (site n° 28) — ÉTAT : correctif D porté, test naïf tour 02 VALIDÉ (7,67 / 7,67 / 7,67), 2026-11-27
+
+## Portage du correctif D (2026-11-27) — ce qui suit prime sur tout le reste
+
+- Fusion trois voies (base banc-D 6bc88c2, trame _trame 386eb58) : composants, mini-etat/types, libellés, format,
+  NumberField, Exemple.astro, scripts (check-charte, check-reste-autre-site, onglet-neuf, check-motcle…), tests 27/11 ;
+  `data-choix="<champ>-<valeur>"` du site gardé ; `getSpec` mis en cache ; check:statique + charte + reste-autre-site +
+  relever-statique. Commits c2d1839 → 0f6696b.
+- Site : lien de langue visible en haut des 5 accueils (`data-langues`) ; champ `exemple` des pages rendu dans
+  `<Exemple>` (replié à la 1re saisie) ; dates d'exemple au jour du lecteur (`dateExemple` dans `dateIn`) ; plus aucune
+  date « si c'était aujourd'hui » dans les textes (une seule source : l'outil, ex. perukirja) ; 37 outils avec étape
+  suivante tirée de `reports/sources-brut/` (ou `sansEnsuite` + étape par réponse pour les outils d'accueil et
+  nordic-compare) ; exemples propres aux outils (plus de décès sur divorce / couple / procuration) ; verdicts en
+  `reponse` ; champs `decisif` ; questions décisives avant les dates ; 15 chapeaux « Terme : » réécrits (check-motcle).
+- `npm run build`, tsc 0, vitest 293/293, `check:statique` EXIT 0. Passage `check-puis-captures.sh` (un départ par langue,
+  `--neuf=sv-SE/da-DK/fi-FI`) EXIT 0, 0 erreur JS, 84 images. Vu : valeurs tapées, bon résultat, exemple replié,
+  étape suivante visible, boutons enfoncés, lien de langue sur l'accueil da.
+- Tour 02 (`reports/test-naif-2026-11-27-tour02`) : 7/8/8, 8/7/8, 8/8/7 ; `check-test-naif.py` 0 défaut. Aucune
+  correction après le tour. Reproches restants : voir synthese.md.
+- Doutes de droit notés par les sous-agents : DK accueil « 15 % af børnenes arv over bundfradraget » (le bundfradrag
+  porte sur le bo) ; FI avioehto « au plus tôt un mois avant le mariage » (DVV : envoi ≤ 1 mois avant, enregistrement
+  au mariage) ; DK skifteportal (18.11.2026) non lu, non décrit.
+- Défauts de factory : (1) captures.mjs ne capture le menu qu'une fois, dans la langue du 1er `--neuf`, et decoupe.py le
+  met dans tous les lots (menu suédois donné aux testeurs da/fi) ; (2) un parcours qui commence par `--neuf` n'a pas de
+  pages « communes » : lot = son cas + menu (« 0 page(s) ») ; (3) `choixPresse` : une année d'exemple en boutons n'est
+  pas enfoncée et « Exempel: 2026 » fait croire à un champ vide (testeur 2) ; (4) check-motcle porté = 15 chapeaux à
+  réécrire (attendu, ETAT-D2).
+
+## Phase de test du 26/11 (historique)
 
 Idée n° 28 de `reports/niches-2026-11-25/SYNTHESE-IDEES.md` : succession, procuration, divorce, SE NO DK FI, langues locales + anglais.
 Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nordicinheritance.com, nordicfamilycalc.com ; rien acheté).

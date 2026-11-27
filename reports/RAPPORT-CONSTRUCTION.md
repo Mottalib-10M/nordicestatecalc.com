@@ -1,4 +1,4 @@
-# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : captures OK (2026-11-27), testeurs à lancer
+# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : test naïf tour 01 NON VALIDÉ (6,3 / 6,3 / 7,3), en attente de l'éditeur
 
 Idée n° 28 de `reports/niches-2026-11-25/SYNTHESE-IDEES.md` : succession, procuration, divorce, SE NO DK FI, langues locales + anglais.
 Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nordicinheritance.com, nordicfamilycalc.com ; rien acheté).
@@ -13,9 +13,12 @@ Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nord
   accueil et menu : écrans corrects, haut de page avec valeurs tapées.
 - Charte : capture de l'accueil à 390 px gardée pour l'éditeur : `reports/charte-accueil-390px.png` (non modifiée).
 - `version.txt` = ea5be60.
-- **Testeurs NON passés** : les trois agents (Annika 45 ans Örebro cas 14 ; Mads 24 ans København cas 15 ; Pirjo 61 ans
-  Kuopio cas 16, modèle opus) ont été refusés au lancement (limite de 20 sous-agents simultanés de la session). Reste à faire :
-  lancer ces trois testeurs avec `PROMPT-TESTEURS-MODELE.md` sur ce dossier, `synthese.md`, puis `check-test-naif.py`.
+- **Tour 01 passé (un seul tour, consigne de l'éditeur) : NON VALIDÉ.** Testeurs opus lancés un par un. Notes C/F/U :
+  Annika 45 ans sv 7/7/7 ; Mads 24 ans da 6/6/7 ; Pirjo 61 ans fi 6/6/8 → moyennes 6,3 / 6,3 / 7,3 (aucune note < 6,
+  mais Clarté et Facilité < 7). `check-test-naif.py` : 2 défauts. Reproches principaux : arrivée sur l'accueil suédois
+  depuis Google da/fi (langues seulement dans ☰) ; bandeau « Eksempel » resté au-dessus du résultat et dates « si le décès
+  avait lieu aujourd'hui » contraires au résultat du cas (perukirja) ; aucune étape suivante sous les résultats.
+  Détail et décisions : `reports/test-naif-2026-11-26-tour01/synthese.md`. Aucune correction faite : l'éditeur décide.
 
 ## Relecture du 2026-11-26 (avant la phase de test) — ce qui suit prime sur les sections plus bas
 

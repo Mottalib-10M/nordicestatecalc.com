@@ -1,0 +1,31 @@
+01 / → /sv/
+02 menu ☰ ouvert (rubriques dépliées)
+01 même page, replis ouverts (« 01-accueil-replis-… »)
+03 /sv/arvskifte/
+03 même page, replis ouverts (« 03-sv-arvskifte-replis-… »)
+04 /sv/bouppteckning/
+04 même page, replis ouverts (« 04-sv-bouppteckning-replis-… »)
+05 /sv/om-oss/
+06 /da/
+06 même page, replis ouverts (« 06-da-replis-… »)
+07 /da/skilsmisse/
+07 même page, replis ouverts (« 07-da-skilsmisse-replis-… »)
+08 /da/arveafgift/
+08 même page, replis ouverts (« 08-da-arveafgift-replis-… »)
+09 /da/kontakt-og-om-os/
+10 /fi/
+10 même page, replis ouverts (« 10-fi-replis-… »)
+11 /fi/perukirja/
+11 même page, replis ouverts (« 11-fi-perukirja-replis-… »)
+12 /fi/perinto/
+12 même page, replis ouverts (« 12-fi-perinto-replis-… »)
+13 /fi/tietoa/
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+14 /sv/arvskifte/ (gestes : taper=#outil-se-arvskifte-kvar=1400000 · choisir=#outil-se-arvskifte-gift=0 · choisir=#outil-se-arvskifte-barn=3)
+14 même page, replis ouverts (« 14-sv-arvskifte-1400000-0-3-replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+15 /da/skilsmisse/ (gestes : cliquer=[data-choix=enige-1] · cliquer=[data-choix=vf-2])
+15 même page, replis ouverts (« 15-da-skilsmisse-enige-1-vf-2--replis-… »)
+-- téléphone neuf : mémoire vide, les gestes qui suivent sont tapés de zéro
+16 /fi/perukirja/ (gestes : taper=#outil-fi-perukirja-dag=9 · choisir=#outil-fi-perukirja-m=10)
+16 même page, replis ouverts (« 16-fi-perukirja-9-10-replis-… »)

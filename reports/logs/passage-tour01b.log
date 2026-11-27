@@ -1,0 +1,10 @@
+--sans-statique : aucun statique vert relevé sur ce code exact, relancé
+1/3 check:statique → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/logs/nordicestatecalc.com-statique-2026-11-26T23-27-35.log
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/logs/nordicestatecalc.com-navigateur-2026-11-27T00-14-15.log
+port libre : 50276
+3/3 captures → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/logs/nordicestatecalc.com-captures-2026-11-27T00-14-15.log
+captures : /sv/ → /sv/, déjà capturée : ignorée
+découpe : pages coupées au plafond : 01-accueil-replis, 03-sv-arvskifte-replis, 04-sv-bouppteckning-replis, 06-da-replis, 07-da-skilsmisse-replis, 08-da-arveafgift-replis, 10-fi-replis, 11-fi-perukirja-replis, 12-fi-perinto-replis, 14-sv-arvskifte-1400000-0-3-replis, 15-da-skilsmisse-enige-1-vf-2--replis, 16-fi-perukirja-9-10-replis
+découpe : 117 image(s), 0 vide(s) retirée(s)
+captures : 31 écran(s) de départ dans /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/test-naif-2026-11-26-tour01/captures · sv-SE Europe/Stockholm · erreurs JS : 0
+EXIT 0

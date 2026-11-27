@@ -1,0 +1,25 @@
+--sans-statique : aucun statique vert relevé sur ce code exact, relancé
+1/3 check:statique → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/logs/nordicestatecalc.com-statique-2026-11-26T22-41-13.log
+2/3 check:navigateur (sous verrou) → /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/reports/logs/nordicestatecalc.com-navigateur-2026-11-26T23-17-54.log
+  /en/finland/estate-of-a-deceased/ — p « Say whether the deceased left a spouse, children or a residu » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/finland/estate-power-of-attorney/ — h1 « Power of attorney for a Finnish estate (kuolinpesän valtakir » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/finland/estate-power-of-attorney/ — p « Power of attorney for an estate in Finland: give the number  » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/finland/inheritance/ — h1 « Inheritance in Finland: who gets what (perintö)? » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/finland/inheritance/ — p « Inheritance in Finland: enter the value of the deceased’s es » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/finland/prenuptial-agreement/ — h1 « Prenuptial agreement in Finland (avioehto): what does it cha » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/finland/prenuptial-agreement/ — p « Prenuptial agreement in Finland: enter each spouse’s assets  » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/finland/property-division/ — h1 « Property division in Finland (ositus): how much equalisation » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/finland/property-division/ — p « Property division in Finland: enter each spouse’s property a » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/finland/will-forced-share/ — h1 « A will in Finland: how much can you decide? » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/finland/will-forced-share/ — p « Wills in Finland: enter the value of your estate and the num » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/norway/divorce/ — h1 « Divorce in Norway: when can you be divorced? » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/norway/divorce/ — p « Enter the date of the separation or of the day you stopped l » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/norway/inheritance-tax/ — h1 « Inheritance tax in Norway: what do you pay when you inherit  » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/norway/inheritance-tax/ — p « There is no inheritance tax in Norway, but a gain may be tax » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/norway/inheritance/ — h1 « Inheritance in Norway: who gets what (arv)? » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/norway/inheritance/ — p « Enter the deceased’s net estate and who survives. The calcul » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  /en/norway/lasting-power-of-attorney/ — h1 « Lasting power of attorney in Norway (fremtidsfullmakt): is i » : 1:1 < 3 (rgb(255, 255, 255) sur rgb(255, 255, 255), 38 px) [text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight ]
+  /en/norway/lasting-power-of-attorney/ — p « Answer four questions about how the lasting power of attorne » : 1:1 < 4.5 (rgb(255, 255, 255) sur rgb(255, 255, 255), 19 px) [mt-2 text-base text-navy-700 sm:text-lg]
+  … et 82 de plus
+check:navigateur en échec : pas de captures
+EXIT 1

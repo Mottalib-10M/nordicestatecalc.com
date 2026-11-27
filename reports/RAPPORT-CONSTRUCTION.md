@@ -1,7 +1,21 @@
-# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : CONSTRUIT ET RELU (2026-11-26), prêt pour la phase de test
+# Rapport de construction — nordicestatecalc.com (site n° 28, 2026-11-26) — ÉTAT : captures OK (2026-11-27), testeurs à lancer
 
 Idée n° 28 de `reports/niches-2026-11-25/SYNTHESE-IDEES.md` : succession, procuration, divorce, SE NO DK FI, langues locales + anglais.
 Domaines : `reports/DOMAINES.md` (préféré **nordicestatecalc.com**, puis nordicinheritance.com, nordicfamilycalc.com ; rien acheté).
+
+## Phase de test — état au 2026-11-27 (reprise) — ce qui suit prime sur tout le reste
+
+- Correctif C porté (511a5fc), bandeau H1 (ea5be60). Passage `check-puis-captures.sh` du 27/11 00:14 : **EXIT 0**
+  (check-layout, url-propre, premier-écran, nombres, contraste, saisie à 0 ; 0 erreur JS), lancé après le correctif
+  `captures.mjs` a9fa674, sur le code commité ea5be60 (aucun changement de `src/` depuis) : captures **non refaites**.
+  117 images (découpe faite), `reports/test-naif-2026-11-26-tour01/captures/`. Relu : cas 14 (sv, 466 667 kr par enfant),
+  15 (da, « uden ventetid og uden separation », 875 kr, « gælder til og med 31. december 2026 »), 16 (fi, 9. tammikuuta 2027),
+  accueil et menu : écrans corrects, haut de page avec valeurs tapées.
+- Charte : capture de l'accueil à 390 px gardée pour l'éditeur : `reports/charte-accueil-390px.png` (non modifiée).
+- `version.txt` = ea5be60.
+- **Testeurs NON passés** : les trois agents (Annika 45 ans Örebro cas 14 ; Mads 24 ans København cas 15 ; Pirjo 61 ans
+  Kuopio cas 16, modèle opus) ont été refusés au lancement (limite de 20 sous-agents simultanés de la session). Reste à faire :
+  lancer ces trois testeurs avec `PROMPT-TESTEURS-MODELE.md` sur ce dossier, `synthese.md`, puis `check-test-naif.py`.
 
 ## Relecture du 2026-11-26 (avant la phase de test) — ce qui suit prime sur les sections plus bas
 

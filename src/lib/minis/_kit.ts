@@ -45,13 +45,13 @@ const AUCUN: Record<string, string> = { sv: 'Inga', nb: 'Ingen', da: 'Ingen', fi
 export const N4 = (l: string) => [0, 1, 2, 3, 4].map((n) => ({ value: String(n), label: n ? String(n) : (AUCUN[l] ?? AUCUN.en) }));
 const DATE: Record<string, [string, string]> = { sv: ['Månad', 'År'], nb: ['Måned', 'År'], da: ['Måned', 'År'], fi: ['Kuukausi', 'Vuosi'], en: ['Month', 'Year'] };
 const tag = (l: string) => LANG_TAGS[l as keyof typeof LANG_TAGS] ?? 'en-GB';
-// Date d'exemple : le jour du build (année, mois, jour), pour que l'exemple ne vieillisse pas.
+// Date d'exemple : le jour du build dans le HTML, puis le jour du lecteur après hydratation (`dateExemple`, trame 27/11).
 const AUJ = BUILD_TODAY.split('-').map(Number) as [number, number, number];
 /** Trois champs pour une date (jour, mois, année) ; `isoV(v)` rend AAAA-MM-JJ (jour ramené à la fin du mois). */
 export const dateIn = (l: string, jour: string, annees: [number, number] = [AUJ[0] - 4, AUJ[0] + 1]): MiniInput[] => [
-  { id: 'dag', label: jour, def: AUJ[2], max: 31 },
-  { id: 'm', label: (DATE[l] ?? DATE.en)[0], def: AUJ[1], options: Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: new Intl.DateTimeFormat(tag(l), { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, i, 1))) })) },
-  { id: 'a', label: (DATE[l] ?? DATE.en)[1], def: AUJ[0], options: Array.from({ length: annees[1] - annees[0] + 1 }, (_, i) => ({ value: String(annees[0] + i), label: String(annees[0] + i) })) },
+  { id: 'dag', label: jour, def: AUJ[2], max: 31, dateExemple: { joursAvant: 0, partie: 'j' } },
+  { id: 'm', label: (DATE[l] ?? DATE.en)[0], def: AUJ[1], dateExemple: { joursAvant: 0, partie: 'm' }, options: Array.from({ length: 12 }, (_, i) => ({ value: String(i + 1), label: new Intl.DateTimeFormat(tag(l), { month: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2026, i, 1))) })) },
+  { id: 'a', label: (DATE[l] ?? DATE.en)[1], def: AUJ[0], dateExemple: { joursAvant: 0, partie: 'a' }, options: Array.from({ length: annees[1] - annees[0] + 1 }, (_, i) => ({ value: String(annees[0] + i), label: String(annees[0] + i) })) },
 ];
 export const isoV = (v: Record<string, number>) => { const fin = new Date(Date.UTC(v.a, v.m, 0)).getUTCDate(); return `${v.a}-${String(v.m).padStart(2, '0')}-${String(Math.min(fin, Math.max(1, Math.round(v.dag) || 1))).padStart(2, '0')}`; };
 /** Champ montant dans la monnaie du pays. */

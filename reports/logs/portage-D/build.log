@@ -1,0 +1,125 @@
+
+> nordicestatecalc.com@0.1.0 build
+> astro build && node scripts/typo-nbsp.mjs && python3 scripts/check-snippets.py dist
+
+11:03:04 [types] Generated 21ms
+11:03:04 [build] output: "static"
+11:03:04 [build] mode: "static"
+11:03:04 [build] directory: /Users/mottalib/Documents/GitHub/a-publier/Mottalib-10M/nordicestatecalc.com/dist/
+11:03:04 [build] Collecting build info...
+11:03:04 [build] ✓ Completed in 37ms.
+11:03:04 [build] Building static entrypoints...
+11:03:06 [vite] ✓ built in 1.98s
+11:03:07 [vite] ✓ built in 758ms
+11:03:07 [build] Rearranging server assets...
+
+ generating static routes 
+11:03:07   ├─ /404.html (+13ms) 
+11:03:07   ├─ /embed/inheritance/index.html (+21ms) 
+11:03:07   ├─ /en/widget/index.html (+8ms) 
+11:03:07   ├─ /en/about/index.html (+7ms) 
+11:03:07   ├─ /sv/om-oss/index.html (+6ms) 
+11:03:07   ├─ /nb/om-oss/index.html (+5ms) 
+11:03:07   ├─ /da/kontakt-og-om-os/index.html (+6ms) 
+11:03:07   ├─ /fi/tietoa/index.html (+5ms) 
+11:03:07   ├─ /en/method/index.html (+6ms) 
+11:03:07   ├─ /sv/metoder/index.html (+6ms) 
+11:03:07   ├─ /nb/metode/index.html (+5ms) 
+11:03:07   ├─ /da/metode/index.html (+4ms) 
+11:03:07   ├─ /fi/laskentatapa/index.html (+4ms) 
+11:03:07   ├─ /en/legal-notice/index.html (+3ms) 
+11:03:07   ├─ /sv/villkor/index.html (+2ms) 
+11:03:07   ├─ /nb/vilkar/index.html (+2ms) 
+11:03:07   ├─ /da/vilkaar/index.html (+2ms) 
+11:03:07   ├─ /fi/kayttoehdot/index.html (+2ms) 
+11:03:07   ├─ /en/privacy/index.html (+2ms) 
+11:03:07   ├─ /sv/integritetspolicy/index.html (+1ms) 
+11:03:07   ├─ /nb/personvern/index.html (+1ms) 
+11:03:07   ├─ /da/privatliv/index.html (+2ms) 
+11:03:07   ├─ /fi/tietosuoja/index.html (+1ms) 
+11:03:07   ├─ /en/cookies/index.html (+2ms) 
+11:03:07   ├─ /sv/cookies/index.html (+3ms) 
+11:03:07   ├─ /nb/informasjonskapsler/index.html (+1ms) 
+11:03:07   ├─ /da/cookies/index.html (+1ms) 
+11:03:07   ├─ /fi/evasteet/index.html (+1ms) 
+11:03:07   ├─ /en/index.html (+14ms) 
+11:03:07   ├─ /sv/index.html (+6ms) 
+11:03:07   ├─ /nb/index.html (+4ms) 
+11:03:07   ├─ /da/index.html (+6ms) 
+11:03:07   ├─ /fi/index.html (+5ms) 
+11:03:07   ├─ /da/doedsbo/index.html (+7ms) 
+11:03:07   ├─ /en/denmark/estate-administration/index.html (+6ms) 
+11:03:07   ├─ /fi/perukirja/index.html (+6ms) 
+11:03:07   ├─ /en/finland/estate-inventory/index.html (+6ms) 
+11:03:07   ├─ /nb/arv/index.html (+4ms) 
+11:03:07   ├─ /en/norway/inheritance/index.html (+4ms) 
+11:03:07   ├─ /sv/bouppteckning/index.html (+5ms) 
+11:03:07   ├─ /en/sweden/estate-inventory/index.html (+4ms) 
+11:03:07   ├─ /da/arv/index.html (+3ms) 
+11:03:07   ├─ /en/denmark/inheritance/index.html (+3ms) 
+11:03:07   ├─ /fi/kuolinpesa/index.html (+4ms) 
+11:03:07   ├─ /en/finland/estate-of-a-deceased/index.html (+3ms) 
+11:03:07   ├─ /nb/uskiftet-bo/index.html (+4ms) 
+11:03:07   ├─ /en/norway/undivided-estate/index.html (+3ms) 
+11:03:07   ├─ /sv/dodsbo/index.html (+2ms) 
+11:03:07   ├─ /en/sweden/estate-of-a-deceased/index.html (+3ms) 
+11:03:07   ├─ /da/uskiftet-bo/index.html (+3ms) 
+11:03:07   ├─ /en/denmark/undivided-estate/index.html (+3ms) 
+11:03:07   ├─ /sv/arvskifte/index.html (+3ms) 
+11:03:07   ├─ /en/sweden/estate-distribution/index.html (+4ms) 
+11:03:07   ├─ /da/testamente/index.html (+3ms) 
+11:03:07   ├─ /en/denmark/will-forced-share/index.html (+3ms) 
+11:03:07   ├─ /fi/perinto/index.html (+4ms) 
+11:03:08   ├─ /en/finland/inheritance/index.html (+4ms) 
+11:03:08   ├─ /nb/testament/index.html (+3ms) 
+11:03:08   ├─ /en/norway/will-forced-share/index.html (+3ms) 
+11:03:08   ├─ /sv/testamente/index.html (+2ms) 
+11:03:08   ├─ /en/sweden/will-forced-share/index.html (+3ms) 
+11:03:08   ├─ /da/arveafgift/index.html (+5ms) 
+11:03:08   ├─ /en/denmark/inheritance-tax/index.html (+4ms) 
+11:03:08   ├─ /fi/testamentti/index.html (+5ms) 
+11:03:08   ├─ /en/finland/will-forced-share/index.html (+7ms) 
+11:03:08   ├─ /nb/arveavgift/index.html (+5ms) 
+11:03:08   ├─ /en/norway/inheritance-tax/index.html (+6ms) 
+11:03:08   ├─ /sv/arvsskatt/index.html (+4ms) 
+11:03:08   ├─ /en/sweden/inheritance-tax/index.html (+4ms) 
+11:03:08   ├─ /sv/gavobrev/index.html (+8ms) 
+11:03:08   ├─ /en/sweden/gift-deed/index.html (+5ms) 
+11:03:08   ├─ /da/aegtepagt/index.html (+5ms) 
+11:03:08   ├─ /en/denmark/marital-agreement/index.html (+5ms) 
+11:03:08   ├─ /fi/avioehto/index.html (+6ms) 
+11:03:08   ├─ /en/finland/prenuptial-agreement/index.html (+6ms) 
+11:03:08   ├─ /nb/ektepakt/index.html (+4ms) 
+11:03:08   ├─ /en/norway/marital-agreement/index.html (+5ms) 
+11:03:08   ├─ /sv/skilsmassa/index.html (+8ms) 
+11:03:08   ├─ /en/sweden/divorce/index.html (+8ms) 
+11:03:08   ├─ /da/skilsmisse/index.html (+4ms) 
+11:03:08   ├─ /en/denmark/divorce/index.html (+5ms) 
+11:03:08   ├─ /fi/ositus/index.html (+4ms) 
+11:03:08   ├─ /en/finland/property-division/index.html (+4ms) 
+11:03:08   ├─ /nb/skilsmisse/index.html (+3ms) 
+11:03:08   ├─ /en/norway/divorce/index.html (+3ms) 
+11:03:08   ├─ /sv/bodelning/index.html (+3ms) 
+11:03:08   ├─ /en/sweden/property-division/index.html (+2ms) 
+11:03:08   ├─ /fi/avioero/index.html (+4ms) 
+11:03:08   ├─ /en/finland/divorce/index.html (+4ms) 
+11:03:08   ├─ /sv/aktenskapsforord/index.html (+3ms) 
+11:03:08   ├─ /en/sweden/prenuptial-agreement/index.html (+3ms) 
+11:03:08   ├─ /sv/samboavtal/index.html (+2ms) 
+11:03:08   ├─ /en/sweden/cohabitation-agreement/index.html (+3ms) 
+11:03:08   ├─ /da/fremtidsfuldmagt/index.html (+2ms) 
+11:03:08   ├─ /en/denmark/lasting-power-of-attorney/index.html (+4ms) 
+11:03:08   ├─ /fi/valtakirja-kuolinpesa/index.html (+3ms) 
+11:03:08   ├─ /en/finland/estate-power-of-attorney/index.html (+3ms) 
+11:03:08   ├─ /nb/fremtidsfullmakt/index.html (+2ms) 
+11:03:08   ├─ /en/norway/lasting-power-of-attorney/index.html (+3ms) 
+11:03:08   ├─ /index.html (+7ms) 
+11:03:08 ✓ Completed in 487ms.
+
+11:03:08 [build] ✓ Completed in 3.27s.
+11:03:08 [@astrojs/sitemap] `sitemap-index.xml` created at `dist`
+11:03:08 [build] 100 page(s) built in 3.36s
+11:03:08 [build] Complete!
+typo-nbsp: 0 espace(s) rendue(s) insécable(s) dans 18 page(s)
+typo-nbsp: 24 tiret(s) cadratin remplacé(s) par une virgule
+check-snippets : 81 pages indexables, titres 50-60, descriptions 150-160, ordre des mots et unicite conformes

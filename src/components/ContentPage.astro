@@ -7,6 +7,7 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import MiniSim from './calc/MiniSim';
 import Clamp from './Clamp.astro';
+import Exemple from './Exemple.astro';
 import { route, ROUTES, type Locale } from '../i18n/routes';
 import { label } from '../i18n/nav';
 import { t } from '../i18n/ui';
@@ -31,6 +32,7 @@ const jsonLd = [articleSchema({ title: x.h1, description: x.description, path, l
 if (faqs.length) jsonLd.push(faqSchema(faqs, lang));
 const related = page.related.filter((id) => ROUTES.some((r) => r.id === id)).map((id) => { const p = pageById(id); return { href: route(id, lang), name: label(id, lang), description: (p && texte(p, lang)?.card) ?? '' }; });
 const sources = page.sources.map((k) => ({ name: PP[page.pays].sources[k].label[lang] ?? PP[page.pays].sources[k].label.en, url: PP[page.pays].sources[k].url }));
+const ex = x.exemple?.(H);
 const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[^>]+>/g, '');
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} related={related} sources={sources} breadcrumbs={[{ label: crumb }]}>
@@ -43,6 +45,7 @@ const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[
       <div id="outil" data-outil class="scroll-mt-24"><MiniSim client:load kind={page.mini} lang={lang} idPrefix="outil" defaults={page.outil} /></div>
     </div>
     <Clamp text={resume} lang={lang} id={`clamp-${page.id}`} sentences={2} class="mb-3 mt-6" />
+    {ex && <Exemple lang={lang} titre={ex.titre} kind={page.mini}><Fragment set:html={ex.texte} /></Exemple>}
     <p class="mb-4 text-sm text-navy-700">{ui.publishedBy} <a href={route('about', lang)} class="underline hover:text-navy-900">{AUTHOR_NAME}</a>{ui.independent} · <a href={route('editorial', lang)} class="underline hover:text-navy-900">{ui.editorialPolicy}</a> · <a href={route('method', lang)} class="underline hover:text-navy-900">{label('method', lang)}</a></p>
   </article>
   <Fragment slot="fond">

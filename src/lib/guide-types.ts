@@ -53,6 +53,9 @@ export interface PageText {
   faqs: (h: Helpers) => FAQ[];
   /** Texte de fond (replié dans <Fond>) ; `<!--mini:kind-->` insère un second mini-outil. */
   body: (h: Helpers) => string;
+  /** Exemple chiffré PROPRE à la page (trame 2026-11-27) : sous l'outil, dans <Exemple>, replié dès la 1re saisie.
+   *  Jamais de date calculée « si c'était aujourd'hui » ici ni dans `resume` : les dates n'ont qu'une source, l'outil. */
+  exemple?: (h: Helpers) => { titre: string; texte: string };
 }
 
 export interface PageDef {

@@ -3,6 +3,8 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import MiniSim from './calc/MiniSim';
 import Clamp from './Clamp.astro';
+import Exemple from './Exemple.astro';
+import { LOCALES } from '../i18n/routes';
 import { route, type Locale } from '../i18n/routes';
 import { navCategories, navDirect, label, parPays } from '../i18n/nav';
 import { t } from '../i18n/ui';
@@ -24,10 +26,18 @@ const srcDe = (k: string) => { const [p, c] = k.includes(':') ? (k.split(':') as
 const sources = home.sources.map((k) => ({ name: srcDe(k).label[lang] ?? srcDe(k).label.en, url: srcDe(k).url }));
 const jsonLd = [websiteSchema(lang), organizationSchema(lang), webPageSchema({ name: x.h1, description: x.description, path, lang }), webApplicationSchema({ name: x.h1, description: x.description, path, lang }), faqSchema(faqs, lang)];
 const cats: Array<{ label: string; sub?: string; links: Array<{ href: string; label: string }>; id?: string }> = lang === 'en' ? parPays(true) : [...navCategories(lang), ...navDirect(lang).map((l) => ({ label: l.label, sub: '', links: [l] }))];
+const ex = x.exemple?.(H);
+// Testeurs du 26/11 : venus de Google en danois ou finnois, ils ne voyaient pas les autres langues (cachées dans ☰).
+const NOM_LANGUE: Record<string, string> = { sv: 'Svenska', nb: 'Norsk', da: 'Dansk', fi: 'Suomi', en: 'English' };
 const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[^>]+>/g, '');
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={faqs} sources={sources}>
   <div class="hero">
+    <nav aria-label={({ sv: "Språk", nb: "Språk", da: "Sprog", fi: "Kieli", en: "Language" } as Record<string, string>)[lang]} data-langues class="mb-3 flex flex-wrap gap-2 text-sm">
+      {LOCALES.map((l) => l === lang
+        ? <span aria-current="page" class="rounded-lg bg-navy-900 px-3 py-1.5 font-semibold text-white">{NOM_LANGUE[l]}</span>
+        : <a href={route('home', l)} hreflang={l} lang={l} class="rounded-lg border border-navy-300 px-3 py-1.5 font-medium text-navy-900 underline-offset-2 hover:underline">{NOM_LANGUE[l]}</a>)}
+    </nav>
     <header class="mb-4">
       <h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
       <p class="mt-2 text-base text-navy-700 sm:text-lg">{intro}</p>
@@ -35,6 +45,7 @@ const intro = (typeof x.intro === 'function' ? x.intro(H) : x.intro).replace(/<[
     <div id="outil" data-outil class="scroll-mt-24"><MiniSim client:load kind={home.mini} lang={lang} idPrefix="accueil" defaults={home.outil} /></div>
   </div>
   <Clamp text={resume} lang={lang} id="clamp-home" sentences={2} class="mt-6" />
+  {ex && <Exemple lang={lang} titre={ex.titre} kind={home.mini}><Fragment set:html={ex.texte} /></Exemple>}
   <p class="mt-3 text-sm text-navy-700">{ui.publishedBy} <a href={route('about', lang)} class="underline">{AUTHOR_NAME}</a>{ui.independent} · <a href={route('method', lang)} class="underline">{label('method', lang)}</a></p>
   {x.avant && <section class="prose prose-slate mt-8 max-w-none"><Fragment set:html={x.avant(H)} /></section>}
   {/* Les pages du pays (ou des quatre pays en anglais) : un article par rubrique, titre et liens ; ancres par pays. */}

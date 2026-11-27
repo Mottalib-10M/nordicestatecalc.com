@@ -11,6 +11,18 @@ trois testeurs, qui lisent la langue du passage.
 - Commande d'un passage (sous le verrou, après les contrôles navigateur) :
   `bash ~/Documents/GitHub/_trame/test-naif/check-puis-captures.sh <site> 6528 <site>/reports/test-naif-AAAA-MM-JJ-<langue>/captures --langue=<…> --site=nordicestatecalc.com <chemins et cas ci-dessous>`
 
+## Mise à jour du 2026-11-27 (portage du correctif D) — prime sur les gestes plus bas
+
+- Toute question à 5 options au plus est un bouton, même réglée d'avance (marié, nombre d'enfants 0-4, année
+  d'une liste de 2 ans) : `cliquer=[data-choix=<champ>-<valeur>]`, plus `choisir=` (seuls le mois et une liste d'années
+  de 6 restent des `<select>`). Ex. arvskifte : `cliquer=[data-choix=gift-0]|cliquer=[data-choix=barn-3]`.
+- Chaque persona arrive sur SA page dans SA langue (`--neuf=sv-SE`, `--neuf=da-DK`, `--neuf=fi-FI`), sans passer par
+  l'accueil suédois ; puis l'accueil de sa langue (lien de langue visible en haut) et une page voisine.
+- Tour 02 (3 testeurs) :
+  `--neuf=sv-SE '/sv/arvskifte/|taper=#outil-se-arvskifte-kvar=1400000|cliquer=[data-choix=gift-0]|cliquer=[data-choix=barn-3]' /sv/ /sv/bouppteckning/`
+  `--neuf=da-DK '/da/skilsmisse/|cliquer=[data-choix=enige-1]|cliquer=[data-choix=vf-2]' /da/ /da/aegtepagt/`
+  `--neuf=fi-FI '/fi/perukirja/|taper=#outil-fi-perukirja-dag=9|choisir=#outil-fi-perukirja-m=10' /fi/ /fi/perinto/`
+
 ## Les gestes (lus dans le HTML du build)
 
 - Champ montant ou jour : `taper=#outil-<outil>-<champ>=<valeur>` (sur l'accueil le préfixe est `accueil` : `#accueil-nordic-compare-estate`).

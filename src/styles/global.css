@@ -196,3 +196,8 @@ main :is(p, li, td, .prose) a { text-underline-offset: 5px; }
 .skip-link:not(:focus), a[href="#main-content"]:not(:focus), a[href="#main"]:not(:focus) { position: absolute; width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 /* liens du bandeau : blancs (la règle des liens soulignés du contenu les rendait bleus sur le bandeau) */
 main header[class^="mb-"] :is(.prose, p, li, td) a:not([class*="bg-"]) { color: #fff; }
+/* 2026-11-29 (check-rendu 12, MASTERFACTORY §10.3) : fil d'Ariane dans le bandeau du titre, aucune bande blanche sous l'en-tête. */
+main:has(:is(.hero, .heros, .hero-band, .bandeau, [data-hero])) > [data-fil] { background: #BA0C2F; border-image: conic-gradient(#BA0C2F 0 0) fill 0 / 0 / 0 100vmax 2px; position: relative; z-index: 1; padding-bottom: .25rem; }
+main:has(:is(.hero, .heros, .hero-band, .bandeau, [data-hero])) > [data-fil] :is(nav, ol, li, a, span, p, time) { color: #fff !important; }
+main:has(:is(.hero, .heros, .hero-band, .bandeau, [data-hero])) > [data-fil] + div, main:has(:is(.hero, .heros, .hero-band, .bandeau, [data-hero])) > [data-fil] + div > article:first-child > :is(.hero, .heros, .hero-band, .bandeau, [data-hero]):first-child { padding-top: 0 !important; margin-top: 0 !important; }
+main > [data-fil] + :is(.hero, .heros, .hero-band, .bandeau, [data-hero]) { margin-top: 0 !important; }

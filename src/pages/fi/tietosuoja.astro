@@ -11,8 +11,8 @@ const description = GA4_ID ? 'Kävijämittaus Google Analyticsilla ja evästeill
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Tietosuoja' }]} showAuthor={false}>
-  <div class="prose prose-slate max-w-none">
-    <h1>Tietosuojaseloste</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Tietosuojaseloste</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     <p>Tällä sivulla kuvataan {SITE_URL}-sivuston käyttöön liittyvä henkilötietojen käsittely tietosuoja-asetuksen (EU) 2016/679 (GDPR) 12–14 artiklan ja tietosuojalain (1050/2018) mukaisesti.</p>
     <h2>1. Rekisterinpitäjä</h2>
     <LegalIdentity lang={lang} />

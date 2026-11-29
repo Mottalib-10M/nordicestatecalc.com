@@ -21,8 +21,8 @@ const [avant, ...reste] = x.html.replace('<!--sources-->', sources).split(/<!--(
 const jsonLd = noindex ? [] : [webPageSchema({ name: x.h1, description: x.description, path, lang }), breadcrumbSchema([{ name: t(lang).breadcrumbHome, path: route('home', lang) }, { name: x.h1, path }])];
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} noindex={noindex} jsonLd={jsonLd} breadcrumbs={[{ label: x.h1 }]} showAuthor={service === 'about' || service === 'method'}>
-  <div class="prose prose-slate max-w-none">
-    <h1>{x.h1}</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     <Fragment set:html={avant} />
     {reste.map((p, i) => i % 2 === 0 ? (p === 'identite' ? <LegalIdentity lang={lang} /> : <LegalIdentity mode="hosting" lang={lang} />) : <Fragment set:html={p} />)}
   </div>

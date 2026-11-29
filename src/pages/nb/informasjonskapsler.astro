@@ -10,8 +10,8 @@ const description = GA4_ID ? 'Informasjonskapsler for besøksmåling med Google 
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Informasjonskapsler' }]} showAuthor={false}>
-  <div class="prose prose-slate max-w-none">
-    <h1>Informasjonskapsler</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Informasjonskapsler</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     {GA4_ID ? (<>
     <p>Nettstedet bruker informasjonskapsler for besøksmåling med Google Analytics og bare disse: ingen reklamekapsler, ingen kapsler fra sosiale medier. Behandlingen er beskrevet i detalj i <a href={route('privacy', lang)}>personvernerklæringen</a>.</p>
     <h2>Informasjonskapsler som brukes</h2>

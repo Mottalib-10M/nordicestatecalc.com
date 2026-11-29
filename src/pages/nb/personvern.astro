@@ -11,8 +11,8 @@ const description = GA4_ID ? 'Besøksmåling med Google Analytics og informasjon
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Personvern' }]} showAuthor={false}>
-  <div class="prose prose-slate max-w-none">
-    <h1>Personvernerklæring</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Personvernerklæring</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     <p>Denne siden beskriver behandlingen av personopplysninger knyttet til bruken av {SITE_URL}, i samsvar med artikkel 12 til 14 i forordning (EU) 2016/679 (personvernforordningen, GDPR) og personopplysningsloven (lov 15. juni 2018 nr. 38).</p>
     <h2>1. Behandlingsansvarlig</h2>
     <LegalIdentity lang={lang} />

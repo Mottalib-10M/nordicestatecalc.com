@@ -10,8 +10,8 @@ const description = GA4_ID ? 'Cookies til besøgsmåling med Google Analytics og
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Cookies' }]} showAuthor={false}>
-  <div class="prose prose-slate max-w-none">
-    <h1>Cookies</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Cookies</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     {GA4_ID ? (<>
     <p>Sitet sætter cookies til besøgsmåling med Google Analytics og kun dem: ingen reklamecookies, ingen cookies fra sociale medier. Behandlingen er beskrevet i detaljer i <a href={route('privacy', lang)}>privatlivspolitikken</a>.</p>
     <h2>Cookies, der sættes</h2>

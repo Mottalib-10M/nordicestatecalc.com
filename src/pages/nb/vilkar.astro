@@ -11,8 +11,8 @@ const description = 'Utgiver, ansvarlig for innholdet, driftsleverandør, ingen 
      retoucher à la main : relancer le script. Un passage propre au site se garde entre
      les marqueurs site:debut et site:fin. */}
 <PageLayout title={title} description={description} lang={lang} noindex={true} breadcrumbs={[{ label: 'Juridisk informasjon' }]} showAuthor={false}>
-  <div class="prose prose-slate max-w-none">
-    <h1>Juridisk informasjon</h1>
+  <div class="hero"><header class="mb-4"><h1 class="text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">Juridisk informasjon</h1></header></div>
+  <div class="prose prose-slate mt-6 max-w-none">
     <p>Opplysninger om utgiveren av {SITE_URL} og vilkårene for bruk av nettstedet.</p>
     <h2>Utgiver</h2>
     <LegalIdentity lang={lang} />

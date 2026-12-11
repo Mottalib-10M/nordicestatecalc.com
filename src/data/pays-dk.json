@@ -1,6 +1,6 @@
 {
- "_lisezmoi": "Danmark : règles et montants relus mot pour mot le 2026-11-26 sur retsinformation.dk (XML des textes, copies dans reports/sources-brut/dk/), skm.dk, borger.dk et familieretshuset.dk. Montants indexés : listes datées ; les bekendtgørelser 2027 « regulering af beløb » (arveloven, dødsboskifteloven) n'étaient PAS parues le 2026-11-26 (dernier n° de Lovtidende 2026 lu : 1052) : pas de ligne 2027 pour tvangsarvLoft, suppleringsarv, boudlaeg. Lignes 2022-2025 ajoutées pour les décès passés (BEK 2171/2021, 1487/2022, 1511/2023, 1341/2024 ; 2172/2021, 1485/2022, 1512/2023, 1340/2024).",
- "retrieved_at": "2026-11-26",
+ "_lisezmoi": "Danmark : règles et montants relus mot pour mot le 2026-11-26 sur retsinformation.dk (XML des textes, copies dans reports/sources-brut/dk/), skm.dk, borger.dk et familieretshuset.dk. Montants indexés : listes datées ; montants 2027 de tvangsarvLoft (1 630 000), suppleringsarv (980 000) et boudlaeg (57 000) relus le 2026-12-11 dans BEK 1238/2026 et 1237/2026 (Lovtidende A 2026-12-10) ; skm.dk redirige vers svmn.dk (Skatteministeriet). Lignes 2022-2025 ajoutées pour les décès passés (BEK 2171/2021, 1487/2022, 1511/2023, 1341/2024 ; 2172/2021, 1485/2022, 1512/2023, 1340/2024).",
+ "retrieved_at": "2026-12-11",
  "arv": {
   "aegtefaelleAndel": 0.5,
   "tvangsarvAndel": 0.25,
@@ -24,6 +24,10 @@
    {
     "from": "2026-01-01",
     "v": 1580000
+   },
+   {
+    "from": "2027-01-01",
+    "v": 1630000
    }
   ],
   "suppleringsarv": [
@@ -46,6 +50,10 @@
    {
     "from": "2026-01-01",
     "v": 950000
+   },
+   {
+    "from": "2027-01-01",
+    "v": 980000
    }
   ],
   "testamentsvidner": 2
@@ -71,6 +79,10 @@
    {
     "from": "2026-01-01",
     "v": 55000
+   },
+   {
+    "from": "2027-01-01",
+    "v": 57000
    }
   ],
   "skifteafgift": 1500,
@@ -144,10 +156,10 @@
    "statut": "lu"
   },
   "arvBeloeb": {
-   "url": "https://www.retsinformation.dk/eli/lta/2025/1416",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1238",
    "label": {
-    "da": "Bekendtgørelse nr. 1416 af 24. november 2025 om regulering af beløb i henhold til arveloven (beløb for 2026; tidligere år: nr. 2171/2021, 1487/2022, 1511/2023 og 1341/2024)",
-    "en": "Order no. 1416 of 24 November 2025 adjusting the amounts in the Inheritance Act (2026 amounts; earlier years: nos. 2171/2021, 1487/2022, 1511/2023 and 1341/2024)"
+    "da": "Bekendtgørelse nr. 1238 af 2. december 2026 om regulering af beløb i henhold til arveloven (beløb for 2027; 2026: nr. 1416/2025; tidligere år: nr. 2171/2021, 1487/2022, 1511/2023 og 1341/2024)",
+    "en": "Order no. 1238 of 2 December 2026 adjusting the amounts in the Inheritance Act (2027 amounts; 2026: no. 1416/2025; earlier years: nos. 2171/2021, 1487/2022, 1511/2023 and 1341/2024)"
    },
    "statut": "lu"
   },
@@ -160,10 +172,10 @@
    "statut": "lu"
   },
   "doedsboBeloeb": {
-   "url": "https://www.retsinformation.dk/eli/lta/2025/1417",
+   "url": "https://www.retsinformation.dk/eli/lta/2026/1237",
    "label": {
-    "da": "Bekendtgørelse nr. 1417 af 24. november 2025 om regulering af beløb i henhold til dødsboskifteloven (beløb for 2026; tidligere år: nr. 2172/2021, 1485/2022, 1512/2023 og 1340/2024)",
-    "en": "Order no. 1417 of 24 November 2025 adjusting the amounts in the Administration of Estates Act (2026 amount; earlier years: nos. 2172/2021, 1485/2022, 1512/2023 and 1340/2024)"
+    "da": "Bekendtgørelse nr. 1237 af 2. december 2026 om regulering af beløb i henhold til dødsboskifteloven (beløb for 2027; 2026: nr. 1417/2025; tidligere år: nr. 2172/2021, 1485/2022, 1512/2023 og 1340/2024)",
+    "en": "Order no. 1237 of 2 December 2026 adjusting the amounts in the Administration of Estates Act (2027 amount; 2026: no. 1417/2025; earlier years: nos. 2172/2021, 1485/2022, 1512/2023 and 1340/2024)"
    },
    "statut": "lu"
   },
@@ -184,7 +196,7 @@
    "statut": "lu"
   },
   "boafgiftSatser": {
-   "url": "https://skm.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/boafgiftsloven",
+   "url": "https://svmn.dk/tal-og-metode/satser/satser-og-beloebsgraenser-i-lovgivningen/boafgiftsloven",
    "label": {
     "da": "Skatteministeriet – satser og beløbsgrænser i boafgiftsloven 2026 og 2027",
     "en": "Danish Ministry of Taxation – rates and thresholds in the Estate Duty Act, 2026 and 2027"

@@ -8,6 +8,10 @@ on:
   workflow_run:
     workflows: [update-data]
     types: [completed]
+  # Les phrases « ce montant vaut jusqu'au … » et les montants courants du texte dépendent du jour du build :
+  # reconstruction le 1er et le 2 janvier (bascule d'année), sans passage quotidien.
+  schedule:
+    - cron: '23 5 1,2 1 *'
   workflow_dispatch:
 
 permissions:
